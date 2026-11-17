@@ -1,0 +1,191 @@
+{
+  "schema_version": 3,
+  "default_locale": "zh-Hans",
+  "locales": [
+    {
+      "code": "zh-Hans",
+      "name": "简体中文",
+      "fallback": null
+    },
+    {
+      "code": "zh-Hant",
+      "name": "繁體中文",
+      "fallback": "zh-Hans"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "fallback": "zh-Hans"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "fallback": "en"
+    }
+  ],
+  "generated_at": "2026-11-17T02:24:22Z",
+  "counts": {
+    "products": 2,
+    "categories": 2,
+    "faqs": 3
+  },
+  "categories": [
+    {
+      "slug": "air-monitoring",
+      "name": {
+        "en": "Air Monitoring",
+        "ja": "空気品質モニタリング",
+        "zh-Hans": "空气检测",
+        "zh-Hant": "空氣檢測"
+      }
+    },
+    {
+      "slug": "temp-humidity",
+      "name": {
+        "en": "Temperature & Humidity",
+        "ja": "温湿度モニタリング",
+        "zh-Hans": "温湿度监测",
+        "zh-Hant": "溫濕度監測"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "sample-air-monitor",
+      "model": "QP-DANY-02-WF",
+      "model_scheme": "standard",
+      "model_parts": {
+        "code": "DANY",
+        "version": 2,
+        "comm": "WF"
+      },
+      "sku": null,
+      "status": "active",
+      "category": {
+        "slug": "air-monitoring",
+        "name": {
+          "en": "Air Monitoring",
+          "ja": "空気品質モニタリング",
+          "zh-Hans": "空气检测",
+          "zh-Hant": "空氣檢測"
+        }
+      },
+      "name": {
+        "en": "Air Monitor Lite (2nd Gen)",
+        "ja": "空気品質モニター Lite 第2世代",
+        "zh-Hans": "空气检测仪Lite版2代",
+        "zh-Hant": "空氣檢測儀 Lite 版 2 代"
+      },
+      "summary": {
+        "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, temperature and humidity.",
+        "ja": "PM2.5、PM10、CO₂、温度、湿度を同時に測定するデスクトップ型空気品質モニター。",
+        "zh-Hans": "同时监测 PM2.5、PM10、CO₂、温度与湿度的桌面空气检测仪。",
+        "zh-Hant": "同時監測 PM2.5、PM10、CO₂、溫度與濕度的桌面空氣檢測儀。"
+      },
+      "cover": null,
+      "sensors": [
+        {
+          "type": "pm25",
+          "name": {
+            "en": "PM2.5",
+            "ja": "PM2.5",
+            "zh-Hans": "PM2.5",
+            "zh-Hant": "PM2.5"
+          }
+        },
+        {
+          "type": "pm10",
+          "name": {
+            "en": "PM10",
+            "ja": "PM10",
+            "zh-Hans": "PM10",
+            "zh-Hant": "PM10"
+          }
+        },
+        {
+          "type": "co2",
+          "name": {
+            "en": "CO₂",
+            "ja": "二酸化炭素",
+            "zh-Hans": "二氧化碳",
+            "zh-Hant": "二氧化碳"
+          }
+        },
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "ja": "温度",
+            "zh-Hans": "温度",
+            "zh-Hant": "溫度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "ja": "湿度",
+            "zh-Hans": "湿度",
+            "zh-Hant": "濕度"
+          }
+        }
+      ],
+      "json": "products/sample-air-monitor.json",
+      "released_on": "2025-03-01",
+      "discontinued_on": null
+    },
+    {
+      "slug": "sample-temp-rh-monitor",
+      "model": "QP-TH-100",
+      "model_scheme": "legacy",
+      "model_parts": null,
+      "sku": "QP-TH-100-CN",
+      "status": "discontinued",
+      "category": {
+        "slug": "temp-humidity",
+        "name": {
+          "en": "Temperature & Humidity",
+          "ja": "温湿度モニタリング",
+          "zh-Hans": "温湿度监测",
+          "zh-Hant": "溫濕度監測"
+        }
+      },
+      "name": {
+        "en": "Sample Temp & RH Monitor",
+        "ja": "サンプル温湿度計",
+        "zh-Hans": "示例温湿度计",
+        "zh-Hant": "示例溫濕度計"
+      },
+      "summary": {
+        "en": "An e-ink temperature and humidity monitor; discontinued with documentation retained.",
+        "ja": "電子ペーパーディスプレイ搭載の温湿度計。販売終了後も資料を引き続き保持しています。",
+        "zh-Hans": "电子墨水屏温湿度计，已停售，历史资料继续保留。",
+        "zh-Hant": "電子墨水螢幕溫濕度計，已停售，歷史資料繼續保留。"
+      },
+      "cover": null,
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "ja": "温度",
+            "zh-Hans": "温度",
+            "zh-Hant": "溫度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "ja": "湿度",
+            "zh-Hans": "湿度",
+            "zh-Hant": "濕度"
+          }
+        }
+      ],
+      "json": "products/sample-temp-rh-monitor.json",
+      "released_on": "2022-06-01",
+      "discontinued_on": "2024-12-31"
+    }
+  ]
+}

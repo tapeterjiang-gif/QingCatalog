@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品资料 · 青萍 Qingping</title>
+<meta name="description" content="青萍产品资料库：产品规格、传感器参数、产品文档与常见问题。">
+<meta name="theme-color" content="#1FB6AE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Qingping">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="assets/brand/icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main" data-i18n="skip">跳到主要内容</a>
+
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="index.html" aria-label="Qingping">
+      <img src="assets/brand/qingping-wordmark-blue.svg" alt="Qingping" width="124" height="31">
+    </a>
+    <nav class="side-nav" aria-label="主导航" data-i18n-aria="navLabel">
+      <a href="index.html" aria-current="page"><span data-i18n="navProducts">产品</span><span class="nav-index">01</span></a>
+      <a href="faqs.html"><span data-i18n="navFaq">常见问题</span><span class="nav-index">02</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="lang-switch" role="group" aria-label="语言" data-i18n-aria="langGroup">
+        <button type="button" data-set-lang="zh-Hans" aria-label="简体中文" title="简体中文">简</button>
+        <button type="button" data-set-lang="zh-Hant" aria-label="繁體中文" title="繁體中文">繁</button>
+        <button type="button" data-set-lang="en" aria-label="English" title="English">EN</button>
+        <button type="button" data-set-lang="ja" aria-label="日本語" title="日本語">日</button>
+      </div>
+      <p class="sidebar-slogan" data-i18n="slogan">看见环境，让舒适有据可依。</p>
+      <div class="sidebar-links">
+        <a href="dist/index.json" target="_blank" rel="noopener" data-i18n="footerData">公开数据 JSON</a>
+        <a href="https://tapeterjiang-gif.github.io/qingping-brand/" target="_blank" rel="noopener" data-i18n="footerBrand">青萍品牌规范</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="content">
+    <main id="main">
+      <section class="catalog" id="products">
+        <div class="container">
+          <div class="catalog-head">
+            <div>
+              <p class="eyebrow" data-i18n="productsEyebrow">产品</p>
+              <h1 data-i18n="productsTitle">全系产品</h1>
+              <p class="section-lede" data-i18n="productsLede">包含在售与已停售产品，历史资料长期保留。</p>
+            </div>
+            <p class="catalog-meta" id="catalog-meta"></p>
+          </div>
+          <div class="filters" id="category-filters" role="group" aria-label="分类筛选" data-i18n-aria="filterLabel"></div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq">
+        <div class="container faq-split">
+          <div class="faq-intro reveal">
+            <p class="eyebrow" data-i18n="faqEyebrow">支持</p>
+            <h2 data-i18n="faqTitle">常见问题</h2>
+            <p class="section-lede" data-i18n="faqLede">设备连接、使用与资料相关的问题。</p>
+            <a class="btn-link" href="faqs.html" data-i18n="viewAllFaqs">查看全部问题</a>
+          </div>
+          <div class="faq-list" id="faq-preview"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="content-footer">
+      <div class="container content-footer-inner">
+        <span data-i18n="footerNote">本页所有产品资料均为公开信息。</span>
+        <span>© <span id="year">2026</span> Qingping</span>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

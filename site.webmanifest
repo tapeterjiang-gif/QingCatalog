@@ -1,0 +1,28 @@
+{
+  "name": "Qingping 产品资料",
+  "short_name": "Qingping",
+  "description": "青萍产品资料库：产品规格、传感器参数、产品文档与常见问题。",
+  "lang": "zh-Hans",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1FB6AE",
+  "icons": [
+    {
+      "src": "assets/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

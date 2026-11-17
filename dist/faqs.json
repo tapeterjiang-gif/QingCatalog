@@ -1,0 +1,93 @@
+{
+  "schema_version": 3,
+  "default_locale": "zh-Hans",
+  "faqs": [
+    {
+      "slug": "wi-fi-setup",
+      "question": {
+        "en": "How do I set up Wi-Fi on the device?",
+        "ja": "デバイスの Wi-Fi を設定するには？",
+        "zh-Hans": "如何为设备配置 Wi-Fi？",
+        "zh-Hant": "如何為裝置設定 Wi-Fi？"
+      },
+      "answer": {
+        "en": "Open the companion app, choose \"Add device\", then enter your 2.4 GHz Wi-Fi name and password. A network icon appears on screen once connected.",
+        "ja": "専用アプリで「デバイスを追加」を選択し、2.4 GHz の Wi-Fi 名とパスワードを入力します。接続に成功すると、画面にネットワークアイコンが表示されます。",
+        "zh-Hans": "在配套 App 中选择「添加设备」，按提示输入 2.4 GHz Wi-Fi 名称与密码，设备联网成功后屏幕会显示网络图标。",
+        "zh-Hant": "在配套 App 中選擇「新增裝置」，依提示輸入 2.4 GHz Wi-Fi 名稱與密碼，裝置連網成功後螢幕會顯示網路圖示。"
+      },
+      "products": [
+        {
+          "slug": "sample-air-monitor",
+          "name": {
+            "en": "Air Monitor Lite (2nd Gen)",
+            "ja": "空気品質モニター Lite 第2世代",
+            "zh-Hans": "空气检测仪Lite版2代",
+            "zh-Hant": "空氣檢測儀 Lite 版 2 代"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "language-support",
+      "question": {
+        "en": "Which languages are supported?",
+        "ja": "デバイスはどの言語に対応していますか？",
+        "zh-Hans": "设备支持哪些语言？",
+        "zh-Hant": "裝置支援哪些語言？"
+      },
+      "answer": {
+        "en": "The device interface and companion app support Simplified Chinese and English, switchable in app settings.",
+        "ja": "デバイス画面と専用アプリは簡体字中国語と英語に対応しており、アプリの設定で切り替えられます。",
+        "zh-Hans": "设备界面与配套 App 均支持简体中文和英文，可在 App 设置中切换。",
+        "zh-Hant": "裝置介面與配套 App 均支援簡體中文和英文，可在 App 設定中切換。"
+      },
+      "products": [
+        {
+          "slug": "sample-air-monitor",
+          "name": {
+            "en": "Air Monitor Lite (2nd Gen)",
+            "ja": "空気品質モニター Lite 第2世代",
+            "zh-Hans": "空气检测仪Lite版2代",
+            "zh-Hant": "空氣檢測儀 Lite 版 2 代"
+          }
+        },
+        {
+          "slug": "sample-temp-rh-monitor",
+          "name": {
+            "en": "Sample Temp & RH Monitor",
+            "ja": "サンプル温湿度計",
+            "zh-Hans": "示例温湿度计",
+            "zh-Hant": "示例溫濕度計"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "legacy-firmware",
+      "question": {
+        "en": "Do discontinued products still receive firmware updates?",
+        "ja": "販売終了製品もファームウェア更新を受けられますか？",
+        "zh-Hans": "停售产品还能获得固件更新吗？",
+        "zh-Hant": "停售產品還能獲得韌體更新嗎？"
+      },
+      "answer": {
+        "en": "Discontinued products receive essential firmware updates for at least two years after discontinuation. Historical manuals and certificates remain available.",
+        "ja": "販売終了後も少なくとも 2 年間は必要なファームウェア更新を提供し、過去の取扱説明書と認証資料は長期保存します。",
+        "zh-Hans": "停售产品在停售后至少两年内继续提供必要的固件更新，历史说明书与认证资料长期保留。",
+        "zh-Hant": "停售產品在停售後至少兩年內繼續提供必要的韌體更新，歷史說明書與認證資料長期保留。"
+      },
+      "products": [
+        {
+          "slug": "sample-temp-rh-monitor",
+          "name": {
+            "en": "Sample Temp & RH Monitor",
+            "ja": "サンプル温湿度計",
+            "zh-Hans": "示例温湿度计",
+            "zh-Hant": "示例溫濕度計"
+          }
+        }
+      ]
+    }
+  ]
+}
