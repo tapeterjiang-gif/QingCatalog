@@ -13,7 +13,7 @@
       "fallback": "zh-Hans"
     }
   ],
-  "generated_at": "2026-12-05T12:14:23Z",
+  "generated_at": "2026-12-05T15:40:34Z",
   "counts": {
     "products": 20,
     "faqs": 226
@@ -410,13 +410,61 @@
       ]
     },
     {
+      "slug": "duck-3",
+      "code": "GOOS",
+      "code_name": "Goose",
+      "version": 3,
+      "model": "CGDK3",
+      "model_parts": {
+        "code": "GOOS",
+        "version": 3,
+        "custom": "L"
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Temp & RH Monitor",
+        "zh-Hans": "青萍温湿度计"
+      },
+      "summary": {
+        "en": "Monitors temperature and relative humidity over Bluetooth, powered by an AAA battery.",
+        "zh-Hans": "监测温度与相对湿度，采用蓝牙连接，使用 AAA 电池。"
+      },
+      "cover": "media/images/duck-3/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/duck-3.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "duck-3",
+          "model": "CGDK3",
+          "status": "active"
+        }
+      ]
+    },
+    {
       "slug": "goose-3",
-      "code": "GOOSE",
+      "code": "GOOS",
       "code_name": "Goose",
       "version": 3,
       "model": "CGG3T",
       "model_parts": {
-        "code": "GOOSE",
+        "code": "GOOS",
         "version": 3
       },
       "status": "active",
@@ -457,60 +505,13 @@
       ]
     },
     {
-      "slug": "duck-3",
-      "code": "DUCK",
-      "code_name": "Duck",
-      "version": 3,
-      "model": "CGDK3",
-      "model_parts": {
-        "code": "DUCK",
-        "version": 3
-      },
-      "status": "active",
-      "name": {
-        "en": "Qingping Temp & RH Monitor",
-        "zh-Hans": "青萍温湿度计"
-      },
-      "summary": {
-        "en": "Monitors temperature and relative humidity over Bluetooth, powered by an AAA battery.",
-        "zh-Hans": "监测温度与相对湿度，采用蓝牙连接，使用 AAA 电池。"
-      },
-      "cover": "media/images/duck-3/cover-normalized.png",
-      "sensors": [
-        {
-          "type": "temperature",
-          "name": {
-            "en": "Temperature",
-            "zh-Hans": "温度"
-          }
-        },
-        {
-          "type": "humidity",
-          "name": {
-            "en": "Humidity",
-            "zh-Hans": "湿度"
-          }
-        }
-      ],
-      "json": "products/duck-3.json",
-      "released_on": null,
-      "discontinued_on": null,
-      "variants": [
-        {
-          "slug": "duck-3",
-          "model": "CGDK3",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "slug": "pheasant-1",
-      "code": "PHE",
+      "code": "PHEA",
       "code_name": "Pheasant",
       "version": 1,
       "model": "CGP23W",
       "model_parts": {
-        "code": "PHE",
+        "code": "PHEA",
         "version": 1
       },
       "status": "active",
@@ -552,12 +553,12 @@
     },
     {
       "slug": "pheasant-co2-1",
-      "code": "PHE",
+      "code": "PHEA",
       "code_name": "Pheasant CO2",
       "version": 1,
       "model": "CGP22C",
       "model_parts": {
-        "code": "PHE",
+        "code": "PHEA",
         "version": 1,
         "function": "C"
       },
@@ -607,12 +608,12 @@
     },
     {
       "slug": "magpie-1",
-      "code": "MAGPIE",
+      "code": "MAGP",
       "code_name": "Magpie",
       "version": 1,
       "model": "CGM1",
       "model_parts": {
-        "code": "MAGPIE",
+        "code": "MAGP",
         "version": 1
       },
       "status": "active",
@@ -803,12 +804,12 @@
     },
     {
       "slug": "gecko-1",
-      "code": "GECKO",
+      "code": "GECK",
       "code_name": "Gecko",
       "version": 1,
       "model": "CGGK1N",
       "model_parts": {
-        "code": "GECKO",
+        "code": "GECK",
         "version": 1
       },
       "status": "active",
@@ -843,12 +844,12 @@
     },
     {
       "slug": "swift-1",
-      "code": "SWIFT",
+      "code": "SWIF",
       "code_name": "Swift",
       "version": 1,
       "model": "CGSW1SC",
       "model_parts": {
-        "code": "SWIFT",
+        "code": "SWIF",
         "version": 1
       },
       "status": "active",
@@ -875,12 +876,12 @@
     },
     {
       "slug": "sparrow-1",
-      "code": "SPARROW",
+      "code": "SPAR",
       "code_name": "Sparrow",
       "version": 1,
       "model": "CGSPR1-1",
       "model_parts": {
-        "code": "SPARROW",
+        "code": "SPAR",
         "version": 1
       },
       "status": "active",
@@ -907,12 +908,12 @@
     },
     {
       "slug": "hodor-2",
-      "code": "HODOR",
+      "code": "HODO",
       "code_name": "Hodor",
       "version": 2,
       "model": "QP-HODOR-2-TAW",
       "model_parts": {
-        "code": "HODOR",
+        "code": "HODO",
         "version": 2,
         "function": "A",
         "comm": "T",
@@ -943,12 +944,12 @@
     },
     {
       "slug": "hodor-1",
-      "code": "HODOR",
+      "code": "HODO",
       "code_name": "Hodor",
       "version": 1,
       "model": "CGH1",
       "model_parts": {
-        "code": "HODOR",
+        "code": "HODO",
         "version": 1
       },
       "status": "discontinued",
@@ -975,12 +976,12 @@
     },
     {
       "slug": "parrot-1",
-      "code": "PARROT",
+      "code": "PARR",
       "code_name": "Parrot",
       "version": 1,
       "model": "CGPR1T",
       "model_parts": {
-        "code": "PARROT",
+        "code": "PARR",
         "version": 1
       },
       "status": "discontinued",
@@ -1029,12 +1030,12 @@
     },
     {
       "slug": "chicken-1",
-      "code": "CHICKEN",
+      "code": "CHIC",
       "code_name": "Chicken",
       "version": 1,
       "model": "CGC1",
       "model_parts": {
-        "code": "CHICKEN",
+        "code": "CHIC",
         "version": 1
       },
       "status": "discontinued",

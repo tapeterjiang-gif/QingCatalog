@@ -17,9 +17,9 @@ from model_rules import code_name, model_parts
 
 SCHEMA_VERSION = 11
 CATALOG_CODE_ORDER = (
-    "SNOW", "DANY", "ROBB", "GOOSE", "DUCK", "PHE",
-    "MAGPIE", "FROG", "DOVE", "GECKO", "SWIFT", "SPARROW",
-    "HODOR", "PARROT",
+    "SNOW", "DANY", "ROBB", "GOOS", "PHEA",
+    "MAGP", "FROG", "DOVE", "GECK", "SWIF", "SPAR",
+    "HODO", "PARR",
 )
 DEFAULT_LOCALE = "zh-Hans"
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -347,6 +347,13 @@ def build_product(
         "compliance": compliance,
         "faqs": faqs,
     }
+    model_customizations = {}
+    for model in result["models"]:
+        parts = model_parts(model)
+        if parts and "custom" in parts:
+            model_customizations[model] = parts["custom"]
+    if model_customizations:
+        result["model_customizations"] = model_customizations
     if sensor_override_map:
         result["model_sensors"] = sensor_override_map
     if asset_override_map:
@@ -532,7 +539,7 @@ def main() -> int:
     grouped = {}
     for product in products:
         parts = product["model_parts"]
-        key = (parts["code"], parts["version"], parts.get("function", "A")) if parts else ("model", product["model"])
+        key = (parts["code"], parts["version"], parts.get("function", "A"), parts.get("custom", "A")) if parts else ("model", product["model"])
         grouped.setdefault(key, []).append(product)
 
     def group_sort_key(variants):

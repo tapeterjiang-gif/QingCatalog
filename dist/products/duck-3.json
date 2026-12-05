@@ -7,8 +7,9 @@
     "CGDK3"
   ],
   "model_parts": {
-    "code": "DUCK",
-    "version": 3
+    "code": "GOOS",
+    "version": 3,
+    "custom": "L"
   },
   "status": "active",
   "name": {
@@ -940,5 +941,8 @@
         "zh-Hans": "保修与支持"
       }
     }
-  ]
+  ],
+  "model_customizations": {
+    "CGDK3": "L"
+  }
 }

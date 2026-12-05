@@ -8,7 +8,7 @@
     "CGG3"
   ],
   "model_parts": {
-    "code": "GOOSE",
+    "code": "GOOS",
     "version": 3
   },
   "status": "active",
@@ -950,5 +950,8 @@
         "zh-Hans": "保修与支持"
       }
     }
-  ]
+  ],
+  "model_customizations": {
+    "CGG3": "L"
+  }
 }

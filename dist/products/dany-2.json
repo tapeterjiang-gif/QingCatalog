@@ -356,5 +356,9 @@
         "zh-Hans": "设备界面与配套 App 均支持简体中文和英文，可在 App 设置中切换。"
       }
     }
-  ]
+  ],
+  "model_customizations": {
+    "QP-DANY-2-WAW": "A",
+    "QP-DANY-2-WMW": "M"
+  }
 }

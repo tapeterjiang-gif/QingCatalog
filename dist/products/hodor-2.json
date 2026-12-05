@@ -7,7 +7,7 @@
     "QP-HODOR-2-TAW"
   ],
   "model_parts": {
-    "code": "HODOR",
+    "code": "HODO",
     "version": 2,
     "function": "A",
     "comm": "T",
@@ -68,5 +68,8 @@
   ],
   "documents": [],
   "compliance": [],
-  "faqs": []
+  "faqs": [],
+  "model_customizations": {
+    "QP-HODOR-2-TAW": "A"
+  }
 }
