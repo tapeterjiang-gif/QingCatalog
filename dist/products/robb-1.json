@@ -1,0 +1,847 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "robb-1",
+  "model": "CGR1W",
+  "models": [
+    "CGR1W",
+    "CGR1C",
+    "CGR1L",
+    "CGR1LH",
+    "CGR1PW",
+    "CGR1PC",
+    "CGR1PL",
+    "CGR1PLH",
+    "CGR1A86",
+    "CGR1AD86",
+    "CGR1B",
+    "CGR1AD"
+  ],
+  "model_parts": {
+    "code": "ROBB",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Indoor Environment Monitor",
+    "zh-Hans": "青萍室内环境监测仪"
+  },
+  "summary": {
+    "en": "An indoor environment monitor tracking temperature, humidity, CO₂, particulate matter, noise and light, with Wi-Fi, 4G or LoRa connectivity.",
+    "zh-Hans": "监测温度、湿度、二氧化碳、颗粒物、噪声与光照的室内环境监测仪，支持 Wi-Fi、4G 与 LoRa 联网。"
+  },
+  "description": {
+    "en": "Available with or without an E-Ink screen, and compatible with the PM sensor and wall modules. The screenless version measures -10 to 60 °C, while the E-Ink version covers 0 to 50 °C. Data reaches the Qingping IoT platform over Wi-Fi, 4G or LoRa.",
+    "zh-Hans": "提供无屏与 E-Ink 屏幕两种版本，可搭配 PM 传感器及墙面供电模块安装。无屏版测温范围 -10 ~ 60 °C，E-Ink 屏版为 0 ~ 50 °C，数据可通过 Wi-Fi、4G 或 LoRa 接入青萍 IoT 平台。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "86 × 86 × 49",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "113",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "—",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGR1W",
+          "value": "—"
+        },
+        {
+          "model": "CGR1C",
+          "value": "—"
+        },
+        {
+          "model": "CGR1L",
+          "value": "—"
+        },
+        {
+          "model": "CGR1LH",
+          "value": "—"
+        },
+        {
+          "model": "CGR1PW",
+          "value": "36 × 72 mm"
+        },
+        {
+          "model": "CGR1PC",
+          "value": "36 × 72 mm"
+        },
+        {
+          "model": "CGR1PL",
+          "value": "36 × 72 mm"
+        },
+        {
+          "model": "CGR1PLH",
+          "value": "36 × 72 mm"
+        },
+        {
+          "model": "CGR1A86",
+          "value": "—"
+        },
+        {
+          "model": "CGR1AD86",
+          "value": "—"
+        },
+        {
+          "model": "CGR1B",
+          "value": "—"
+        },
+        {
+          "model": "CGR1AD",
+          "value": "—"
+        }
+      ]
+    },
+    {
+      "key": "display_resolution",
+      "group": "general",
+      "name": {
+        "en": "Display resolution",
+        "zh-Hans": "屏幕分辨率"
+      },
+      "value": "—",
+      "unit": "px",
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGR1W",
+          "value": "—"
+        },
+        {
+          "model": "CGR1C",
+          "value": "—"
+        },
+        {
+          "model": "CGR1L",
+          "value": "—"
+        },
+        {
+          "model": "CGR1LH",
+          "value": "—"
+        },
+        {
+          "model": "CGR1PW",
+          "value": "152 × 296"
+        },
+        {
+          "model": "CGR1PC",
+          "value": "152 × 296"
+        },
+        {
+          "model": "CGR1PL",
+          "value": "152 × 296"
+        },
+        {
+          "model": "CGR1PLH",
+          "value": "152 × 296"
+        },
+        {
+          "model": "CGR1A86",
+          "value": "—"
+        },
+        {
+          "model": "CGR1AD86",
+          "value": "—"
+        },
+        {
+          "model": "CGR1B",
+          "value": "—"
+        },
+        {
+          "model": "CGR1AD",
+          "value": "—"
+        }
+      ]
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Wi-Fi",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGR1W",
+          "value": "Wi-Fi"
+        },
+        {
+          "model": "CGR1C",
+          "value": "4G"
+        },
+        {
+          "model": "CGR1L",
+          "value": "LoRa 低频段"
+        },
+        {
+          "model": "CGR1LH",
+          "value": "LoRa 高频段"
+        },
+        {
+          "model": "CGR1PW",
+          "value": "Wi-Fi"
+        },
+        {
+          "model": "CGR1PC",
+          "value": "4G"
+        },
+        {
+          "model": "CGR1PL",
+          "value": "LoRa 低频段"
+        },
+        {
+          "model": "CGR1PLH",
+          "value": "LoRa 高频段"
+        },
+        {
+          "model": "CGR1A86",
+          "value": "—"
+        },
+        {
+          "model": "CGR1AD86",
+          "value": "—"
+        },
+        {
+          "model": "CGR1B",
+          "value": "—"
+        },
+        {
+          "model": "CGR1AD",
+          "value": "—"
+        }
+      ]
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "Wi-Fi 2.4 GHz",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "318.7 × 126 × 38.7",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "50",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "655 × 338 × 416",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "24.44",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -10.0,
+        "max": 60.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    },
+    {
+      "type": "co2",
+      "name": {
+        "en": "CO₂",
+        "zh-Hans": "二氧化碳"
+      },
+      "range": {
+        "min": 400.0,
+        "max": 9999.0
+      },
+      "unit": "ppm",
+      "accuracy": null
+    },
+    {
+      "type": "pm25",
+      "name": {
+        "en": "PM2.5",
+        "zh-Hans": "PM2.5"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "pm10",
+      "name": {
+        "en": "PM10",
+        "zh-Hans": "PM10"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "noise",
+      "name": {
+        "en": "Noise",
+        "zh-Hans": "噪音"
+      },
+      "range": {
+        "min": 36.0,
+        "max": 95.0
+      },
+      "unit": "dB",
+      "accuracy": null
+    },
+    {
+      "type": "light",
+      "name": {
+        "en": "Light level",
+        "zh-Hans": "光照度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 83000.0
+      },
+      "unit": "lux",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/robb-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 218,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2025-25195",
+      "issued_on": "2025-11-14",
+      "valid_until": "2030-11-13",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 25J119Y6E270; valid for five years",
+        "zh-Hans": "CMIIT ID：25J119Y6E270；有效期五年"
+      },
+      "path": "media/documents/robb-1/compliance/cn/srrc-certificate-2025-25195.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 219,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP23030703-1",
+      "issued_on": "2023-03-28",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Quality Inspection Report",
+        "zh-Hans": "GB 4943.1 质检报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2022; passed inspection",
+        "zh-Hans": "GB 4943.1-2022；检验结论合格"
+      },
+      "path": "media/documents/robb-1/compliance/cn/gb4943-test-report-dsp23030703-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 220,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "深圳市微测检测有限公司",
+      "reference_no": "MTi230320010-01E1",
+      "issued_on": "2023-03-31",
+      "valid_until": null,
+      "title": {
+        "en": "Electromagnetic Compatibility Test Report",
+        "zh-Hans": "电磁兼容试验报告"
+      },
+      "note": {
+        "en": "GB/T 9254, GB 17625.1",
+        "zh-Hans": "GB/T 9254、GB 17625.1"
+      },
+      "path": "media/documents/robb-1/compliance/cn/emc-test-report-mti230320010-01e1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 221,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP23030705-1",
+      "issued_on": "2023-03-28",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011; passed inspection",
+        "zh-Hans": "GB/T 26572-2011；检验结论合格"
+      },
+      "path": "media/documents/robb-1/compliance/cn/china-rohs-report-dsp23030705-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 210,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP2610050",
+      "issued_on": "2026-11-04",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Attestation of Conformity",
+        "zh-Hans": "CE-RED 符合性声明"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; Module A; Wi-Fi and Bluetooth",
+        "zh-Hans": "指令 2014/53/EU；Module A；Wi-Fi 与蓝牙"
+      },
+      "path": "media/documents/robb-1/compliance/eu/ce-red-attestation-ssp2610050.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 211,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP26110061-1",
+          "issued_on": "2026-11-04",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMC Test Report",
+            "zh-Hans": "CE EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 / -17",
+            "zh-Hans": "EN 301 489-1 / -17"
+          },
+          "path": "media/documents/robb-1/compliance/eu/ce-red-emc-report-ssp26110061-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 212,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP26110061-3",
+          "issued_on": "2026-11-04",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report (Wi-Fi)",
+            "zh-Hans": "EN 300 328 射频测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/robb-1/compliance/eu/ce-red-rf-wifi-report-ssp26110061-3.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 213,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP26110061-4",
+          "issued_on": "2026-11-04",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report (Bluetooth)",
+            "zh-Hans": "EN 300 328 射频测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/robb-1/compliance/eu/ce-red-rf-ble-report-ssp26110061-4.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 214,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP26110061-2",
+          "issued_on": "2026-11-04",
+          "valid_until": null,
+          "title": {
+            "en": "EN 50665 EMF Test Report",
+            "zh-Hans": "EN 50665 EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50665:2017",
+            "zh-Hans": "EN 50665:2017"
+          },
+          "path": "media/documents/robb-1/compliance/eu/ce-red-emf-report-ssp26110061-2.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 215,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP26100658-1",
+          "issued_on": "2026-11-04",
+          "valid_until": null,
+          "title": {
+            "en": "EN IEC 62368-1 Safety Test Report",
+            "zh-Hans": "EN IEC 62368-1 安全测试报告"
+          },
+          "note": {
+            "en": "EN IEC 62368-1:2024+A11:2024",
+            "zh-Hans": "EN IEC 62368-1:2024+A11:2024"
+          },
+          "path": "media/documents/robb-1/compliance/eu/ce-red-safety-report-ssp26100658-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP2610348",
+      "issued_on": "2026-11-04",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 认证证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and 2015/863/EU",
+        "zh-Hans": "指令 2011/65/EU 与 2015/863/EU"
+      },
+      "path": "media/documents/robb-1/compliance/eu/rohs-certificate-dsp2610348.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 217,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "SSP26110062-1",
+          "issued_on": "2026-11-04",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 测试报告"
+          },
+          "note": {
+            "en": "IEC 62321 series methods",
+            "zh-Hans": "IEC 62321 系列方法"
+          },
+          "path": "media/documents/robb-1/compliance/eu/rohs-test-report-ssp26110062-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "robb-1-first-install-inaccurate",
+      "question": {
+        "en": "The readings seem inaccurate right after installation. What should I do?",
+        "zh-Hans": "刚安装上，觉得读数不准怎么办？"
+      },
+      "answer": {
+        "en": "When the ambient temperature changes sharply (for example, right after mounting on a wall), the Qingping Indoor Environment Monitor needs time to warm up or cool down to room temperature; let it stand for 20 minutes or more before checking the readings. Touching the product can affect temperature and humidity measurements because of hand heat and sweat. Avoid covering the sensor vents with your hand.",
+        "zh-Hans": "在所处环境的温度发生急剧变化时（例如刚安装到墙上），青萍室内环境监测仪需要一段时间来升高或降低到室内温度，请静置 20 分钟或更久之后再观察读数。产品接触到手后，手的温度及汗液会影响温湿度测量结果，请避免传感器通风口被手遮挡。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "robb-1-co2-meaning",
+      "question": {
+        "en": "Why is measuring CO₂ important?",
+        "zh-Hans": "测量二氧化碳的意义是什么？"
+      },
+      "answer": {
+        "en": "Indoor CO₂ mainly comes from human breathing. When indoor CO₂ is above 1,000 ppm, some people may feel drowsy. Above 2,000 ppm, some people may experience nausea and headaches. Above 5,000 ppm, avoid staying in the environment for more than 8 hours. Opening windows or using a ventilation system can effectively reduce indoor CO₂ levels.",
+        "zh-Hans": "室内二氧化碳主要来自人的呼吸。当室内二氧化碳高于 1000 ppm 时，有些人可能会出现困倦的感觉。当高于 2000 ppm 时，有些人可能会出现恶心和头疼的症状。当高于 5000 ppm 时，请避免在该环境下停留超过 8 小时。开窗通风或打开新风换气设备可有效降低室内二氧化碳浓度。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "robb-1-coverage-area",
+      "question": {
+        "en": "What scenarios and coverage area are recommended so the readings reflect the surroundings accurately?",
+        "zh-Hans": "为保证数据较准确地反映周围环境，通常建议使用的场景和面积大小是？"
+      },
+      "answer": {
+        "en": "Because air temperature and humidity can be very uneven, in theory only a small volume (for example, 15 cm³) is perfectly accurate. In practice, indoor environments are usually more even. Areas away from HVAC equipment such as heaters, air conditioners, fans, humidifiers and dehumidifiers can be treated as uniform. We recommend one monitor per 30 m², and do not place it next to HVAC equipment unless you specifically want to monitor that equipment.",
+        "zh-Hans": "由于空气温湿度可能非常不均匀，理论上只有在一小块区域内（例如 15 立方厘米内）才是完全准确的。但一般情况下，室内环境不会那么不均匀。在距离暖气、空调、风扇、加湿器/抽湿机等暖通设备较远的地方，可以视为温湿度是均匀的。我们建议每 30 平方米放置一台，不要放在暖通设备旁边，除非需要专门监控这些设备。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "robb-1-humidifier-pm25",
+      "question": {
+        "en": "Why does the PM2.5 reading spike when I turn on a humidifier?",
+        "zh-Hans": "为什么开启加湿器后 PM2.5 读数会爆表？"
+      },
+      "answer": {
+        "en": "Some water droplets sprayed by an ultrasonic humidifier are similar in size to PM2.5 particles, which often causes laser PM2.5 sensors to show a sharp increase. Humidifiers that emit a white mist are usually ultrasonic; an evaporative humidifier is recommended.",
+        "zh-Hans": "超声波式加湿器工作时喷出的部分水珠的体积与 PM2.5 颗粒近似，常会导致激光式 PM2.5 传感器读数急剧升高。（工作时喷出白色水雾的通常是超声波式加湿器，建议选用湿膜蒸发式加湿器。）"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "robb-1-mijia-support",
+      "question": {
+        "en": "Does it support Mi Home?",
+        "zh-Hans": "是否支持米家？"
+      },
+      "answer": {
+        "en": "No.",
+        "zh-Hans": "不支持。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "robb-1-offline-use",
+      "question": {
+        "en": "Does it require an internet connection?",
+        "zh-Hans": "必须联网使用吗？"
+      },
+      "answer": {
+        "en": "No. You can use the air monitoring functions normally without an internet connection.",
+        "zh-Hans": "不是必须的，不联网也可以正常使用空气监测功能。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "robb-1-local-storage",
+      "question": {
+        "en": "How many records can the device store locally?",
+        "zh-Hans": "产品本地最多可存储多少条数据？"
+      },
+      "answer": {
+        "en": "Up to 10,000 sets of sensor data. At a logging interval of 15 minutes, that is up to 100 days of data. When storage is full, the oldest data is automatically overwritten by the newest data.",
+        "zh-Hans": "最多可存储 10000 组传感器数据。当数据记录粒度为每 15 分钟一次时，最多可存储 100 天的数据。存储已满时，最旧的数据会被最新的数据自动覆盖。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "robb-1-power-modules",
+      "question": {
+        "en": "What is the difference between the USB power module and the 86HV module?",
+        "zh-Hans": "USB 电源模块和 86HV 模块的区别是什么？"
+      },
+      "answer": {
+        "en": "The 86HV module uses a standard junction box size of 86 × 86 mm and is compatible with same-size junction boxes in China, Europe and the UK. It supports 100–240 V AC. The USB power module supports USB-C power as well as 9–24 V AC or 9–30 V DC power.",
+        "zh-Hans": "86HV 模块使用常见的接线盒规格，尺寸为 86 × 86 毫米，兼容中国、欧洲、英国的同尺寸接线盒，支持 100–240 V 交流电。USB 电源模块支持 USB-C 供电，以及 9–24 V 交流电或 9–30 V 直流电供电。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "robb-1-outdoor-installation",
+      "question": {
+        "en": "Can it be installed outdoors?",
+        "zh-Hans": "可以安装在户外吗？"
+      },
+      "answer": {
+        "en": "The Qingping Indoor Environment Monitor is not waterproof or dustproof, so outdoor installation is not recommended to avoid damage.",
+        "zh-Hans": "青萍室内环境监测仪没有防水防尘功能，所以不建议安装在户外，以免损坏。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "robb-1-factory-reset",
+      "question": {
+        "en": "How do I reset the device to factory settings?",
+        "zh-Hans": "产品如何恢复出厂设置？"
+      },
+      "answer": {
+        "en": "Insert a SIM-card ejector pin or a pin into the reset hole on top of the product and press and hold the reset button until the device restarts. Factory reset is then complete.",
+        "zh-Hans": "用 SIM 卡卡针或大头针伸入产品顶部的复位孔，长按复位键直至设备重启，即完成恢复出厂设置。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    }
+  ],
+  "model_sensors": {
+    "CGR1A86": [],
+    "CGR1AD86": [],
+    "CGR1B": [],
+    "CGR1AD": []
+  }
+}

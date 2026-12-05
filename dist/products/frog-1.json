@@ -1,0 +1,993 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "frog-1",
+  "model": "QP-FROG-1-WAW",
+  "models": [
+    "QP-FROG-1-WAW",
+    "CGF2W",
+    "CGF2C"
+  ],
+  "model_parts": {
+    "code": "FROG",
+    "version": 1,
+    "function": "A",
+    "comm": "W",
+    "color": "W",
+    "custom": "A"
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Multi-Role Monitor Pro",
+    "zh-Hans": "青萍商用多功能检测仪"
+  },
+  "summary": {
+    "en": "A multi-role temperature and humidity monitor with external probe support and Wi-Fi, NB-IoT or LoRa connectivity.",
+    "zh-Hans": "监测温度与湿度的多功能监测仪，支持外接探头，提供 Wi-Fi、NB-IoT 与 LoRa 联网。"
+  },
+  "description": {
+    "en": "A 64 × 44 mm display with support for external probes, powered by two AA lithium-iron or alkaline batteries or USB-C, with IP56 protection and remote monitoring via the Qingping IoT platform.",
+    "zh-Hans": "配备 64 × 44 mm 屏幕，可连接温度探头等外设，支持 2 节 AA 锂铁或碱性电池供电以及 USB-C 供电，具备 IP56 防护等级，可通过青萍 IoT 平台远程查看数据。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "92.5 × 79.9 × 33",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "128",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "operating_temperature",
+      "group": "general",
+      "name": {
+        "en": "Operating temperature",
+        "zh-Hans": "工作温度"
+      },
+      "value": "-30 ~ 60（锂电池或 USB）/ -10 ~ 50（碱性电池）",
+      "unit": "°C",
+      "data_type": "text"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "64 × 44 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "5 V ⎓ 1 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "charging_port",
+      "group": "power",
+      "name": {
+        "en": "Charging port",
+        "zh-Hans": "充电接口"
+      },
+      "value": "USB-C",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "2 节 AA 电池（锂铁或碱性）",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Wi-Fi / NB-IoT / LoRa",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "Wi-Fi 2.4 GHz",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "ingress_protection",
+      "group": "general",
+      "name": {
+        "en": "Ingress protection",
+        "zh-Hans": "防护等级"
+      },
+      "value": "IP56",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "160 × 130 × 40",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "60",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "330 × 430 × 418",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "14.7",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -30.0,
+        "max": 60.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 100.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/frog-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 126,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2024-13753",
+      "issued_on": "2024-07-29",
+      "valid_until": "2029-07-28",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 24J119Y6P695; valid for five years",
+        "zh-Hans": "CMIIT ID：24J119Y6P695；有效期五年"
+      },
+      "path": "media/documents/frog-1/compliance/cn/srrc-certificate-2024-13753.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 127,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP24030014-1",
+      "issued_on": "2024-03-06",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 39560 series methods",
+        "zh-Hans": "GB/T 39560 系列方法"
+      },
+      "path": "media/documents/frog-1/compliance/cn/china-rohs-report-dsp24030014-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 128,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP24030008-1",
+      "issued_on": "2024-04-16",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Quality Inspection Report",
+        "zh-Hans": "GB 4943.1 质检报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2022; passed inspection",
+        "zh-Hans": "GB 4943.1-2022；检验结论合格"
+      },
+      "path": "media/documents/frog-1/compliance/cn/gb4943-test-report-ssp24030008-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 118,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP24030010C",
+      "issued_on": "2024-04-12",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; Wi-Fi and Bluetooth",
+        "zh-Hans": "指令 2014/53/EU；Wi-Fi 与蓝牙"
+      },
+      "path": "media/documents/frog-1/compliance/eu/ce-red-certificate-ssp24030010c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 119,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030010-1E",
+          "issued_on": "2024-04-12",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMC Test Report",
+            "zh-Hans": "CE EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 / -3 / -17",
+            "zh-Hans": "EN 301 489-1 / -3 / -17"
+          },
+          "path": "media/documents/frog-1/compliance/eu/ce-red-emc-report-ssp24030010-1e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 120,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030010-2R",
+          "issued_on": "2024-04-12",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report (Bluetooth)",
+            "zh-Hans": "EN 300 328 射频测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/frog-1/compliance/eu/ce-red-rf-ble-report-ssp24030010-2r.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 121,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030010-3R",
+          "issued_on": "2024-04-12",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report (Wi-Fi)",
+            "zh-Hans": "EN 300 328 射频测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/frog-1/compliance/eu/ce-red-rf-wifi-report-ssp24030010-3r.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 122,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030010-4H",
+          "issued_on": "2024-04-12",
+          "valid_until": null,
+          "title": {
+            "en": "EN 50665 EMF Test Report",
+            "zh-Hans": "EN 50665 EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50665:2017",
+            "zh-Hans": "EN 50665:2017"
+          },
+          "path": "media/documents/frog-1/compliance/eu/ce-red-emf-report-ssp24030010-4h.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 123,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030009-1",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "EN IEC 62368-1 Safety Test Report",
+            "zh-Hans": "EN IEC 62368-1 安全测试报告"
+          },
+          "note": {
+            "en": "EN IEC 62368-1:2020+A11:2020",
+            "zh-Hans": "EN IEC 62368-1:2020+A11:2020"
+          },
+          "path": "media/documents/frog-1/compliance/eu/ce-red-safety-report-ssp24030009-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS24000830",
+      "issued_on": "2024-03-06",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 认证证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and 2015/863/EU",
+        "zh-Hans": "指令 2011/65/EU 与 2015/863/EU"
+      },
+      "path": "media/documents/frog-1/compliance/eu/rohs-certificate-zks24000830.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 125,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "DSP24030015-1",
+          "issued_on": "2024-03-06",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 测试报告"
+          },
+          "note": {
+            "en": "IEC 62321 series methods",
+            "zh-Hans": "IEC 62321 系列方法"
+          },
+          "path": "media/documents/frog-1/compliance/eu/rohs-test-report-dsp24030015-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP24030011C",
+      "issued_on": "2024-04-12",
+      "valid_until": null,
+      "title": {
+        "en": "FCC SDoC Certificate of Conformity",
+        "zh-Hans": "FCC SDoC 符合性证书"
+      },
+      "note": {
+        "en": "FCC Part 15 Subpart B",
+        "zh-Hans": "FCC Part 15 Subpart B"
+      },
+      "path": "media/documents/frog-1/compliance/na/fcc-sdoc-certificate-ssp24030011c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 130,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030011E",
+          "issued_on": "2024-04-12",
+          "valid_until": null,
+          "title": {
+            "en": "FCC SDoC Test Report",
+            "zh-Hans": "FCC SDoC 测试报告"
+          },
+          "note": {
+            "en": "FCC Part 15 Subpart B",
+            "zh-Hans": "FCC Part 15 Subpart B"
+          },
+          "path": "media/documents/frog-1/compliance/na/fcc-sdoc-test-report-ssp24030011e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 131,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Timco Engineering, Inc.",
+          "reference_no": "2AC7Z-ESPWROOM02",
+          "issued_on": "2016-12-22",
+          "valid_until": null,
+          "title": {
+            "en": "ESP-WROOM-02 FCC Module Certification",
+            "zh-Hans": "ESP-WROOM-02 FCC 模块认证"
+          },
+          "note": {
+            "en": "FCC ID: 2AC7Z-ESPWROOM02; Wi-Fi module",
+            "zh-Hans": "FCC ID：2AC7Z-ESPWROOM02；Wi-Fi 模块"
+          },
+          "path": "media/documents/frog-1/compliance/na/fcc-module-grant-esp-wroom-02.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "EMCCert Dr. RAŠEK GmbH",
+      "reference_no": "R 206-000519",
+      "issued_on": "2016-12-16",
+      "valid_until": null,
+      "title": {
+        "en": "TELEC Module Certification",
+        "zh-Hans": "TELEC 模块认证"
+      },
+      "note": {
+        "en": "Wi-Fi module ESP-WROOM-02; technical conformity mark R 206-000519; registration No. JU000519F",
+        "zh-Hans": "Wi-Fi 模块 ESP-WROOM-02；技术基准适合证明编号 R 206-000519；登记号 JU000519F"
+      },
+      "path": "media/documents/frog-1/compliance/jp/telec-module-certificate-r206-000519.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 133,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+      "reference_no": "1813C40039413101-M1",
+      "issued_on": "2024-09-09",
+      "valid_until": null,
+      "title": {
+        "en": "IP56 Ingress Protection Test Report",
+        "zh-Hans": "IP56 防护等级测试报告"
+      },
+      "note": {
+        "en": "Main unit CGF2W",
+        "zh-Hans": "主机 CGF2W"
+      },
+      "path": "media/documents/frog-1/compliance/global/ip56-test-report-1813c40039413101-m1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 134,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+      "reference_no": "1813C40039513101",
+      "issued_on": "2024-09-03",
+      "valid_until": null,
+      "title": {
+        "en": "IP68 Ingress Protection Test Report",
+        "zh-Hans": "IP68 防护等级测试报告"
+      },
+      "note": {
+        "en": "Temperature probe",
+        "zh-Hans": "温度探头"
+      },
+      "path": "media/documents/frog-1/compliance/global/ip68-test-report-1813c40039513101.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 135,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "PEKSZ202405311972LYY240001",
+      "issued_on": "2024-06-03",
+      "valid_until": "2024-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "航空运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Li-Fe AA FR6 battery packed with CGF2W; valid until 2024-12-31",
+        "zh-Hans": "锂铁电池 AA FR6 与 CGF2W 包装；有效期至 2024-12-31"
+      },
+      "path": "media/documents/frog-1/compliance/transport/air-transport-report-peksz202405311972lyy240001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 136,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "SEKSZ202405316270LYY000001",
+      "issued_on": "2024-06-03",
+      "valid_until": "2024-12-31",
+      "title": {
+        "en": "Sea Transport Identification and Classification Report",
+        "zh-Hans": "海运运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Not subject to these Regulations; valid until 2024-12-31",
+        "zh-Hans": "非限制性货物；有效期至 2024-12-31"
+      },
+      "path": "media/documents/frog-1/compliance/transport/sea-transport-report-seksz202405316270lyy000001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 137,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Shenzhen CCJC Technology Co., Ltd.",
+      "reference_no": "CCJC20241244401",
+      "issued_on": "2024-05-13",
+      "valid_until": null,
+      "title": {
+        "en": "UN38.3 Test Report",
+        "zh-Hans": "UN38.3 测试报告"
+      },
+      "note": {
+        "en": "Li-Fe battery AA FR6 1.5 V 2900 mAh",
+        "zh-Hans": "锂铁电池 AA FR6 1.5 V 2900 mAh"
+      },
+      "path": "media/documents/frog-1/compliance/transport/un38-3-report-ccjc20241244401.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 138,
+          "category": "transport",
+          "market": "GLOBAL",
+          "issuer": "Shenzhen CCJC Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": "2024-05-13",
+          "valid_until": null,
+          "title": {
+            "en": "UN38.3 Test Summary",
+            "zh-Hans": "UN38.3 试验概要"
+          },
+          "note": {},
+          "path": "media/documents/frog-1/compliance/transport/un38-3-summary.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Shenzhen CCJC Technology Co., Ltd.",
+      "reference_no": "CCJC20241244402",
+      "issued_on": "2024-05-13",
+      "valid_until": null,
+      "title": {
+        "en": "MSDS Report",
+        "zh-Hans": "MSDS 报告"
+      },
+      "note": {
+        "en": "Battery model AA FR6",
+        "zh-Hans": "电池型号 AA FR6"
+      },
+      "path": "media/documents/frog-1/compliance/transport/msds-ccjc20241244402.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 140,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP24050607-1",
+      "issued_on": "2024-05-25",
+      "valid_until": null,
+      "title": {
+        "en": "1.2 m Drop Test Report",
+        "zh-Hans": "1.2 米跌落测试报告"
+      },
+      "note": {
+        "en": "Package gross mass 11.9 kg",
+        "zh-Hans": "包装件毛重 11.9 kg"
+      },
+      "path": "media/documents/frog-1/compliance/transport/drop-test-report-dsp24050607-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "frog-1-first-inaccurate",
+      "question": {
+        "en": "The readings seem inaccurate right after I receive the product. What should I do?",
+        "zh-Hans": "刚拿到手，觉得读数不准怎么办？"
+      },
+      "answer": {
+        "en": "When the ambient temperature changes sharply (for example, when the parcel is brought indoors from outdoors), the Qingping Multi-Role Monitor Pro needs time to warm up or cool down to room temperature; let it stand for 20 minutes or more before checking the readings. Holding the product can affect temperature and humidity readings because of hand heat and sweat; avoid covering the sensor vents. In addition, while charging and for 30 minutes after charging, the rising body temperature can reduce temperature and humidity accuracy.",
+        "zh-Hans": "在所处环境的温度发生急剧变化时（例如刚由快递员从户外送到您家），青萍商用多功能检测仪需要一段时间来升高或降低到室内温度，请静置 20 分钟或更久之后再观察读数。将产品拿在手中时，手的温度及汗液会影响温湿度测量结果，请避免传感器通风口被手遮挡。另外，在充电过程中及充电完成后 30 分钟内，由于充电导致机身温度上升，会造成温湿度准确度有所降低。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "frog-1-accuracy",
+      "question": {
+        "en": "What is the reading accuracy?",
+        "zh-Hans": "读数的精确度是多少？"
+      },
+      "answer": {
+        "en": "Temperature resolution is 0.1°C with a typical error of ±0.5°C (at 0–50°C). Humidity resolution is 0.1% with a typical error of ±5% (at 10%–90% RH). Pressure resolution is 0.01 kPa with a typical error of ±0.05 kPa (at -20–50°C and 30–125 kPa). While charging and for 30 minutes after charging, the rising body temperature can reduce temperature and humidity accuracy.",
+        "zh-Hans": "温度的分度值是 0.1℃，典型误差是 ±0.5℃（在实际温度为 0–50℃ 时）；湿度的分度值是 0.1%，典型误差是 ±5%（在实际湿度为 10%–90% 时）；气压的分度值是 0.01 kPa，典型误差是 ±0.05 kPa（在温度为 -20–50℃、气压为 30–125 kPa 时）。另外，在充电过程中及充电完成后 30 分钟内，由于充电导致机身温度上升，会造成温湿度准确度有所降低。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "frog-1-outdoor-install",
+      "question": {
+        "en": "Can it be installed outdoors?",
+        "zh-Hans": "可以安装在户外吗？"
+      },
+      "answer": {
+        "en": "The Qingping Multi-Role Monitor Pro can be installed outdoors.",
+        "zh-Hans": "青萍商用多功能检测仪可以安装在户外。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "frog-1-coverage-area",
+      "question": {
+        "en": "What scenarios and coverage area are recommended so the readings reflect the surroundings accurately?",
+        "zh-Hans": "为保证数据较准确地反映周围环境，通常建议使用的场景和面积大小是？"
+      },
+      "answer": {
+        "en": "Because air temperature and humidity can be very uneven, in theory only a small volume (for example, 15 cm³) is perfectly accurate. In practice, indoor environments are usually more even. Areas away from HVAC equipment such as heaters, air conditioners, fans, humidifiers and dehumidifiers can be treated as uniform. We recommend one monitor per 30 m², and do not place it next to HVAC equipment unless you specifically want to monitor that equipment.",
+        "zh-Hans": "由于空气温湿度可能非常不均匀，理论上只有在一小块区域内（例如 15 立方厘米内）才是完全准确的。但一般情况下，室内环境不会那么不均匀。在距离暖气、空调、风扇、加湿器/抽湿机等暖通设备较远的地方，可以视为温湿度是均匀的。我们建议每 30 平方米放置一台，不要放在暖通设备旁边，除非需要专门监控这些设备。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "frog-1-variants",
+      "question": {
+        "en": "What is the difference between the Wi-Fi, 4G and NB-IoT versions?",
+        "zh-Hans": "Wi-Fi 版、4G 版、NB-IoT 版有什么区别？"
+      },
+      "answer": {
+        "en": "The Wi-Fi version connects over Wi-Fi, the 4G version over a 4G network, and the NB-IoT version over an NB-IoT network. The NB-IoT version currently sold supports China Mobile NB-IoT, and the 4G version supports China Mobile 4G.",
+        "zh-Hans": "Wi-Fi 版产品通过 Wi-Fi 联网，4G 版通过接入 4G 网络联网，NB-IoT 版通过接入 NB-IoT 网络联网。目前销售的 NB-IoT 版支持中国移动的 NB-IoT 网络，4G 版支持中国移动的 4G 网络。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-gateway",
+      "question": {
+        "en": "Does it need a gateway?",
+        "zh-Hans": "需要搭配网关吗？"
+      },
+      "answer": {
+        "en": "The Wi-Fi version does not need a gateway, but must connect to a 2.4 GHz Wi-Fi router or hotspot. The NB-IoT version requires NB-IoT network coverage (currently China Mobile NB-IoT). The 4G version requires 4G network coverage (currently China Mobile 4G).",
+        "zh-Hans": "Wi-Fi 版产品联网不需要网关，但需要连接 2.4GHz Wi-Fi 路由器或热点；NB-IoT 版产品联网需要使用环境已被 NB-IoT 网络（目前支持中国移动 NB-IoT 网络）覆盖；4G 版产品联网需要使用环境已被 4G 网络（目前支持中国移动 4G 网络）覆盖。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-always-online",
+      "question": {
+        "en": "Is it always connected to the internet?",
+        "zh-Hans": "是一直联网的吗？"
+      },
+      "answer": {
+        "en": "No. To save battery, the Qingping Multi-Role Monitor Pro connects periodically and reports once per hour by default. You can configure the reporting frequency, logging interval and threshold notification conditions, and view history, in the Qingping IoT app or website.",
+        "zh-Hans": "不是。为了节省电池电力，青萍商用多功能检测仪是定时联网的，默认联网上报频次为 1 小时一次。您可以通过青萍物联 app 或网站配置上报频次、数据记录间隔和超限通知条件，并查看历史数据。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-signal-status",
+      "question": {
+        "en": "How can I check the signal strength or whether it is connected?",
+        "zh-Hans": "如何查看信号强度或是否已联网？"
+      },
+      "answer": {
+        "en": "When the network signal strength is not shown, press the button on the side of the device to trigger a connection manually. The signal icon flashes while connecting; after a successful connection it stays solid for 10 seconds. If the connection fails, the icon flashes for a while and then turns off.",
+        "zh-Hans": "在青萍商用多功能检测仪未显示网络信号强度时，按下机身侧面按钮，可手动触发联网。联网过程中网络信号图标闪烁；联网成功后，网络信号图标会持续稳定显示 10 秒；如未成功联网，图标闪烁一段时间后会熄灭，不会持续稳定显示。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-cellular-cost",
+      "question": {
+        "en": "Do the NB-IoT and 4G versions require a subscription?",
+        "zh-Hans": "NB-IoT 版和 4G 版是否需要充值？"
+      },
+      "answer": {
+        "en": "The NB-IoT version includes 10 years of data (50 MB per year), and the 4G version includes 8 years (100 MB per year). At one report per hour, data use is about 37.11 MB per year. With a shorter reporting interval, usage may exceed the included allowance; a data package can be purchased in the Qingping IoT app.",
+        "zh-Hans": "NB-IoT 版青萍商用多功能检测仪包含 10 年流量费（50MB/年），4G 版包含 8 年流量费（100MB/年）。理论上每小时上报一次数据，每年的流量约为 37.11MB。设置更小的定时上报间隔时，流量可能会超出套餐额度，需使用青萍物联 app 购买流量包。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-cellular-sim",
+      "question": {
+        "en": "Do the NB-IoT and 4G versions need a SIM card?",
+        "zh-Hans": "NB-IoT 版和 4G 版需要插入 SIM 卡吗？"
+      },
+      "answer": {
+        "en": "No. They use an eSIM for China Mobile's NB-IoT network by default.",
+        "zh-Hans": "不需要。目前默认采用中国移动 NB-IoT 网络的 eSIM。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-mijia-support",
+      "question": {
+        "en": "Does it support Mi Home?",
+        "zh-Hans": "是否支持米家？"
+      },
+      "answer": {
+        "en": "No.",
+        "zh-Hans": "不支持。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-local-storage",
+      "question": {
+        "en": "How many records can the device store locally?",
+        "zh-Hans": "产品本地最多可存储多少条数据？"
+      },
+      "answer": {
+        "en": "Up to 2,880 sets of temperature, humidity and pressure data. At a logging interval of 15 minutes, that is up to 30 days of data. When storage is full, the oldest data is automatically overwritten by the newest data.",
+        "zh-Hans": "最多可存储 2880 组温湿度和气压数据。当数据记录粒度为每 15 分钟一次时，最多可存储 30 天的数据。存储已满时，最旧的数据会被最新的数据自动覆盖。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-global-use",
+      "question": {
+        "en": "Can it be used outside China?",
+        "zh-Hans": "在国外可以使用吗？"
+      },
+      "answer": {
+        "en": "The device charges over USB-C, so the device itself can be used in any country. However, some countries require electrical certification, and this product currently has no electrical certification outside China. Connectivity: the Wi-Fi version can connect abroad; the 4G and NB-IoT versions support mainland China only.",
+        "zh-Hans": "由于产品采用 USB-C 充电接口，产品本体可以在各国使用；但需要注意的是，有些国家对电器有认证要求，本产品目前没有中国以外地区的电器认证。关于联网查看：Wi-Fi 版可以在国外联网使用，4G 版和 NB-IoT 版只支持中国大陆。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "frog-1-screen-refresh",
+      "question": {
+        "en": "How often does the screen refresh?",
+        "zh-Hans": "屏幕多久刷新一次数据？"
+      },
+      "answer": {
+        "en": "The screen refreshes the reading once per second.",
+        "zh-Hans": "青萍商用多功能检测仪的屏幕每秒刷新 1 次读数。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "frog-1-mounting",
+      "question": {
+        "en": "Does it have a magnet or magnetic wall mount like the Qingping Bluetooth Thermometer/Hygrometer?",
+        "zh-Hans": "是否像青萍蓝牙温湿度计、米家蓝牙温湿度计那样带有磁铁或磁吸式墙贴？"
+      },
+      "answer": {
+        "en": "The Qingping Multi-Role Monitor Pro has a magnet. To mount it on a wall, use the included wall sticker: attach the sticker to the wall and hang the monitor on it.",
+        "zh-Hans": "青萍商用多功能检测仪带有磁铁。如要固定在墙上，您可以使用随包装附赠的墙贴：将墙贴粘在墙上之后，将青萍商用多功能检测仪悬挂在墙贴上。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "frog-1-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日第 8 日–15 日内，可免费享受换货或维修服务；自签收次日起 12 个月内，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "frog-1-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00–22:00；电话客服：400-697-2778（周一至周日 9:00–18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}

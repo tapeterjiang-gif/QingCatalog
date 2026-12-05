@@ -1,0 +1,1359 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "dany-1",
+  "model": "CGDN1",
+  "models": [
+    "CGDN1"
+  ],
+  "model_parts": {
+    "code": "DANY",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "Air Monitor Lite",
+    "zh-Hans": "空气检测仪Lite"
+  },
+  "summary": {
+    "en": "Qingping's first-generation desktop air monitor, tracking PM2.5, PM10, CO2, temperature and humidity.",
+    "zh-Hans": "青萍第一代桌面空气检测仪，监测 PM2.5、PM10、CO₂、温度与湿度。"
+  },
+  "description": {
+    "en": "Weighs 143 g, with a 2000 mAh battery, USB-C charging, Wi-Fi and Bluetooth 5.0.",
+    "zh-Hans": "重 143 克，配备 2000mAh 电池与 USB-C 接口，支持 Wi-Fi 与蓝牙 5.0。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "63.6 × 46 × 54.6",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "143",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "59.9 × 49.9 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "5 V ⎓ 1 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "charging_port",
+      "group": "power",
+      "name": {
+        "en": "Charging port",
+        "zh-Hans": "充电接口"
+      },
+      "value": "USB-C",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_capacity",
+      "group": "power",
+      "name": {
+        "en": "Battery capacity",
+        "zh-Hans": "电池容量"
+      },
+      "value": "2000",
+      "unit": "mAh",
+      "data_type": "number"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "可充电锂电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Wi-Fi",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "IEEE 802.11b/g/n 2.4 GHz",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家 / HomeKit",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "customization",
+      "group": "general",
+      "name": {
+        "en": "Customization",
+        "zh-Hans": "定制配置"
+      },
+      "value": "标准版",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "104 × 54 × 104",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "50",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "540 × 290 × 235",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "14.7",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 40.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 95.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    },
+    {
+      "type": "co2",
+      "name": {
+        "en": "CO₂",
+        "zh-Hans": "二氧化碳"
+      },
+      "range": {
+        "min": 400.0,
+        "max": 9999.0
+      },
+      "unit": "ppm",
+      "accuracy": null
+    },
+    {
+      "type": "pm25",
+      "name": {
+        "en": "PM2.5",
+        "zh-Hans": "PM2.5"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 500.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "pm10",
+      "name": {
+        "en": "PM10",
+        "zh-Hans": "PM10"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 500.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/dany-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 78,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2019-0500",
+      "issued_on": "2019-01-30",
+      "valid_until": "2023-05-25",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "Wi-Fi module ESP32-WROVER-B; CMIIT ID: 2018DP3125; valid until 2023-05-25",
+        "zh-Hans": "无线模块 ESP32-WROVER-B；CMIIT ID：2018DP3125；有效期至 2023-05-25"
+      },
+      "path": "media/documents/dany-1/compliance/cn/srrc-module-certificate-2019-0500.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 79,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS200900545-1",
+      "issued_on": "2020-10-14",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011",
+        "zh-Hans": "GB/T 26572-2011"
+      },
+      "path": "media/documents/dany-1/compliance/cn/rohs-test-report-zks200900545-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 80,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中国质量认证中心华南实验室",
+      "reference_no": "2020-GK-09152",
+      "issued_on": "2020-11-03",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Quality Inspection Report",
+        "zh-Hans": "GB 4943.1 质检报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2011; passed inspection",
+        "zh-Hans": "GB 4943.1-2011；检验结论合格"
+      },
+      "path": "media/documents/dany-1/compliance/cn/gb4943-test-report-2020-gk-09152.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 69,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS20002613",
+      "issued_on": "2020-10-15",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; Wi-Fi 2.4 GHz and Bluetooth",
+        "zh-Hans": "指令 2014/53/EU；覆盖 Wi-Fi 2.4 GHz 与蓝牙"
+      },
+      "path": "media/documents/dany-1/compliance/eu/ce-red-certificate-zks20002613.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 70,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900506-1",
+          "issued_on": "2020-10-15",
+          "valid_until": null,
+          "title": {
+            "en": "CE RF Test Report (Wi-Fi)",
+            "zh-Hans": "CE 射频测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/dany-1/compliance/eu/ce-red-rf-report-1-zks200900506-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 71,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900506-2",
+          "issued_on": "2020-10-15",
+          "valid_until": null,
+          "title": {
+            "en": "CE RF Test Report (Bluetooth)",
+            "zh-Hans": "CE 射频测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/dany-1/compliance/eu/ce-red-rf-report-2-zks200900506-2.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 72,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900506-3",
+          "issued_on": "2020-10-15",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMC Test Report",
+            "zh-Hans": "CE EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 / -17",
+            "zh-Hans": "EN 301 489-1 / -17"
+          },
+          "path": "media/documents/dany-1/compliance/eu/ce-red-emc-report-zks200900506-3.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 73,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900506-4",
+          "issued_on": "2020-10-15",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMF Test Report",
+            "zh-Hans": "CE EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50385:2017",
+            "zh-Hans": "EN 50385:2017"
+          },
+          "path": "media/documents/dany-1/compliance/eu/ce-red-emf-report-zks200900506-4.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 74,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900507-1",
+          "issued_on": "2020-12-31",
+          "valid_until": null,
+          "title": {
+            "en": "EN 62368-1 Safety Test Report",
+            "zh-Hans": "EN 62368-1 安全测试报告"
+          },
+          "note": {
+            "en": "EN 62368-1:2020+A11:2020",
+            "zh-Hans": "EN 62368-1:2020+A11:2020"
+          },
+          "path": "media/documents/dany-1/compliance/eu/ce-red-safety-report-zks200900507-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS20002587",
+      "issued_on": "2020-10-10",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 认证证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and 2015/863/EU",
+        "zh-Hans": "指令 2011/65/EU 与 2015/863/EU"
+      },
+      "path": "media/documents/dany-1/compliance/eu/rohs-certificate-zks20002587.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 76,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900546-1",
+          "issued_on": "2020-10-10",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 检测报告"
+          },
+          "note": {
+            "en": "IEC 62321 series methods",
+            "zh-Hans": "IEC 62321 系列方法"
+          },
+          "path": "media/documents/dany-1/compliance/eu/rohs-test-report-zks200900546-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS201000181-1",
+      "issued_on": "2020-11-13",
+      "valid_until": null,
+      "title": {
+        "en": "IEC 62133-2 Battery Safety Report",
+        "zh-Hans": "IEC 62133-2 电池安全报告"
+      },
+      "note": {
+        "en": "Cell ICR18500",
+        "zh-Hans": "电芯 ICR18500"
+      },
+      "path": "media/documents/dany-1/compliance/eu/battery-iec62133-report-zks201000181-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 81,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "MiCOM Labs",
+      "reference_no": "2AQ3F-CGDN1",
+      "issued_on": "2022-04-08",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Part 15C Certification (Wi-Fi)",
+        "zh-Hans": "FCC Part 15C 认证（Wi-Fi）"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGDN1; 2412–2462 MHz",
+        "zh-Hans": "FCC ID：2AQ3F-CGDN1；频段 2412–2462 MHz"
+      },
+      "path": "media/documents/dany-1/compliance/na/fcc-part15c-wifi-grant.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 82,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen HUAK Testing Technology Co., Ltd.",
+          "reference_no": "HK2203241179-2E",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "FCC Wi-Fi Test Report",
+            "zh-Hans": "FCC Wi-Fi 测试报告"
+          },
+          "note": {
+            "en": "47 CFR Part 15.247",
+            "zh-Hans": "47 CFR Part 15.247"
+          },
+          "path": "media/documents/dany-1/compliance/na/fcc-part15c-wifi-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 83,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen HUAK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "FCC MPE Report",
+            "zh-Hans": "FCC MPE 报告"
+          },
+          "note": {
+            "en": "RF exposure evaluation",
+            "zh-Hans": "射频暴露评估"
+          },
+          "path": "media/documents/dany-1/compliance/na/fcc-mpe-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 84,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen HUAK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "External Photographs",
+            "zh-Hans": "外观照片"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/na/fcc-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 85,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen HUAK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Internal Photographs",
+            "zh-Hans": "内部照片"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/na/fcc-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 86,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen HUAK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Label and Location",
+            "zh-Hans": "标签与位置"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/na/fcc-label-location.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "MiCOM Labs",
+      "reference_no": "2AQ3F-CGDN1",
+      "issued_on": "2022-04-08",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Part 15C Certification (Bluetooth EDR)",
+        "zh-Hans": "FCC Part 15C 认证（蓝牙 EDR）"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGDN1; 2402–2480 MHz",
+        "zh-Hans": "FCC ID：2AQ3F-CGDN1；频段 2402–2480 MHz"
+      },
+      "path": "media/documents/dany-1/compliance/na/fcc-part15c-edr-grant.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 88,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen HUAK Testing Technology Co., Ltd.",
+          "reference_no": "HK2203241179-1E",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "FCC Bluetooth EDR Test Report",
+            "zh-Hans": "FCC 蓝牙 EDR 测试报告"
+          },
+          "note": {
+            "en": "47 CFR Part 15.247",
+            "zh-Hans": "47 CFR Part 15.247"
+          },
+          "path": "media/documents/dany-1/compliance/na/fcc-part15c-edr-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "TIMCO Engineering, Inc.",
+      "reference_no": "217-210121",
+      "issued_on": "2021-03-25",
+      "valid_until": null,
+      "title": {
+        "en": "TELEC Certification",
+        "zh-Hans": "TELEC 认证"
+      },
+      "note": {
+        "en": "Certification body: TIMCO Engineering (RCB 217)",
+        "zh-Hans": "认证机构 TIMCO Engineering（RCB 217）"
+      },
+      "path": "media/documents/dany-1/compliance/jp/telec-certificate-217-210121.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 90,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS210200223-1",
+          "issued_on": "2021-03-19",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC 2.4 GHz Wi-Fi Test Report",
+            "zh-Hans": "TELEC 2.4 GHz Wi-Fi 测试报告"
+          },
+          "note": {
+            "en": "Item 19 of Article 2 Paragraph 1",
+            "zh-Hans": "Item 19 of Article 2 Paragraph 1"
+          },
+          "path": "media/documents/dany-1/compliance/jp/telec-report-wifi24.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 91,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS210200223-2",
+          "issued_on": "2021-03-19",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC BLE Test Report",
+            "zh-Hans": "TELEC BLE 测试报告"
+          },
+          "note": {
+            "en": "Item 19 of Article 2 Paragraph 1",
+            "zh-Hans": "Item 19 of Article 2 Paragraph 1"
+          },
+          "path": "media/documents/dany-1/compliance/jp/telec-report-ble.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 92,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "TELEC Test Setup Photographs",
+            "zh-Hans": "TELEC 测试布置照片"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/jp/telec-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 93,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "TELEC External Photographs",
+            "zh-Hans": "TELEC 外观照片"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/jp/telec-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 94,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "TELEC Internal Photographs",
+            "zh-Hans": "TELEC 内部照片"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/jp/telec-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "category": "certification",
+      "market": "KR",
+      "issuer": "National Radio Research Agency",
+      "reference_no": "R-R-QpB-CGDN1",
+      "issued_on": "2021-03-19",
+      "valid_until": null,
+      "title": {
+        "en": "KC Certification",
+        "zh-Hans": "KC 认证"
+      },
+      "note": {
+        "en": "Registration No. R-R-QpB-CGDN1; National Radio Research Agency",
+        "zh-Hans": "登记号 R-R-QpB-CGDN1；韩国国立电波研究院"
+      },
+      "path": "media/documents/dany-1/compliance/kr/kc-certificate-r-r-qpb-cgdn1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 96,
+          "category": "certification",
+          "market": "KR",
+          "issuer": "NTREE Co., Ltd.",
+          "reference_no": "N2103R-0665",
+          "issued_on": "2021-03-16",
+          "valid_until": null,
+          "title": {
+            "en": "KC EMC Test Report",
+            "zh-Hans": "KC EMC 测试报告"
+          },
+          "note": {
+            "en": "KN 301 489-1 / -17",
+            "zh-Hans": "KN 301 489-1 / -17"
+          },
+          "path": "media/documents/dany-1/compliance/kr/kc-emc-report-n2103r-0665.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 97,
+          "category": "certification",
+          "market": "KR",
+          "issuer": "NTREE Co., Ltd.",
+          "reference_no": "N2103R-0799",
+          "issued_on": "2021-03-18",
+          "valid_until": null,
+          "title": {
+            "en": "KC Radio Test Report",
+            "zh-Hans": "KC 无线测试报告"
+          },
+          "note": {
+            "en": "Low-power radio equipment",
+            "zh-Hans": "特定小功率无线设备"
+          },
+          "path": "media/documents/dany-1/compliance/kr/kc-radio-report-n2103r-0799.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "category": "certification",
+      "market": "KR",
+      "issuer": "Korea Testing Certification",
+      "reference_no": "XU100849-21041A",
+      "issued_on": "2021-04-16",
+      "valid_until": null,
+      "title": {
+        "en": "KC Battery Safety Confirmation",
+        "zh-Hans": "KC 电池安全确认书"
+      },
+      "note": {
+        "en": "Cell ICR18500; 3.7 V 2000 mAh",
+        "zh-Hans": "电芯 ICR18500；3.7 V 2000 mAh"
+      },
+      "path": "media/documents/dany-1/compliance/kr/kc-battery-confirmation-xu100849-21041a.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 99,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "PEKSZ202601300905LYY200001",
+      "issued_on": "2026-02-03",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "航空运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Rechargeable battery 18500-1S1P; valid until 2026-12-31",
+        "zh-Hans": "内置锂离子电池组 18500-1S1P；有效期至 2026-12-31"
+      },
+      "path": "media/documents/dany-1/compliance/transport/air-transport-report-peksz202601300905lyy200001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 100,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP2601741",
+      "issued_on": "2026-01-29",
+      "valid_until": null,
+      "title": {
+        "en": "Sea Transport Identification and Classification Report",
+        "zh-Hans": "海运运输条件鉴定报告"
+      },
+      "note": {
+        "en": "Rechargeable battery 18500-1S1P",
+        "zh-Hans": "内置锂离子电池组 18500-1S1P"
+      },
+      "path": "media/documents/dany-1/compliance/transport/sea-transport-report-dsp2601741.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 101,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Guangzhou CPUP Certification Technology Service Co., Ltd.",
+      "reference_no": "GDBL20251231UN01",
+      "issued_on": "2026-01-22",
+      "valid_until": null,
+      "title": {
+        "en": "UN38.3 Test Report",
+        "zh-Hans": "UN38.3 测试报告"
+      },
+      "note": {
+        "en": "Battery model 18500-1S1P; 3.7 V 2000 mAh",
+        "zh-Hans": "电池型号 18500-1S1P；3.7 V 2000 mAh"
+      },
+      "path": "media/documents/dany-1/compliance/transport/un38-3-report-gdbl20251231un01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 102,
+          "category": "transport",
+          "market": "GLOBAL",
+          "issuer": "Guangzhou CPUP Certification Technology Service Co., Ltd.",
+          "reference_no": "GDBL20260128TS01",
+          "issued_on": "2026-01-29",
+          "valid_until": null,
+          "title": {
+            "en": "UN38.3 Test Summary",
+            "zh-Hans": "UN38.3 测试概要"
+          },
+          "note": {},
+          "path": "media/documents/dany-1/compliance/transport/un38-3-summary-gdbl20260128ts01.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Guangzhou CPUP Certification Technology Service Co., Ltd.",
+      "reference_no": "GDBL20251231D01",
+      "issued_on": "2026-01-22",
+      "valid_until": null,
+      "title": {
+        "en": "1.2 m Drop Test Report",
+        "zh-Hans": "1.2 米跌落测试报告"
+      },
+      "note": {
+        "en": "Battery model 18500-1S1P",
+        "zh-Hans": "电池型号 18500-1S1P"
+      },
+      "path": "media/documents/dany-1/compliance/transport/drop-test-report-gdbl20251231d01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 104,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Guangzhou CPUP Certification Technology Service Co., Ltd.",
+      "reference_no": "GDBL20251231DM01",
+      "issued_on": "2026-01-22",
+      "valid_until": null,
+      "title": {
+        "en": "Stacking Test Report",
+        "zh-Hans": "堆码测试报告"
+      },
+      "note": {
+        "en": "Battery model 18500-1S1P",
+        "zh-Hans": "电池型号 18500-1S1P"
+      },
+      "path": "media/documents/dany-1/compliance/transport/stacking-test-report-gdbl20251231dm01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "dany-1-co2-meaning",
+      "question": {
+        "en": "Why is measuring CO₂ important?",
+        "zh-Hans": "测量二氧化碳的意义是什么？"
+      },
+      "answer": {
+        "en": "Indoor CO₂ mainly comes from human breathing. When indoor CO₂ is above 1,000 ppm, some people may feel drowsy. Above 2,000 ppm, some people may experience nausea and headaches. Above 5,000 ppm, avoid staying in the environment for more than 8 hours. Opening windows or using a ventilation system can effectively reduce indoor CO₂ levels.",
+        "zh-Hans": "室内二氧化碳主要来自人的呼吸。当室内二氧化碳高于 1000 ppm 时，有些人可能会出现困倦的感觉。当高于 2000 ppm 时，有些人可能会出现恶心和头疼的症状。当高于 5000 ppm 时，请避免在该环境下停留超过 8 小时。开窗通风或打开新风换气设备可有效降低室内二氧化碳浓度。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "dany-1-first-use-accuracy",
+      "question": {
+        "en": "I just received the device and the readings seem inaccurate. What should I do?",
+        "zh-Hans": "刚刚收到设备，觉得数值不准怎么办？"
+      },
+      "answer": {
+        "en": "To reduce the effects of heat while charging, holding the device and moving it to a new environment, keep the device plugged in after a full charge and let it sit in a wind-free environment for 20 minutes before checking the readings. As a rule of thumb, a temperature difference of ±0.8°C (within 1.6°C) and a humidity difference of ±8% (within 16%) indicate good consistency. Transportation may also affect the CO₂ sensor. If the readings are abnormal after delivery, add the device in the Qingping+ app and choose Reset CO₂ sensor in Device management.",
+        "zh-Hans": "为了减少充电时发热、手持设备、移动至新环境等因素的影响，请在充满电后持续接电，将设备放在无风的环境中静置 20 分钟后再观察读数。通常，温度有 ±0.8℃ 的差异（即相差在 1.6℃ 以内）、湿度有 ±8%（即相差在 16% 以内）的差异算一致性比较好。另外，运输过程可能会对 CO₂ 传感器有影响，如收货后读数异常，可在青萍+ app 中添加设备后，从「设备管理」中选择「重置 CO₂ 传感器」即可。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "dany-1-humidity-compare",
+      "question": {
+        "en": "Why are the readings quite different from those of other hygrometers at home?",
+        "zh-Hans": "为什么和家里其他温湿度计测得的数值差异较大？"
+      },
+      "answer": {
+        "en": "Please note the precautions for a newly received device. To compare the consistency of different devices, place them together in a completely wind-free indoor environment, 20 cm apart, and let them stand for 30 minutes before checking. Temperature and humidity often differ between rooms, and direct airflow from air conditioners or fans can also affect measurement accuracy.",
+        "zh-Hans": "请留意设备刚收到时的注意事项。另外，要比较不同设备读数的一致性，需将待比较的温湿度检测设备一起放在完全无风的室内环境下、彼此相距 20 厘米，静置 30 分钟后再观察。不同房间的温湿度有差异是很常见的，另外，被空调或风扇直吹也会影响设备测量温湿度的准确性。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "dany-1-self-heating",
+      "question": {
+        "en": "Does the device's own heat affect temperature and humidity accuracy?",
+        "zh-Hans": "设备自身发热是否会影响温湿度测量准确性？"
+      },
+      "answer": {
+        "en": "Yes, it does, but the Qingping Air Monitor Lite has a built-in compensation algorithm to eliminate this effect, so the temperature and humidity readings shown on the device are accurate.",
+        "zh-Hans": "的确有影响，但青萍空气检测仪 Lite 内置了完善的补偿算法来消除这种影响，设备实际显示的温湿度读数是准确的。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "dany-1-coverage-area",
+      "question": {
+        "en": "What area can one monitor effectively cover?",
+        "zh-Hans": "一台检测仪的有效检测面积是多少？"
+      },
+      "answer": {
+        "en": "The coverage depends on how evenly the air is distributed in the room. Living rooms and bedrooms are usually fairly even, as long as the device is not placed next to an air conditioner or heater (where the temperature differs greatly from the rest of the room) or next to a humidifier (where the humidity differs greatly). If the air is uneven, for example with a humidifier on one side (higher humidity) and an electric heater on the other (lower humidity), the Qingping Air Monitor Lite cannot accurately reflect the room temperature and humidity. The same applies to PM2.5, PM10 and CO₂; for example, if someone is smoking on one side and a powerful purifier is running on the other, PM2.5 will not be uniform.",
+        "zh-Hans": "检测面积取决于房间内空气情况是否均匀。一般情况下，客厅和卧室的环境是比较均匀的，只要没放在空调或暖气旁边（这样温度和房间内其他区域差异较大）、没放在加湿器旁边（这样湿度和房间内其他区域差异较大）。如果房间空气情况不均匀，例如一侧有加湿器（湿度变高），另一侧开了电暖气（湿度降低），则青萍空气检测仪 Lite 无法准确反映房间的温湿度情况。PM2.5、PM10、二氧化碳也是类似的，例如一侧有人在抽烟，另一侧开了强力的净化器，那么 PM2.5 就不均匀。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "dany-1-humidifier-pm25",
+      "question": {
+        "en": "Why does the PM2.5 reading spike when I turn on a humidifier?",
+        "zh-Hans": "为什么开启加湿器后 PM2.5 读数会爆表？"
+      },
+      "answer": {
+        "en": "Some water droplets sprayed by an ultrasonic humidifier are similar in size to PM2.5 particles, which often causes laser PM2.5 sensors to show a sharp increase. Humidifiers that emit a white mist are usually ultrasonic; an evaporative humidifier is recommended.",
+        "zh-Hans": "超声波式加湿器工作时喷出的部分水珠的体积与 PM2.5 颗粒近似，常会导致激光式 PM2.5 传感器读数急剧升高。（工作时喷出白色水雾的通常是超声波式加湿器，建议选用湿膜蒸发式加湿器。）"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "dany-1-remote-view",
+      "question": {
+        "en": "Can I view the air conditions at home remotely?",
+        "zh-Hans": "支持远程查看家里空气情况吗？"
+      },
+      "answer": {
+        "en": "Yes. Install the Qingping+, Mi Home or Apple Home app on your phone, add your Qingping Air Monitor Lite, and you can view the readings remotely. Remote viewing through the Apple Home app requires a HomeKit hub, such as a HomePod or Apple TV.",
+        "zh-Hans": "支持。您可以在手机上安装「青萍+」「米家」或苹果「家庭」app，添加您购买的青萍空气检测仪 Lite，然后就可以远程查看了。通过苹果「家庭」app 远程查看，需配备 HomeKit 中枢设备，如 HomePod 或 Apple TV。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-mijia-automation",
+      "question": {
+        "en": "Does it work with Mi Home automation?",
+        "zh-Hans": "支持和米家设备联动吗？"
+      },
+      "answer": {
+        "en": "Yes. After adding the Qingping Air Monitor Lite to the Mi Home app, you can create automations in Mi Home to link it with your other devices.",
+        "zh-Hans": "支持。添加青萍空气检测仪 Lite 到米家 app 之后，您可以在米家 app 中创建自动化，让青萍空气检测仪 Lite 和您的其他设备联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-offline-use",
+      "question": {
+        "en": "Does it require an internet connection?",
+        "zh-Hans": "必须联网使用吗？"
+      },
+      "answer": {
+        "en": "No. You can use the air monitoring functions normally without an internet connection.",
+        "zh-Hans": "不是必须的，不联网也可以正常使用空气监测功能。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-xiaoai-broadcast",
+      "question": {
+        "en": "Does Xiaoai support voice announcements?",
+        "zh-Hans": "支持小爱播报吗？"
+      },
+      "answer": {
+        "en": "Xiaoai currently supports announcements for PM2.5, CO₂, temperature and humidity, but not PM10.",
+        "zh-Hans": "目前支持 PM2.5、二氧化碳、温度、湿度的小爱播报，暂不支持 PM10。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-history-data",
+      "question": {
+        "en": "How much history can the app show? Can I export it?",
+        "zh-Hans": "App 支持查看多久的历史数据？支持历史记录导出吗？"
+      },
+      "answer": {
+        "en": "Mi Home and Qingping+ can show the last 24 hours at 15-minute intervals and the last 30 days at 1-day intervals. The Qingping+ app can export the last 30 days of history at 15-minute intervals.",
+        "zh-Hans": "米家、青萍+ 支持查看最近 24 小时颗粒度 15 分钟、最近 30 天颗粒度 1 天的历史数据，青萍+ app 支持导出最近 30 天颗粒度 15 分钟的历史数据。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-multi-mode",
+      "question": {
+        "en": "Can the monitor work in HomeKit, Mi Home and Qingping+ modes at the same time?",
+        "zh-Hans": "是否可以同时工作在 HomeKit、米家和青萍+ 等多种模式下？"
+      },
+      "answer": {
+        "en": "The Qingping Air Monitor Lite can be in only one of these three modes at a time: 1) Apple HomeKit mode: add the device via the Apple Home app or the iOS Qingping+ app by choosing Apple HomeKit; you can then view or manage it in the Home or Qingping+ app. 2) Qingping+ mode: add the device via the Qingping+ app (choose Qingping protocol on iOS, or simply add it on Android); it can then be viewed or managed only in the Qingping+ app. 3) Mi Home mode: add the device via the Mi Home app; it can then be viewed or managed only in Mi Home. To pair again, press and hold the touch bar on top of the monitor for 8 seconds until a large Wi-Fi icon appears on the screen to enter pairing mode.",
+        "zh-Hans": "青萍空气检测仪 Lite 同时只能处于这 3 种模式中的一种：1）Apple HomeKit 模式：通过苹果「家庭」app 或 iOS 版「青萍+」app 选择 Apple HomeKit 连接模式添加设备，之后可用「家庭」或「青萍+」app 查看或管理设备；2）「青萍+」模式：通过 iOS 版「青萍+」app 选择「青萍协议」添加设备，或在 Android 版「青萍+」里添加设备，之后仅可用「青萍+」app 查看或管理设备；3）米家模式：通过「米家」app 添加设备，之后仅可用「米家」app 查看或管理设备。重新配对时，需要先长按青萍空气检测仪 Lite 顶部的触摸条 8 秒，让屏幕显示一个大 Wi-Fi 图标，进入配对模式。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-homekit-troubleshooting",
+      "question": {
+        "en": "I cannot add the device to HomeKit. What should I do?",
+        "zh-Hans": "无法添加到 HomeKit，怎么办？"
+      },
+      "answer": {
+        "en": "Before adding the Qingping Air Monitor Lite to Apple Home, make sure your iPhone is connected to a 2.4 GHz Wi-Fi network and press and hold the touch bar on top of the monitor until a large Wi-Fi icon appears on the screen. If you still cannot add it, download Qingping+ from the App Store or update it to the latest version, then add the product in Qingping+ and select Qingping Air Monitor Lite, choose Apple HomeKit, tap Cannot add at the bottom of the screen, then choose Repair firmware and follow the on-screen instructions.",
+        "zh-Hans": "在将青萍空气检测仪 Lite 添加到苹果「家庭」之前，请确保：您的 iPhone 已连接 2.4GHz 的 Wi-Fi；长按青萍空气检测仪 Lite 顶部的触摸条，直至它的屏幕显示一个大 Wi-Fi 图标。如果仍然无法添加，请在 App Store 下载「青萍+」，或升级「青萍+」app 为最新版，然后在「青萍+」里添加产品，选择「青萍空气检测仪 Lite」，然后选择「Apple HomeKit」，然后在界面底部选择「无法添加」，然后在之后的界面上选择「修复固件」，之后根据界面提示操作应可修复。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-homekit-white-screen",
+      "question": {
+        "en": "Why does the monitor screen turn white when I add it with the Home app?",
+        "zh-Hans": "为什么使用家庭 app 添加设备时，检测仪的屏幕会显示白色？"
+      },
+      "answer": {
+        "en": "This is likely because your iOS version is older. When adding a device with the Home app, the device is automatically identified, and a white screen is a normal indication that the air monitor is being identified.",
+        "zh-Hans": "应该是您的 iOS 系统版本较低，在使用「家庭」app 添加设备时，会自动「识别」设备，而屏幕显示白色是空气检测仪被「识别」的表现，这是正常的。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dany-1-charging-time",
+      "question": {
+        "en": "How long does it take to fully charge the Qingping Air Monitor Lite?",
+        "zh-Hans": "青萍空气检测仪 Lite 充满电大约需要多久？"
+      },
+      "answer": {
+        "en": "The device needs to be charged before first use and takes about 4 hours to reach a full charge. We recommend keeping it connected to power. The Qingping Air Monitor Lite has laptop-like power management, so this will not damage the battery.",
+        "zh-Hans": "本产品首次使用需进行充电，大约 4 小时可充满。建议一直连接电源使用，青萍空气检测仪 Lite 内置类似笔记本电脑的电源管理功能，这样并不会损伤电池。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dany-1-auto-shutdown",
+      "question": {
+        "en": "Why does the device turn off shortly after I unplug it?",
+        "zh-Hans": "为什么刚刚拔掉电源不久，设备就关机了？"
+      },
+      "answer": {
+        "en": "To save power, the device is set to turn off automatically after 30 minutes of inactivity by default. You can change this in the app. From a full charge to automatic shutdown, the Qingping Air Monitor Lite can run for about 7 hours on battery.",
+        "zh-Hans": "为了节省电量，设备默认设置 30 分钟内无操作自动关机，您可根据需要在 app 中修改相关设置。从充满电到自动关机，青萍空气检测仪 Lite 能待机约 7 小时。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dany-1-standby",
+      "question": {
+        "en": "How long does the battery last?",
+        "zh-Hans": "待机时间多久？"
+      },
+      "answer": {
+        "en": "From a full charge to automatic shutdown, the Qingping Air Monitor Lite can run for about 7 hours on battery. We recommend keeping it connected to power. The Qingping Air Monitor Lite has laptop-like power management, so this will not damage the battery.",
+        "zh-Hans": "从充满电到自动关机，青萍空气检测仪 Lite 能待机约 7 小时。建议一直连接电源使用，青萍空气检测仪 Lite 内置了类似笔记本电脑的电源管理功能，这样并不会损伤电池。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dany-1-no-adapter",
+      "question": {
+        "en": "Why is there no power adapter in the box?",
+        "zh-Hans": "为什么没有电源适配器？"
+      },
+      "answer": {
+        "en": "The sensors, screen and structural materials of the Qingping Air Monitor Lite are all high-quality for an air monitor, and its price is already relatively high. To reduce costs for users, we do not include a power adapter; you can use any common 5 V USB power source.",
+        "zh-Hans": "青萍空气检测仪 Lite 采用的传感器、屏幕、结构材料，在空气检测仪领域均属高品质，售价已相对较高，为减少用户支出，我们没有随包装附赠电源适配器，用户可使用随处可见的输出电压为 5V 的 USB 电源为它供电。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dany-1-adapter-spec",
+      "question": {
+        "en": "Can I use a power adapter other than 5 V ⎓ 1 A? Will it affect the monitor?",
+        "zh-Hans": "可以使用 5V ⎓ 1A 以外的电源适配器吗？对检测仪有影响吗？"
+      },
+      "answer": {
+        "en": "We recommend a power adapter with an output voltage of 5 V and an output current of at least 1 A. If the voltage does not match, the device will not work and may even be damaged. If the current is insufficient, the device may not work. An output current above 1 A is fine and has no effect.",
+        "zh-Hans": "建议使用输出电压为 5V、输出电流 ≥1A 的电源适配器。输出电压不匹配时，设备无法工作，甚至会损伤设备。输出电流不足时，设备可能无法工作。输出电流超出 1A 则没有关系（没有任何影响）。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dany-1-long-term-accuracy",
+      "question": {
+        "en": "Can the monitor maintain its accuracy over time?",
+        "zh-Hans": "使用时间久了，可以一直保证检测的精确度吗？"
+      },
+      "answer": {
+        "en": "We offer a 1-year warranty. In normal indoor environments, this product can be used for more than 3 years, and accuracy typically does not degrade within 3 years. However, this is an estimate, not a warranty commitment.",
+        "zh-Hans": "我们承诺 1 年保修。在常见居室环境下，本产品可以使用 3 年以上，通常 3 年内不会出现精确度降低的问题，但这并不是保修承诺，只是一种估算。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "dany-1-dust",
+      "question": {
+        "en": "Will dust buildup affect measurement accuracy over time?",
+        "zh-Hans": "使用时间久了，里面堆积灰尘会影响测量精度吗？"
+      },
+      "answer": {
+        "en": "Please do not use the device in very dusty environments. We offer a 1-year warranty. In normal indoor environments, this product can be used for more than 3 years, and accuracy typically does not degrade within 3 years. However, this is an estimate, not a warranty commitment.",
+        "zh-Hans": "请不要在灰尘较为严重的环境下使用。我们承诺 1 年保修。在常见居室环境下，本产品可以使用 3 年以上，通常 3 年内不会出现精确度降低的问题，但这并不是保修承诺，只是一种估算。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    }
+  ]
+}

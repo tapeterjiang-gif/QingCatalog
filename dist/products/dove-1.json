@@ -1,0 +1,738 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "dove-1",
+  "model": "CGD1",
+  "models": [
+    "CGD1"
+  ],
+  "model_parts": {
+    "code": "DOVE",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Bluetooth Alarm Clock",
+    "zh-Hans": "青萍蓝牙闹钟"
+  },
+  "summary": {
+    "en": "A Bluetooth alarm clock with temperature and humidity display, Bluetooth 5.0 and two AA batteries.",
+    "zh-Hans": "带温湿度显示的蓝牙闹钟，支持蓝牙 5.0，使用 2 节 AA 电池。"
+  },
+  "description": {
+    "en": "Shows time, temperature and humidity, connects to the Qingping app over Bluetooth, and supports alarms and hourly chimes.",
+    "zh-Hans": "显示时间、温度与湿度，可通过蓝牙接入青萍 App，并支持闹钟与整点报时。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "80.3 × 41 × 83",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "99",
+      "unit": "g",
+      "data_type": "number",
+      "note": "不含电池"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "61 × 61 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "2 节 AA 电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "蓝牙",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "81.5 × 41.5 × 104",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "50",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "435 × 235 × 240",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "9.3",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -9.9,
+        "max": 49.9
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 100.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/dove-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 105,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP24030267C",
+      "issued_on": "2024-04-09",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; Bluetooth 2.4 GHz",
+        "zh-Hans": "指令 2014/53/EU；蓝牙 2.4 GHz"
+      },
+      "path": "media/documents/dove-1/compliance/eu/ce-red-certificate-ssp24030267c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 106,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030267-1E",
+          "issued_on": "2024-04-03",
+          "valid_until": null,
+          "title": {
+            "en": "EMC Test Report",
+            "zh-Hans": "EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 / -17",
+            "zh-Hans": "EN 301 489-1 / -17"
+          },
+          "path": "media/documents/dove-1/compliance/eu/ce-red-emc-report-ssp24030267-1e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 107,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030267-2R",
+          "issued_on": "2024-04-03",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report",
+            "zh-Hans": "EN 300 328 射频测试报告"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/dove-1/compliance/eu/ce-red-rf-report-ssp24030267-2r.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 108,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030267-3H",
+          "issued_on": "2024-04-03",
+          "valid_until": null,
+          "title": {
+            "en": "EN 50663 EMF Test Report",
+            "zh-Hans": "EN 50663 EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50663:2017",
+            "zh-Hans": "EN 50663:2017"
+          },
+          "path": "media/documents/dove-1/compliance/eu/ce-red-emf-report-ssp24030267-3h.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 109,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030266-1",
+          "issued_on": "2024-04-07",
+          "valid_until": null,
+          "title": {
+            "en": "EN IEC 62368-1 Safety Test Report",
+            "zh-Hans": "EN IEC 62368-1 安全测试报告"
+          },
+          "note": {
+            "en": "EN IEC 62368-1:2020+A11:2020",
+            "zh-Hans": "EN IEC 62368-1:2020+A11:2020"
+          },
+          "path": "media/documents/dove-1/compliance/eu/ce-red-safety-report-ssp24030266-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "PHOENIX TESTLAB GmbH",
+      "reference_no": "2AQ3F-CGD1",
+      "issued_on": "2019-09-23",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Part 15C Certification",
+        "zh-Hans": "FCC Part 15C 认证"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGD1; 2402–2480 MHz",
+        "zh-Hans": "FCC ID：2AQ3F-CGD1；频段 2402–2480 MHz"
+      },
+      "path": "media/documents/dove-1/compliance/na/fcc-part15c-grant.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 111,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "ATE20191316",
+          "issued_on": "2019-09-02",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Test Report",
+            "zh-Hans": "FCC 测试报告"
+          },
+          "note": {
+            "en": "47 CFR Part 15C",
+            "zh-Hans": "47 CFR Part 15C"
+          },
+          "path": "media/documents/dove-1/compliance/na/fcc-part15c-test-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 112,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "External Photographs",
+            "zh-Hans": "外观照片"
+          },
+          "note": {},
+          "path": "media/documents/dove-1/compliance/na/fcc-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 113,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Internal Photographs",
+            "zh-Hans": "内部照片"
+          },
+          "note": {},
+          "path": "media/documents/dove-1/compliance/na/fcc-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 114,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": null,
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Photographs",
+            "zh-Hans": "测试照片"
+          },
+          "note": {},
+          "path": "media/documents/dove-1/compliance/na/fcc-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "PEKSZ202601232762LYY680001",
+      "issued_on": "2026-01-29",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "航空运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "LR6 AA alkaline battery packed with CGD1; valid until 2026-12-31",
+        "zh-Hans": "LR6 AA 碱性电池随 CGD1 包装；有效期至 2026-12-31"
+      },
+      "path": "media/documents/dove-1/compliance/transport/air-transport-report-peksz202601232762lyy680001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 116,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "SEKSZ202601232474LYY720001",
+      "issued_on": "2026-01-29",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Sea Transport Identification and Classification Report",
+        "zh-Hans": "海运运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Not subject to these Regulations; valid until 2026-12-31",
+        "zh-Hans": "非限制性货物；有效期至 2026-12-31"
+      },
+      "path": "media/documents/dove-1/compliance/transport/sea-transport-report-seksz202601232474lyy720001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 117,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP25120468-1",
+      "issued_on": null,
+      "valid_until": null,
+      "title": {
+        "en": "MSDS Report",
+        "zh-Hans": "MSDS 报告"
+      },
+      "note": {
+        "en": "Battery model LR6 AA 1.5 V",
+        "zh-Hans": "电池型号 LR6 AA 1.5 V"
+      },
+      "path": "media/documents/dove-1/compliance/transport/msds-ssp25120468-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "dove-1-time-sync",
+      "question": {
+        "en": "How is the time synchronized?",
+        "zh-Hans": "如何对时？"
+      },
+      "answer": {
+        "en": "After adding the Qingping Bluetooth Alarm Clock in the Mi Home app, each time you open its page in Mi Home, your phone automatically connects over Bluetooth and synchronizes the time. Keep your phone within 5 meters of the clock during the operation.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙闹钟后，每次打开米家 app 的青萍蓝牙闹钟界面，手机都会自动通过蓝牙连接青萍蓝牙闹钟，自动完成对时。操作时，请保持您的手机和青萍蓝牙闹钟距离小于 5 米。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dove-1-mijia-automation",
+      "question": {
+        "en": "How do I link the clock with other Mi Home devices?",
+        "zh-Hans": "如何与其他米家设备联动？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home, open its page; the phone connects over Bluetooth automatically. Tap … in the top-right corner, open settings and choose Smart scenes to create automations with other Mi Home devices.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙闹钟后，打开米家 app 里的青萍蓝牙闹钟界面，手机会自动通过蓝牙连接青萍蓝牙闹钟，之后点击手机界面右上角的「…」进入设置界面，点击「智能场景」，即可创建与其他米家设备的联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dove-1-gateway-data-lag",
+      "question": {
+        "en": "Why does the temperature and humidity on the Mi Home card differ from the detail page when a Bluetooth gateway is connected?",
+        "zh-Hans": "已连接蓝牙网关时，为何在 app 主界面的卡片上看到的温湿度和详情界面看到的不一样？"
+      },
+      "answer": {
+        "en": "When a gateway is connected, it uploads temperature and humidity data to the server every 10–15 minutes, and the Mi Home card shows data from the server. If the clock is near your phone, the detail page shows data received directly from the clock over Bluetooth, which is newer than the server data. This time difference can make the readings on the card and the detail page differ.",
+        "zh-Hans": "已连接网关时，网关会每隔 10～15 分钟自动向服务器上报一次温湿度数据，app 主界面显示的是从服务器获取的数据；如果青萍蓝牙闹钟就在您手机旁边，查看产品详情界面时，该界面显示的是直接从青萍蓝牙闹钟接收的温湿度数据，会比服务器数据更新。由于这个时间差，app 主界面卡片和详情界面上显示的读数有时会有差异。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "dove-1-standalone-benefit",
+      "question": {
+        "en": "What are the benefits of a dedicated alarm clock compared with using a phone?",
+        "zh-Hans": "相比用手机当闹钟，独立闹钟的好处是什么？"
+      },
+      "answer": {
+        "en": "Using a phone as an alarm clock means bringing it to the bedside, and engaging content on the phone may keep you up late. For students and professionals alike, a dedicated alarm clock helps you go to bed earlier.",
+        "zh-Hans": "用手机当闹钟，势必要将手机带到床边，手机里精彩的内容可能会导致您太晚入睡。无论是学生还是职场人士，使用独立闹钟对早睡都很有帮助。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-set-alarm",
+      "question": {
+        "en": "How do I set an alarm?",
+        "zh-Hans": "如何设置闹钟？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home, open its page; the phone connects over Bluetooth automatically. You can then add, edit or delete alarms on the phone. When setting an alarm, choose whether it repeats, which days from Monday to Sunday it repeats, and whether to enable Snooze (the alarm pauses and rings again after 10 minutes). Keep your phone within 5 meters of the clock.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙闹钟后，打开米家 app 的青萍蓝牙闹钟界面，手机会自动通过蓝牙连接青萍蓝牙闹钟，之后您可在手机界面上添加或修改、删除闹钟。设置闹钟时，您可以选择是否重复、从周一到周日哪天重复，还可以选择是否打开「稍后提醒」（闹铃暂停后过 10 分钟再响）。操作时，请保持您的手机和青萍蓝牙闹钟距离小于 5 米。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-independent-operation",
+      "question": {
+        "en": "Can the clock work independently after alarms are set?",
+        "zh-Hans": "设好闹钟后，青萍蓝牙闹钟能独立工作吗？"
+      },
+      "answer": {
+        "en": "Yes. After configuration in Mi Home, the clock works independently according to the settings; it does not need to stay connected to the phone until you change the settings.",
+        "zh-Hans": "可以。通过米家 app 完成相关设置后，青萍蓝牙闹钟即会按照设置来独立工作，无需一直连接手机，直至您需要修改设置。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-stop-alarm",
+      "question": {
+        "en": "How do I stop the alarm when it rings?",
+        "zh-Hans": "闹铃响起时，如何让它停止？"
+      },
+      "answer": {
+        "en": "For an alarm without Snooze, press the top of the clock once to stop it. For an alarm with Snooze enabled, press once to pause it (it rings again after 10 minutes), or press twice to stop it completely.",
+        "zh-Hans": "对于未启用「稍后提醒」（暂停后过 10 分钟再响）的闹铃，从顶部向下按一下青萍蓝牙闹钟即可停止；对于启用了「稍后提醒」的闹铃，从顶部向下按一下青萍蓝牙闹钟可暂停响铃（10 分钟后仍会再响），按两下可完全停止。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-disable-all-alarms",
+      "question": {
+        "en": "How can family members turn off all alarms when the paired phone owner is away?",
+        "zh-Hans": "已配对手机的主人不在家时，如有忘记关闭的每天都会响的闹钟，家人如何关闭？"
+      },
+      "answer": {
+        "en": "Press and hold the top of the clock for 6 seconds to turn off all alarms; hold again for 6 seconds to turn them back on. A note on the bottom of the clock describes this operation.",
+        "zh-Hans": "从顶部向下按住青萍蓝牙闹钟 6 秒，即可关闭所有闹钟（再次按住 6 秒，可重新开启）。在机身底部可看到这项操作的提示。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-backlight-on",
+      "question": {
+        "en": "How do I turn on the backlight?",
+        "zh-Hans": "如何让背光亮起？"
+      },
+      "answer": {
+        "en": "With sufficient battery power, press the top of the clock once to turn on the backlight.",
+        "zh-Hans": "在青萍蓝牙闹钟已装入电量充足的电池的情况下，从顶部向下按青萍蓝牙闹钟，即可点亮背光。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-backlight-duration",
+      "question": {
+        "en": "How do I change how long the backlight stays on?",
+        "zh-Hans": "如何修改背光亮起的时长？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home, open its page; the phone connects over Bluetooth automatically. Tap … in the top-right corner, open settings and choose Device display settings to change how long the backlight stays on, from off to 30 seconds. Keep your phone within 5 meters of the clock.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙闹钟后，打开米家 app 的青萍蓝牙闹钟界面，手机会自动通过蓝牙连接青萍蓝牙闹钟，之后点击手机界面右上角的「…」进入设置界面，选择「设备显示设置」，即可修改背光持续的时长，可选范围从不亮到持续亮 30 秒。操作时，请保持您的手机和青萍蓝牙闹钟距离小于 5 米。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-night-brightness",
+      "question": {
+        "en": "How do I adjust the night backlight brightness?",
+        "zh-Hans": "如何修改夜间背光亮度？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home, open its page and tap … in the top-right corner, then choose Device display settings to find Night screen brightness. Keep your phone within 5 meters of the clock.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙闹钟后，打开米家 app 的青萍蓝牙闹钟界面，手机会自动通过蓝牙连接青萍蓝牙闹钟，之后点击手机界面右上角的「…」进入设置界面，选择「设备显示设置」，即可看到「夜间屏幕灯光亮度」相关设置。操作时，请保持您的手机和青萍蓝牙闹钟距离小于 5 米。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-ringtone-volume",
+      "question": {
+        "en": "How do I change the alarm sound or volume?",
+        "zh-Hans": "如何更换闹钟铃声、调整铃声音量？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home, open its page and tap … in the top-right corner; the ringtone settings are there. Keep your phone within 5 meters of the clock.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙闹钟后，打开米家 app 里的青萍蓝牙闹钟界面，手机会自动通过蓝牙连接青萍蓝牙闹钟，之后点击手机界面右上角的「…」进入设置界面，即可看到铃声相关设置。操作时，请保持您的手机和青萍蓝牙闹钟距离小于 5 米。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-custom-ringtone",
+      "question": {
+        "en": "Can I use custom alarm sounds?",
+        "zh-Hans": "可以自定义铃声吗？"
+      },
+      "answer": {
+        "en": "The clock offers 8 alarm sounds; see How do I change the alarm sound or volume for how to change them. Uploading custom sounds is not supported.",
+        "zh-Hans": "青萍蓝牙闹钟有 8 首铃声可选，更换方法请参见「如何更换闹钟铃声、调整铃声音量」。不支持用户自己上传铃声。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "dove-1-charging",
+      "question": {
+        "en": "Can the clock be recharged?",
+        "zh-Hans": "能充电吗？"
+      },
+      "answer": {
+        "en": "The clock is powered by two AA batteries and cannot be recharged. If you want to use rechargeable batteries, use rechargeable AA batteries with a suitable charger.",
+        "zh-Hans": "青萍蓝牙闹钟使用 2 节 5 号电池供电，机身本身不支持充电。如要使用可充电电池，您可自行配备可充电 5 号电池及其充电器。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dove-1-batteries-included",
+      "question": {
+        "en": "Are batteries included?",
+        "zh-Hans": "带电池吗？"
+      },
+      "answer": {
+        "en": "Two AA dry batteries are included in the package.",
+        "zh-Hans": "青萍蓝牙闹钟包装内包含 2 节 5 号干电池。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dove-1-battery-life",
+      "question": {
+        "en": "How long does the battery last?",
+        "zh-Hans": "待机时长是多久？"
+      },
+      "answer": {
+        "en": "If the alarm plays for 30 seconds per day, the battery can last about 11 months and 22 days; for 1 minute per day, about 8 months and 16 days; for 10 minutes per day, about 1 month and 13 days. Battery life also depends on daily backlight use and battery quality.",
+        "zh-Hans": "如果每天播放 30 秒闹铃，则理论上可以待机 11 个月 22 天；播放 1 分钟，则是 8 个月 16 天；播放 10 分钟，则是 1 个月 13 天。另外，待机时长还会受到每天背光亮起时间、电池本身质量的影响。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "dove-1-account-lost",
+      "question": {
+        "en": "What should I do if the phone or account bound to the product is lost?",
+        "zh-Hans": "绑定的手机或账号丢失后，如何继续使用？"
+      },
+      "answer": {
+        "en": "If only the phone is lost, sign in to the same Mi Home/Qingping+ account on another phone to control the product directly. If the account cannot be recovered, add the device again with a new account; note that re-adding will erase previously set alarms and history data.",
+        "zh-Hans": "如果只是手机丢失，其他手机登录同一个米家/青萍+ 账号，即可直接控制产品。如果账号无法找回，可使用新账号重新添加设备；重新添加会导致产品以前设置的闹钟和历史数据丢失。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    }
+  ]
+}

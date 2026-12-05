@@ -1,0 +1,694 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "gecko-1",
+  "model": "CGGK1N",
+  "models": [
+    "CGGK1N",
+    "CGGK1SLN",
+    "CGGK1C",
+    "CGGK1SLC"
+  ],
+  "model_parts": {
+    "code": "GECKO",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Wall Socket Thermometer",
+    "zh-Hans": "青萍插座温度计"
+  },
+  "summary": {
+    "en": "A wall-socket thermometer with NB-IoT or 4G connectivity, available with or without a screen.",
+    "zh-Hans": "安装于 86 型墙面插座的温度计，提供 NB-IoT 与 4G 联网及有屏、无屏版本。"
+  },
+  "description": {
+    "en": "Replaces a standard 86-type wall socket and draws power directly from the wall box, so no batteries are needed. Dual temperature sensors reduce the effect of load-induced heat. Screen and screenless versions report data continuously over NB-IoT or 4G to the Qingping IoT platform.",
+    "zh-Hans": "可直接替换 86 型墙面插座安装，由墙内取电无需电池，内置双温度传感器降低负载发热对测温的影响，提供带屏与无屏版本，通过 NB-IoT 或 4G 持续上报数据，可在青萍 IoT 平台查看历史曲线与告警。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "86 × 86 × 40",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "126.8",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "installation_spacing",
+      "group": "general",
+      "name": {
+        "en": "Installation hole spacing",
+        "zh-Hans": "安装孔距"
+      },
+      "value": "64",
+      "unit": "mm",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "30 × 19 mm",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGGK1N",
+          "value": "30 × 19 mm"
+        },
+        {
+          "model": "CGGK1SLN",
+          "value": "—"
+        },
+        {
+          "model": "CGGK1C",
+          "value": "30 × 19 mm"
+        },
+        {
+          "model": "CGGK1SLC",
+          "value": "—"
+        }
+      ]
+    },
+    {
+      "key": "rated_voltage",
+      "group": "power",
+      "name": {
+        "en": "Rated voltage",
+        "zh-Hans": "额定电压"
+      },
+      "value": "250 V AC",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "rated_current",
+      "group": "power",
+      "name": {
+        "en": "Rated current",
+        "zh-Hans": "额定电流"
+      },
+      "value": "10 A（最大）",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "NB-IoT",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGGK1N",
+          "value": "NB-IoT"
+        },
+        {
+          "model": "CGGK1SLN",
+          "value": "NB-IoT"
+        },
+        {
+          "model": "CGGK1C",
+          "value": "4G"
+        },
+        {
+          "model": "CGGK1SLC",
+          "value": "4G"
+        }
+      ]
+    },
+    {
+      "key": "material",
+      "group": "general",
+      "name": {
+        "en": "Material",
+        "zh-Hans": "外壳材料"
+      },
+      "value": "阻燃 PC",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "100 × 100 × 55",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "40",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "415 × 215 × 300",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "7.5",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -20.0,
+        "max": 50.0
+      },
+      "unit": "°C",
+      "accuracy": "±0.3 °C（空载）/ ±0.5 °C（带负载）"
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/gecko-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 160,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "威凯认证检测有限公司",
+      "reference_no": "2023180201041595",
+      "issued_on": "2025-12-17",
+      "valid_until": "2027-01-05",
+      "title": {
+        "en": "China Compulsory Product Certification Certificate",
+        "zh-Hans": "中国国家强制性产品认证证书"
+      },
+      "note": {
+        "en": "CCC certificate; models CGGK1 / CGGK1N / CGGK1C; GB/T 2099.1-2021, GB 1002-2024",
+        "zh-Hans": "CCC 证书；型号 CGGK1 / CGGK1N / CGGK1C；GB/T 2099.1-2021、GB 1002-2024"
+      },
+      "path": "media/documents/gecko-1/compliance/cn/ccc-certificate-2023180201041595.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 161,
+          "category": "certification",
+          "market": "CN",
+          "issuer": "威凯认证检测有限公司",
+          "reference_no": "2023180201041595",
+          "issued_on": "2025-12-17",
+          "valid_until": null,
+          "title": {
+            "en": "CCC Certificate (English)",
+            "zh-Hans": "CCC 认证证书（英文）"
+          },
+          "note": {
+            "en": "English version of the CCC certificate",
+            "zh-Hans": "CCC 证书英文版本"
+          },
+          "path": "media/documents/gecko-1/compliance/cn/ccc-certificate-2023180201041595-en.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2023-5422",
+      "issued_on": "2023-04-14",
+      "valid_until": "2025-12-31",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 2023CP5422; NB-IoT and Bluetooth",
+        "zh-Hans": "CMIIT ID：2023CP5422；NB-IoT 与蓝牙"
+      },
+      "path": "media/documents/gecko-1/compliance/cn/srrc-certificate-2023-5422.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 163,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP23110010-1",
+      "issued_on": "2023-11-09",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Quality Inspection Report (Tongfang Version)",
+        "zh-Hans": "GB 4943.1 质检报告（同方版）"
+      },
+      "note": {
+        "en": "GB 4943.1-2022; passed inspection",
+        "zh-Hans": "GB 4943.1-2022；检验结论合格"
+      },
+      "path": "media/documents/gecko-1/compliance/cn/gb4943-test-report-dsp23110010-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 164,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "威凯检测技术有限公司",
+      "reference_no": "WTS2025-6065",
+      "issued_on": "2025-03-20",
+      "valid_until": null,
+      "title": {
+        "en": "Socket Confirmation Inspection Report",
+        "zh-Hans": "插座确认检验报告"
+      },
+      "note": {
+        "en": "GB/T 2099.1-2021, GB 1002-2024",
+        "zh-Hans": "GB/T 2099.1-2021、GB 1002-2024"
+      },
+      "path": "media/documents/gecko-1/compliance/cn/socket-test-report-wts2025-6065.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 165,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP22090585-1",
+      "issued_on": "2022-09-30",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011; passed inspection",
+        "zh-Hans": "GB/T 26572-2011；检验结论合格"
+      },
+      "path": "media/documents/gecko-1/compliance/cn/china-rohs-report-dsp22090585-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 169,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "Bluetooth SIG",
+      "reference_no": "D041766",
+      "issued_on": "2018-09-21",
+      "valid_until": null,
+      "title": {
+        "en": "Bluetooth BQB Product Listing",
+        "zh-Hans": "蓝牙 BQB 列名"
+      },
+      "note": {
+        "en": "Declaration ID: D041766",
+        "zh-Hans": "Declaration ID：D041766"
+      },
+      "path": "media/documents/gecko-1/compliance/global/bqb-listing-d041766.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 166,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "深圳市计量质量检测研究院",
+      "reference_no": "JL2509796151",
+      "issued_on": "2025-06-24",
+      "valid_until": null,
+      "title": {
+        "en": "Temperature and Humidity Calibration Certificate",
+        "zh-Hans": "温湿度校准证书"
+      },
+      "note": {
+        "en": "Suggested recalibration date 2026-06-19",
+        "zh-Hans": "建议复校日期 2026-06-19"
+      },
+      "path": "media/documents/gecko-1/compliance/calibration/jl2509796151.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 167,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "上海释格检测技术有限公司",
+      "reference_no": "SGC260827001001",
+      "issued_on": "2026-09-01",
+      "valid_until": null,
+      "title": {
+        "en": "Temperature Calibration Certificate (CGGK1C)",
+        "zh-Hans": "温度校准证书（CGGK1C）"
+      },
+      "note": {
+        "en": "Received on 2026-08-27",
+        "zh-Hans": "接收日期 2026-08-27"
+      },
+      "path": "media/documents/gecko-1/compliance/calibration/sgc260827001001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 168,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "天津华测检测认证有限公司",
+      "reference_no": "T220425030KYS-001",
+      "issued_on": "2022-04-29",
+      "valid_until": "2023-04-28",
+      "title": {
+        "en": "Temperature Calibration Certificate (Historical)",
+        "zh-Hans": "温度校准证书（历史）"
+      },
+      "note": {
+        "en": "Next calibration due 2023-04-28; retained for reference",
+        "zh-Hans": "建议下次校准日期 2023-04-28；保留历史记录"
+      },
+      "path": "media/documents/gecko-1/compliance/calibration/t220425030kys-001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "gecko-1-accuracy",
+      "question": {
+        "en": "What is the temperature accuracy?",
+        "zh-Hans": "读数的精确度是多少？"
+      },
+      "answer": {
+        "en": "Temperature resolution is 0.1°C. The typical error is ±0.5°C with no load (nothing plugged in) and ±0.8°C with a load.",
+        "zh-Hans": "温度的分度值是 0.1℃；无负载（插座未接电器）时，典型误差是 ±0.5℃；有负载时，典型误差是 ±0.8℃。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "gecko-1-outdoor-install",
+      "question": {
+        "en": "Can it be installed outdoors?",
+        "zh-Hans": "可以安装在户外吗？"
+      },
+      "answer": {
+        "en": "The Qingping Wall Socket Thermometer is not waterproof or dustproof, so outdoor installation is not recommended to avoid damage or safety hazards.",
+        "zh-Hans": "青萍插座温度计没有防水防尘功能，所以不建议安装在户外，以免损坏或引起安全事故。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "gecko-1-coverage-area",
+      "question": {
+        "en": "What scenarios and coverage area are recommended so the readings reflect the surroundings accurately?",
+        "zh-Hans": "为保证数据较准确地反映周围环境，通常建议使用的场景和面积大小是？"
+      },
+      "answer": {
+        "en": "Because air temperature can be very uneven, in theory only a small volume (for example, 15 cm³) is perfectly accurate. In practice, indoor environments are usually more even. Areas away from HVAC equipment such as heaters, air conditioners, fans, humidifiers and dehumidifiers can be treated as uniform. We recommend one device per 30 m², and do not place it next to HVAC equipment unless you specifically want to monitor that equipment.",
+        "zh-Hans": "由于空气温度可能非常不均匀，理论上只有在一小块区域内（例如 15 立方厘米内）才是完全准确的。但一般情况下，室内环境不会那么不均匀。在距离暖气、空调、风扇、加湿器/抽湿机等暖通设备较远的地方，可以视为温度是均匀的。我们建议每 30 平方米放置一台，不要放在暖通设备旁边，除非需要专门监控这些设备。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "gecko-1-gateway",
+      "question": {
+        "en": "Does the NB-IoT version need a gateway?",
+        "zh-Hans": "NB-IoT 版需要搭配网关吗？"
+      },
+      "answer": {
+        "en": "No gateway is needed. The NB-IoT version requires NB-IoT network coverage (currently China Mobile NB-IoT).",
+        "zh-Hans": "不需要网关。青萍插座温度计 NB-IoT 版联网需要使用环境已被 NB-IoT 网络（目前支持中国移动 NB-IoT 网络）覆盖。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-always-online",
+      "question": {
+        "en": "Is it always connected to the internet?",
+        "zh-Hans": "是一直联网的吗？"
+      },
+      "answer": {
+        "en": "No. To save data, the device connects periodically and reports once per hour by default. You can configure the reporting frequency, logging interval and threshold notification conditions, and view history, in the Qingping IoT app or website.",
+        "zh-Hans": "不是。为了节省流量，青萍插座温度计是定时联网的，默认联网上报频次为 1 小时一次。您可以通过青萍物联 app 或网站配置上报频次、数据记录间隔和超限通知条件，并查看历史数据。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-signal-status",
+      "question": {
+        "en": "How can I check the signal strength or whether it is connected?",
+        "zh-Hans": "如何查看信号强度或是否已联网？"
+      },
+      "answer": {
+        "en": "When the network signal strength is not shown, press the button on the front panel to trigger a connection manually. The signal icon flashes while connecting; after a successful connection it stays solid for 10 seconds. If the connection fails, the icon flashes for a while and then turns off.",
+        "zh-Hans": "在青萍插座温度计未显示网络信号强度时，按下机身面板上的按钮，可手动触发联网。联网过程中网络信号图标闪烁；联网成功后，网络信号图标会持续稳定显示 10 秒；如未成功联网，图标闪烁一段时间后会熄灭，不会持续稳定显示。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-nbiot-cost",
+      "question": {
+        "en": "Does the NB-IoT version require a subscription?",
+        "zh-Hans": "NB-IoT 版是否需要充值？"
+      },
+      "answer": {
+        "en": "The NB-IoT version includes 6 years of data (50 MB per year). At one report per hour, usage is about 37.11 MB per year. With a shorter reporting interval, annual usage may exceed 50 MB; a data package can be purchased in the Qingping IoT app.",
+        "zh-Hans": "青萍插座温度计 NB-IoT 版包含 6 年流量费（50MB/年）。理论上每小时上报一次数据，每年的流量约为 37.11MB。设置更小的定时上报间隔时，每年的流量可能会超出 50MB，届时需使用青萍物联 app 购买流量包。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-nbiot-sim",
+      "question": {
+        "en": "Does the NB-IoT version need a SIM card?",
+        "zh-Hans": "NB-IoT 版需要插入 SIM 卡吗？"
+      },
+      "answer": {
+        "en": "No.",
+        "zh-Hans": "不需要。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-mijia-support",
+      "question": {
+        "en": "Does it support Mi Home?",
+        "zh-Hans": "是否支持米家？"
+      },
+      "answer": {
+        "en": "No.",
+        "zh-Hans": "不支持。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-local-storage",
+      "question": {
+        "en": "How many records can the device store locally?",
+        "zh-Hans": "产品本地最多可存储多少条数据？"
+      },
+      "answer": {
+        "en": "Up to 2,880 temperature records. At a logging interval of 15 minutes, that is up to 30 days of data. When storage is full, the oldest data is automatically overwritten by the newest data.",
+        "zh-Hans": "最多可存储 2880 组温度数据。当数据记录粒度为每 15 分钟一次时，最多可存储 30 天的数据。存储已满时，最旧的数据会被最新的数据自动覆盖。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-global-use",
+      "question": {
+        "en": "Can it be used outside China?",
+        "zh-Hans": "在国外可以使用吗？"
+      },
+      "answer": {
+        "en": "No. It supports mainland China only.",
+        "zh-Hans": "不可以，只支持中国大陆。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "gecko-1-screen-refresh",
+      "question": {
+        "en": "How often does the screen refresh?",
+        "zh-Hans": "屏幕多久刷新一次数据？"
+      },
+      "answer": {
+        "en": "The screen refreshes the reading once per second.",
+        "zh-Hans": "青萍插座温度计的屏幕每秒刷新 1 次读数。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "gecko-1-factory-reset",
+      "question": {
+        "en": "How do I restore factory settings?",
+        "zh-Hans": "如何恢复出厂设置？"
+      },
+      "answer": {
+        "en": "Press and hold the button for 6 seconds. When all segments on the screen start flashing, release the button and then press and hold it again for 2 seconds to restore factory settings. While all segments are flashing, if you do nothing for more than 10 seconds or short-press the button, the device returns to normal and the reset is cancelled.",
+        "zh-Hans": "长按按钮 6 秒，屏幕上所有段开始闪烁时松手，然后再长按 2 秒，即恢复出厂设置。屏幕上所有段开始闪烁时，如无操作超过 10 秒或短按按钮，设备将恢复正常状态，恢复出厂设置操作被取消。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "gecko-1-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日第 8 日–15 日内，可免费享受换货或维修服务；自签收次日起 12 个月内，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "gecko-1-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00–22:00；电话客服：400-697-2778（周一至周日 9:00–18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}

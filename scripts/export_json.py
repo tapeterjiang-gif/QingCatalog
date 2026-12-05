@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """从 SQLite 生成公开 JSON：dist/index.json、dist/products/<slug>.json、dist/faqs.json。
 
+同时生成 dist/catalog-data.js，供直接双击打开（file://）时兜底加载数据。
 展示文本按 locale 输出为对象，如 {"zh-Hans": "...", "en": "..."}；
 产品详情文件不含时间戳，内容未变化时不重写，便于 CDN 增量同步。
 """
@@ -12,7 +13,14 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-SCHEMA_VERSION = 3
+from model_rules import code_name, model_parts
+
+SCHEMA_VERSION = 11
+CATALOG_CODE_ORDER = (
+    "SNOW", "DANY", "ROBB", "GOOSE", "DUCK", "PHE",
+    "MAGPIE", "FROG", "DOVE", "GECKO", "SWIFT", "SPARROW",
+    "HODOR", "PARROT",
+)
 DEFAULT_LOCALE = "zh-Hans"
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DB = REPO_ROOT / "db" / "qingcatalog.sqlite3"
@@ -52,12 +60,13 @@ def build_product(
     conn: sqlite3.Connection,
     row: sqlite3.Row,
     product_tr: dict,
-    category_tr: dict,
     spec_tr: dict,
     sensor_tr: dict,
     asset_tr: dict,
     document_tr: dict,
+    compliance_tr: dict,
     faq_tr: dict,
+    faq_category_tr: dict,
 ) -> dict:
     product_id = row["id"]
 
@@ -88,46 +97,67 @@ def build_product(
 
     sensor_rows = conn.execute(
         """
-        SELECT s.type_key, s.range_min, s.range_max,
-               t.unit, s.accuracy, s.resolution
+        SELECT s.model_id, s.type_key, s.range_min, s.range_max,
+               t.unit, s.accuracy
         FROM sensors AS s
         JOIN sensor_types AS t ON t.key = s.type_key
         WHERE s.product_id = ?
-        ORDER BY s.sort_order, s.type_key
+        ORDER BY CASE s.type_key
+                     WHEN 'temperature' THEN 10
+                     WHEN 'humidity' THEN 20
+                     WHEN 'co2' THEN 30
+                     WHEN 'pm25' THEN 40
+                     WHEN 'pm10' THEN 50
+                     WHEN 'formaldehyde' THEN 60
+                     WHEN 'etvoc' THEN 70
+                     WHEN 'noise' THEN 80
+                     WHEN 'light' THEN 90
+                     ELSE 999
+                 END,
+                 s.type_key
         """,
         (product_id,),
     ).fetchall()
-    sensors = [
-        {
+
+    def sensor_item(sensor):
+        return {
             "type": sensor["type_key"],
             "name": field_map(sensor_tr, sensor["type_key"], "name"),
             "range": {"min": sensor["range_min"], "max": sensor["range_max"]},
             "unit": sensor["unit"],
             "accuracy": sensor["accuracy"],
-            "resolution": sensor["resolution"],
         }
-        for sensor in sensor_rows
-    ]
+
+    sensors = [sensor_item(sensor) for sensor in sensor_rows if sensor["model_id"] is None]
+    model_sensors = {}
+    for sensor in sensor_rows:
+        if sensor["model_id"] is not None:
+            model_sensors.setdefault(sensor["model_id"], []).append(sensor_item(sensor))
 
     asset_rows = conn.execute(
         """
-        SELECT id, type, path, mime
+        SELECT id, model_id, type, path, mime
         FROM assets
         WHERE product_id = ?
         ORDER BY sort_order, id
         """,
         (product_id,),
     ).fetchall()
-    assets = []
-    for asset in asset_rows:
-        item = {
+
+    def asset_item(asset):
+        return {
             "type": asset["type"],
             "path": asset["path"],
             "mime": asset["mime"],
             "title": field_map(asset_tr, asset["id"], "title"),
             "available": media_exists(asset["path"]),
         }
-        assets.append(item)
+
+    assets = [asset_item(asset) for asset in asset_rows if asset["model_id"] is None]
+    model_assets = {}
+    for asset in asset_rows:
+        if asset["model_id"] is not None:
+            model_assets.setdefault(asset["model_id"], []).append(asset_item(asset))
 
     document_rows = conn.execute(
         """
@@ -151,74 +181,160 @@ def build_product(
         for document in document_rows
     ]
 
-    faq_rows = conn.execute(
+    compliance_rows = conn.execute(
         """
-        SELECT f.id AS faq_id, f.slug
-        FROM faq_products AS fp
-        JOIN faqs AS f ON f.id = fp.faq_id
-        WHERE fp.product_id = ?
-        ORDER BY fp.sort_order, f.sort_order, f.slug
+        SELECT id, parent_id, category, market, issuer, reference_no,
+               issued_on, valid_until, path, mime
+        FROM compliance_records
+        WHERE product_id = ?
+        ORDER BY CASE category
+                     WHEN 'certification' THEN 10
+                     WHEN 'calibration' THEN 20
+                     WHEN 'transport' THEN 30
+                     ELSE 99
+                 END,
+                 CASE market
+                     WHEN 'CN' THEN 10
+                     WHEN 'EU' THEN 20
+                     WHEN 'NA' THEN 30
+                     WHEN 'JP' THEN 40
+                     WHEN 'KR' THEN 50
+                     WHEN 'GLOBAL' THEN 60
+                     ELSE 99
+                 END,
+                 COALESCE(parent_id, id),
+                 parent_id IS NOT NULL,
+                 sort_order, id
         """,
         (product_id,),
     ).fetchall()
-    faqs = [
-        {
+
+    def compliance_item(record):
+        return {
+            "id": record["id"],
+            "category": record["category"],
+            "market": record["market"],
+            "issuer": record["issuer"],
+            "reference_no": record["reference_no"],
+            "issued_on": record["issued_on"],
+            "valid_until": record["valid_until"],
+            "title": field_map(compliance_tr, record["id"], "title"),
+            "note": field_map(compliance_tr, record["id"], "note"),
+            "path": record["path"],
+            "mime": record["mime"],
+            "available": media_exists(record["path"]),
+        }
+
+    compliance = []
+    compliance_index = {}
+    for record in compliance_rows:
+        item = compliance_item(record)
+        if record["parent_id"] is None:
+            item["attachments"] = []
+            compliance.append(item)
+            compliance_index[record["id"]] = item
+        elif record["parent_id"] in compliance_index:
+            compliance_index[record["parent_id"]]["attachments"].append(item)
+
+    faq_rows = conn.execute(
+        """
+        SELECT f.id AS faq_id, f.slug, f.category_key
+        FROM faq_products AS fp
+        JOIN faqs AS f ON f.id = fp.faq_id
+        LEFT JOIN faq_categories AS c ON c.key = f.category_key
+        WHERE fp.product_id = ?
+        ORDER BY COALESCE(c.sort_order, 9999), fp.sort_order, f.sort_order, f.slug
+        """,
+        (product_id,),
+    ).fetchall()
+    faqs = []
+    for faq in faq_rows:
+        item = {
             "slug": faq["slug"],
             "question": field_map(faq_tr, faq["faq_id"], "question"),
             "answer": field_map(faq_tr, faq["faq_id"], "answer"),
         }
-        for faq in faq_rows
-    ]
-
-    relation_rows = conn.execute(
-        """
-        SELECT r.relation, p.id AS related_id, p.slug, p.status
-        FROM product_relations AS r
-        JOIN products AS p ON p.id = r.related_product_id
-        WHERE r.product_id = ?
-        ORDER BY r.sort_order, p.sort_order, p.slug
-        """,
-        (product_id,),
-    ).fetchall()
-    related_products = [
-        {
-            "slug": relation["slug"],
-            "relation": relation["relation"],
-            "name": field_map(product_tr, relation["related_id"], "name"),
-            "status": relation["status"],
-        }
-        for relation in relation_rows
-    ]
-
-    category = None
-    if row["category_id"]:
-        category = {
-            "slug": row["category_slug"],
-            "name": field_map(category_tr, row["category_id"], "name"),
-        }
+        if faq["category_key"]:
+            item["category"] = faq["category_key"]
+            item["category_name"] = field_map(
+                faq_category_tr, faq["category_key"], "name"
+            )
+        faqs.append(item)
 
     name = field_map(product_tr, product_id, "name")
     if not name.get(DEFAULT_LOCALE):
         raise ValueError(f"产品 {row['slug']} 缺少 {DEFAULT_LOCALE} 品名")
 
-    return {
+    additional_model_rows = conn.execute(
+        """
+        SELECT m.id, m.model, l.has_sensors
+        FROM product_model_links AS l
+        JOIN product_models AS m ON m.id = l.model_id
+        WHERE l.product_id = ?
+        ORDER BY l.sort_order, m.id
+        """,
+        (product_id,),
+    ).fetchall()
+    product_models = [
+        {"id": row["model_id"], "model": row["model"], "has_sensors": 1},
+        *[
+            {
+                "id": model["id"],
+                "model": model["model"],
+                "has_sensors": model["has_sensors"],
+            }
+            for model in additional_model_rows
+        ],
+    ]
+
+    sensor_override_map = {}
+    for model in product_models:
+        specific = model_sensors.get(model["id"], [])
+        if not model["has_sensors"]:
+            sensor_override_map[model["model"]] = []
+        elif specific:
+            merged = {item["type"]: item for item in sensors}
+            merged.update({item["type"]: item for item in specific})
+            sensor_override_map[model["model"]] = list(merged.values())
+
+    asset_override_map = {}
+    for model in product_models:
+        specific = model_assets.get(model["id"], [])
+        if specific:
+            merged = {item["path"]: item for item in assets}
+            merged.update({item["path"]: item for item in specific})
+            asset_override_map[model["model"]] = list(merged.values())
+    override_rows = conn.execute(
+        f"""
+        SELECT model_id, spec_key, value
+        FROM product_model_specs
+        WHERE model_id IN ({",".join("?" * len(product_models))})
+        """,
+        [model["id"] for model in product_models],
+    ).fetchall()
+    spec_overrides = {
+        (override["model_id"], override["spec_key"]): override["value"]
+        for override in override_rows
+    }
+    for item in specs:
+        overrides = [
+            (model["model"], spec_overrides.get((model["id"], item["key"])))
+            for model in product_models
+        ]
+        if any(value is not None for _, value in overrides):
+            item["model_values"] = [
+                {"model": model, "value": value if value is not None else item["value"]}
+                for model, value in overrides
+            ]
+
+    result = {
         "schema_version": SCHEMA_VERSION,
         "default_locale": DEFAULT_LOCALE,
         "slug": row["slug"],
         "model": row["model"],
-        "model_scheme": row["model_scheme"],
-        "model_parts": (
-            {
-                "code": row["model_code"],
-                "version": row["model_version"],
-                "comm": row["comm_code"],
-            }
-            if row["model_scheme"] == "standard"
-            else None
-        ),
-        "sku": row["sku"],
+        "models": [model["model"] for model in product_models],
+        "model_parts": model_parts(row["model"]),
         "status": row["status"],
-        "category": category,
         "name": name,
         "summary": field_map(product_tr, product_id, "summary"),
         "description": field_map(product_tr, product_id, "description"),
@@ -228,15 +344,25 @@ def build_product(
         "sensors": sensors,
         "assets": assets,
         "documents": documents,
+        "compliance": compliance,
         "faqs": faqs,
-        "related_products": related_products,
     }
+    if sensor_override_map:
+        result["model_sensors"] = sensor_override_map
+    if asset_override_map:
+        result["model_assets"] = asset_override_map
+    return result
 
 
-def build_faqs(conn: sqlite3.Connection, product_tr: dict, faq_tr: dict) -> dict:
+def build_faqs(
+    conn: sqlite3.Connection,
+    product_tr: dict,
+    faq_tr: dict,
+    faq_category_tr: dict,
+) -> dict:
     rows = conn.execute(
         """
-        SELECT f.id AS faq_id, f.slug,
+        SELECT f.id AS faq_id, f.slug, f.category_key,
                p.id AS product_id, p.slug AS product_slug
         FROM faqs AS f
         LEFT JOIN faq_products AS fp ON fp.faq_id = f.id
@@ -256,6 +382,11 @@ def build_faqs(conn: sqlite3.Connection, product_tr: dict, faq_tr: dict) -> dict
                 "products": [],
             },
         )
+        if row["category_key"]:
+            faq["category"] = row["category_key"]
+            faq["category_name"] = field_map(
+                faq_category_tr, row["category_key"], "name"
+            )
         if row["product_slug"]:
             faq["products"].append(
                 {
@@ -271,9 +402,8 @@ def build_faqs(conn: sqlite3.Connection, product_tr: dict, faq_tr: dict) -> dict
     }
 
 
-def write_json(path: Path, data: dict) -> str:
-    """写入 JSON；内容相同则不落盘。返回 created / updated / unchanged。"""
-    text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+def write_text(path: Path, text: str) -> str:
+    """写入文本；内容相同则不落盘。返回 created / updated / unchanged。"""
     if path.exists():
         if path.read_text(encoding="utf-8") == text:
             return "unchanged"
@@ -282,6 +412,25 @@ def write_json(path: Path, data: dict) -> str:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
     return "created"
+
+
+def write_json(path: Path, data: dict) -> str:
+    """写入 JSON；内容相同则不落盘。返回 created / updated / unchanged。"""
+    text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    return write_text(path, text)
+
+
+def write_data_bundle(
+    path: Path, index_doc: dict, faqs_doc: dict, products: list[dict]
+) -> str:
+    """写入 file:// 兜底数据包，按 JSON 相对路径索引。"""
+    payload = {"index.json": index_doc, "faqs.json": faqs_doc}
+    for product in products:
+        payload[f"products/{product['slug']}.json"] = product
+    data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+    # 防止文本中出现 </script> 提前结束脚本块。
+    data = data.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    return write_text(path, f"window.QINGCATALOG_DATA = {data};\n")
 
 
 def media_exists(path_str: str) -> bool:
@@ -326,9 +475,6 @@ def main() -> int:
             conn, "product_translations", "product_id",
             ("name", "summary", "description"),
         )
-        category_tr = load_translations(
-            conn, "category_translations", "category_id", ("name",)
-        )
         spec_tr = load_translations(
             conn, "spec_definition_translations", "spec_definition_id", ("name",)
         )
@@ -341,34 +487,35 @@ def main() -> int:
         document_tr = load_translations(
             conn, "document_translations", "document_id", ("title",)
         )
+        compliance_tr = load_translations(
+            conn, "compliance_record_translations", "record_id", ("title", "note")
+        )
         faq_tr = load_translations(
             conn, "faq_translations", "faq_id", ("question", "answer")
         )
+        faq_category_tr = load_translations(
+            conn, "faq_category_translations", "category_key", ("name",)
+        )
 
-        category_rows = conn.execute(
-            "SELECT id, slug FROM categories ORDER BY sort_order, slug"
-        ).fetchall()
         product_rows = conn.execute(
             """
-            SELECT p.id, p.slug, p.sku, p.category_id, p.status,
-                   p.released_on, p.discontinued_on,
-                   m.model, m.scheme AS model_scheme, m.code AS model_code,
-                   m.version AS model_version, m.comm_code,
-                   c.slug AS category_slug
+            SELECT p.id, p.slug, p.status,
+                   p.released_on, p.discontinued_on, p.model_id,
+                   m.model
             FROM products AS p
             JOIN product_models AS m ON m.id = p.model_id
-            LEFT JOIN categories AS c ON c.id = p.category_id
             ORDER BY p.sort_order, p.slug
             """
         ).fetchall()
         products = [
             build_product(
-                conn, row, product_tr, category_tr, spec_tr,
-                sensor_tr, asset_tr, document_tr, faq_tr,
+                conn, row, product_tr, spec_tr,
+                sensor_tr, asset_tr, document_tr, compliance_tr, faq_tr,
+                faq_category_tr,
             )
             for row in product_rows
         ]
-        faqs_doc = build_faqs(conn, product_tr, faq_tr)
+        faqs_doc = build_faqs(conn, product_tr, faq_tr, faq_category_tr)
         faq_count = conn.execute("SELECT COUNT(*) FROM faqs").fetchone()[0]
     except ValueError as error:
         print(f"错误：{error}", file=sys.stderr)
@@ -382,35 +529,78 @@ def main() -> int:
         state = write_json(products_dir / f"{product['slug']}.json", product)
         stats[state] += 1
 
-    summaries = []
+    grouped = {}
     for product in products:
+        parts = product["model_parts"]
+        key = (parts["code"], parts["version"], parts.get("function", "A")) if parts else ("model", product["model"])
+        grouped.setdefault(key, []).append(product)
+
+    def group_sort_key(variants):
+        product = variants[0]
+        parts = product["model_parts"]
+        if not parts:
+            return (len(CATALOG_CODE_ORDER), "", 0, product["model"])
+        code = parts["code"]
+        rank = (
+            CATALOG_CODE_ORDER.index(code)
+            if code in CATALOG_CODE_ORDER
+            else len(CATALOG_CODE_ORDER)
+        )
+        return (rank, code, -parts["version"], parts.get("function", "A"), product["model"])
+
+    summaries = []
+    for variants in sorted(grouped.values(), key=group_sort_key):
+        product = next((item for item in variants if item["status"] == "active"), variants[0])
+        cover_assets = product["assets"]
+        if not any(
+            asset["type"] == "image" and asset["available"] for asset in cover_assets
+        ):
+            cover_assets = (product.get("model_assets") or {}).get(product["model"], [])
         cover = next(
             (
                 asset["path"]
-                for asset in product["assets"]
+                for asset in cover_assets
                 if asset["type"] == "image" and asset["available"]
             ),
             None,
         )
+        summary_sensors = {}
+        for sensor in product["sensors"]:
+            summary_sensors.setdefault(sensor["type"], sensor)
+        for model_sensors in (product.get("model_sensors") or {}).values():
+            for sensor in model_sensors:
+                summary_sensors.setdefault(sensor["type"], sensor)
+        statuses = {item["status"] for item in variants}
+        status = (
+            "active" if "active" in statuses
+            else "upcoming" if "upcoming" in statuses
+            else "discontinued"
+        )
+        parts = product["model_parts"]
+        code = parts["code"] if parts else None
         summaries.append(
             {
                 "slug": product["slug"],
+                "code": code,
+                "code_name": code_name(code, parts.get("function", "A")) if parts else None,
+                "version": parts["version"] if parts else None,
                 "model": product["model"],
-                "model_scheme": product["model_scheme"],
-                "model_parts": product["model_parts"],
-                "sku": product["sku"],
-                "status": product["status"],
-                "category": product["category"],
+                "model_parts": parts,
+                "status": status,
                 "name": product["name"],
                 "summary": product["summary"],
                 "cover": cover,
                 "sensors": [
                     {"type": sensor["type"], "name": sensor["name"]}
-                    for sensor in product["sensors"]
+                    for sensor in summary_sensors.values()
                 ],
                 "json": f"products/{product['slug']}.json",
                 "released_on": product["released_on"],
                 "discontinued_on": product["discontinued_on"],
+                "variants": [
+                    {"slug": item["slug"], "model": item["model"], "status": item["status"]}
+                    for item in variants
+                ],
             }
         )
 
@@ -420,22 +610,17 @@ def main() -> int:
         "locales": locales,
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "counts": {
-            "products": len(products),
-            "categories": len(category_rows),
+            "products": len(summaries),
             "faqs": faq_count,
         },
-        "categories": [
-            {
-                "slug": category["slug"],
-                "name": field_map(category_tr, category["id"], "name"),
-            }
-            for category in category_rows
-        ],
         "products": summaries,
     }
 
     index_state = write_json(out_dir / "index.json", index_doc)
     faqs_state = write_json(out_dir / "faqs.json", faqs_doc)
+    bundle_state = write_data_bundle(
+        out_dir / "catalog-data.js", index_doc, faqs_doc, products
+    )
 
     expected = {f"{product['slug']}.json" for product in products}
     pruned = 0
@@ -449,12 +634,18 @@ def main() -> int:
         asset["path"] for product in products for asset in product["assets"]
     ] + [
         document["path"] for product in products for document in product["documents"]
+    ] + [
+        record["path"]
+        for product in products
+        for item in product["compliance"]
+        for record in [item, *item["attachments"]]
     ]
     missing = sorted({path for path in media_paths if not media_exists(path)})
 
     print(f"输出目录：{out_dir}")
     print(f"产品文件：新建 {stats['created']} / 更新 {stats['updated']} / 未变 {stats['unchanged']}")
     print(f"index.json：{index_state}，faqs.json：{faqs_state}（FAQ {faq_count} 条）")
+    print(f"catalog-data.js：{bundle_state}")
     if pruned:
         print(f"已清理 {pruned} 个数据库中不存在的产品文件")
     for path in missing:

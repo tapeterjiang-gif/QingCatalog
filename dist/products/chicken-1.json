@@ -1,0 +1,408 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "chicken-1",
+  "model": "CGC1",
+  "models": [
+    "CGC1"
+  ],
+  "model_parts": {
+    "code": "CHICKEN",
+    "version": 1
+  },
+  "status": "discontinued",
+  "name": {
+    "en": "Qingping Bluetooth Clock",
+    "zh-Hans": "青萍蓝牙时钟"
+  },
+  "summary": {
+    "en": "A Bluetooth clock with temperature and humidity display, powered by a CR2430 button cell.",
+    "zh-Hans": "带温湿度显示的蓝牙时钟，使用 CR2430 纽扣电池。"
+  },
+  "description": {
+    "en": "Shows time, temperature and humidity, and connects to the Qingping app over Bluetooth.",
+    "zh-Hans": "显示时间、温度与湿度，通过蓝牙连接青萍 App。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "90.27 × 93.27 × 40",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "53.1",
+      "unit": "g",
+      "data_type": "number",
+      "note": "不含纽扣电池"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "CR2430 纽扣电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "蓝牙",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -9.0,
+        "max": 50.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/chicken-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": [
+    {
+      "slug": "chicken-1-time-sync",
+      "question": {
+        "en": "How is the time synchronized?",
+        "zh-Hans": "如何对时？"
+      },
+      "answer": {
+        "en": "After adding the Qingping Bluetooth Clock in Mi Home or Qingping+, each time you open its page in the app, your phone automatically connects over Bluetooth and synchronizes the time. Keep your phone within 5 meters of the clock. If you add both a Qingping Bluetooth Gateway and the clock in the Qingping+ app and they are within 5 meters, the gateway automatically connects and synchronizes the time once a day.",
+        "zh-Hans": "在米家或青萍+ app 中添加青萍蓝牙时钟后，每次打开 app 的青萍蓝牙时钟界面，手机都会自动通过蓝牙连接青萍蓝牙时钟，自动完成对时。操作时，请保持您的手机和青萍蓝牙时钟距离小于 5 米。如果使用青萍+ app 添加了青萍蓝牙网关和青萍蓝牙时钟，并且两者之间的距离小于 5 米，则青萍蓝牙网关会每天自动连接青萍蓝牙时钟，自动对时。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "chicken-1-mijia-automation",
+      "question": {
+        "en": "How do I link the clock with other Mi Home devices?",
+        "zh-Hans": "如何与其他米家设备联动？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home, open its page; the phone connects over Bluetooth automatically. Tap … in the top-right corner, open settings and choose Smart scenes to create automations with other Mi Home devices.",
+        "zh-Hans": "在米家 app 中添加青萍蓝牙时钟后，打开米家 app 里的青萍蓝牙时钟界面，手机会自动通过蓝牙连接青萍蓝牙时钟，之后点击手机界面右上角的「…」进入设置界面，点击「智能场景」，即可创建与其他米家设备的联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "chicken-1-gateway-data-lag",
+      "question": {
+        "en": "Why does the temperature and humidity on the app card differ from the detail page when a Bluetooth gateway is connected?",
+        "zh-Hans": "已连接蓝牙网关时，为何在 app 主界面的卡片上看到的温湿度和详情界面看到的不一样？"
+      },
+      "answer": {
+        "en": "When a gateway is connected, it uploads temperature and humidity data to the server every 10–15 minutes, and the app card shows data from the server. If the clock is near your phone, the detail page shows data received directly from the clock over Bluetooth, which is newer than the server data. This time difference can make the readings on the card and the detail page differ.",
+        "zh-Hans": "已连接网关时，网关会每隔 10～15 分钟自动向服务器上报一次温湿度数据，app 主界面显示的是从服务器获取的数据；如果青萍蓝牙时钟就在您手机旁边，查看产品详情界面时，该界面显示的是直接从青萍蓝牙时钟接收的温湿度数据，会比服务器数据更新。由于这个时间差，app 主界面卡片和详情界面上显示的读数有时会有差异。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "chicken-1-account-lost",
+      "question": {
+        "en": "What should I do if the phone or account bound to the product is lost?",
+        "zh-Hans": "绑定的手机或账号丢失后，如何继续使用？"
+      },
+      "answer": {
+        "en": "If only the phone is lost, sign in to the same Mi Home/Qingping+ account on another phone to control the product directly. If the account cannot be recovered, add the device again with a new account; note that re-adding will erase previously set alarms and history data.",
+        "zh-Hans": "如果只是手机丢失，其他手机登录同一个米家/青萍+ 账号，即可直接控制产品。如果账号无法找回，可使用新账号重新添加设备；重新添加会导致以前设置的闹钟和历史数据丢失。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "chicken-1-standalone-benefit",
+      "question": {
+        "en": "What are the benefits of a dedicated alarm clock compared with using a phone?",
+        "zh-Hans": "相比用手机当闹钟，独立闹钟的好处是什么？"
+      },
+      "answer": {
+        "en": "Using a phone as an alarm clock means bringing it to the bedside, and engaging content on the phone may keep you up late. For students and professionals alike, a dedicated alarm clock helps you go to bed earlier.",
+        "zh-Hans": "用手机当闹钟，势必要将手机带到床边，手机里精彩的内容可能会导致您太晚入睡。无论是学生还是职场人士，使用独立闹钟对早睡都很有帮助。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-loop-timer",
+      "question": {
+        "en": "What is the loop timer feature?",
+        "zh-Hans": "什么是「循环计时」功能？"
+      },
+      "answer": {
+        "en": "The loop timer helps you manage time better in daily life, for example using the Pomodoro Technique to improve work or study efficiency, or timing training and rest during exercise. Once enabled, the clock cycles through work period – rest period – work period – rest period… until you stop it. Focus during work periods and relax during rest periods for a balanced, productive rhythm. In the Mi Home or Qingping+ app, you can set the work and rest durations separately: the work period defaults to 25 minutes (5–100 minutes) and the rest period to 5 minutes (1–100 minutes).",
+        "zh-Hans": "循环计时功能可在日常生活中辅助我们更好地管理时间。例如配合「番茄工作法」提升工作、学习效率，或在运动时对训练和休息进行计时。开启循环计时后，青萍蓝牙时钟会按照「工作时段 - 休息时段 - 工作时段 - 休息时段……」循环计时，直到用户选择停止。工作时段集中精力，休息时段尽情放松，张弛有度更高效。在米家 app 或青萍+ app 中，可以分别设置工作时段和休息时段的时长：工作时段默认 25 分钟（可在 5–100 分钟之间选择），休息时段默认 5 分钟（可在 1–100 分钟之间选择）。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-count-up",
+      "question": {
+        "en": "How do I start the count-up timer?",
+        "zh-Hans": "如何开启正计时功能？"
+      },
+      "answer": {
+        "en": "Double-press the button on the base to start the count-up timer, which runs up to 100 minutes. You can also switch the double-press action to start the loop timer in the Mi Home or Qingping+ app.",
+        "zh-Hans": "双击底座上的按钮，可开启正计时功能，最长可计时 100 分钟。也可在米家或青萍+ app 中切换成双击开启循环计时功能。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-countdown",
+      "question": {
+        "en": "Does the clock have a countdown timer?",
+        "zh-Hans": "青萍蓝牙时钟是否可以「倒计时」？"
+      },
+      "answer": {
+        "en": "The clock has two timer modes: loop timer and count-up. With the loop timer, for example with a 30-minute work period and a 5-minute rest period, it cycles through 30-minute countdown → 5-minute countdown → 30-minute countdown → 5-minute countdown… until stopped. With count-up, it starts from 0 and counts in seconds up to 100 minutes. There is no standalone countdown feature.",
+        "zh-Hans": "青萍蓝牙时钟有两种计时模式：循环计时和正计时。开启循环计时后，例如设置工作时段 30 分钟、休息时段 5 分钟，设备会以「倒计时 30 分钟 → 倒计时 5 分钟 → 倒计时 30 分钟 → 倒计时 5 分钟……」的模式循环进行，直到用户选择停止计时。开启正计时后，设备从 0 秒开始，以秒为单位计时，最长可计时 100 分钟。青萍蓝牙时钟没有单独的「倒计时」功能。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-switch-timer",
+      "question": {
+        "en": "How do I switch between the loop timer (Pomodoro) and count-up?",
+        "zh-Hans": "如何切换循环计时（番茄钟）或正计时？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home or Qingping+, once the app connects over Bluetooth, you can switch between loop timer (Pomodoro) and count-up in the app settings.",
+        "zh-Hans": "在米家或青萍+ app 中添加青萍蓝牙时钟，当 app 通过手机蓝牙连接上青萍蓝牙时钟后，可在 app 的设置中切换循环计时（番茄钟）或正计时模式。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-set-alarm",
+      "question": {
+        "en": "How do I set an alarm?",
+        "zh-Hans": "如何设置闹钟？"
+      },
+      "answer": {
+        "en": "After adding the clock in Mi Home or Qingping+, open its page; the phone connects over Bluetooth automatically. You can then add, edit or delete alarms on the phone. When setting an alarm, choose whether it repeats, which days from Monday to Sunday it repeats, and whether to enable Snooze (the alarm pauses and rings again after 10 minutes). Keep your phone within 5 meters of the clock.",
+        "zh-Hans": "在米家或青萍+ app 中添加青萍蓝牙时钟后，打开 app 的青萍蓝牙时钟界面，手机会自动通过蓝牙连接青萍蓝牙时钟，之后您可在手机界面上添加或修改、删除闹钟。设置闹钟时，您可以选择是否重复、从周一到周日哪天重复，还可以选择是否打开「稍后提醒」（闹铃暂停后过 10 分钟再响）。操作时，请保持您的手机和青萍蓝牙时钟距离小于 5 米。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-independent-operation",
+      "question": {
+        "en": "Can the clock work independently after alarms are set?",
+        "zh-Hans": "设好闹钟后，青萍蓝牙时钟能独立工作吗？"
+      },
+      "answer": {
+        "en": "Yes. After configuration in Mi Home or Qingping+, the clock works independently according to the settings; it does not need to stay connected to the phone until you change the settings.",
+        "zh-Hans": "可以。通过米家或青萍+ app 完成相关设置后，青萍蓝牙时钟即会按照设置来独立工作，无需一直连接手机，直至您需要修改设置。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-stop-alarm",
+      "question": {
+        "en": "How do I stop the alarm when it rings?",
+        "zh-Hans": "闹铃响起时，如何让它停止？"
+      },
+      "answer": {
+        "en": "For an alarm without Snooze, press the button on the back of the clock once to stop it. For an alarm with Snooze enabled, press once to pause it (it rings again after 10 minutes), or press twice to stop it completely.",
+        "zh-Hans": "对于未启用「稍后提醒」（暂停后过 10 分钟再响）的闹铃，按一下青萍蓝牙时钟的背后按键即可停止；对于启用了「稍后提醒」的闹铃，按一下背后按键可暂停响铃（10 分钟后仍会再响），按两下可完全停止。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-disable-all-alarms",
+      "question": {
+        "en": "How can family members turn off all alarms when the paired phone owner is away?",
+        "zh-Hans": "已配对手机的主人不在家时，如有忘记关闭的每天都会响的闹钟，家人如何关闭？"
+      },
+      "answer": {
+        "en": "Press and hold the button on the back of the clock for 6 seconds to turn off all alarms; hold again for 6 seconds to turn them back on.",
+        "zh-Hans": "按住青萍蓝牙时钟的背后按键 6 秒，即可关闭所有闹钟（再次按住 6 秒，可重新开启）。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "chicken-1-charging",
+      "question": {
+        "en": "Can the clock be recharged?",
+        "zh-Hans": "能充电吗？"
+      },
+      "answer": {
+        "en": "The clock is powered by a CR2430 battery and cannot be recharged.",
+        "zh-Hans": "青萍蓝牙时钟使用 CR2430 电池供电，机身本身不支持充电。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "chicken-1-batteries-included",
+      "question": {
+        "en": "Are batteries included?",
+        "zh-Hans": "带电池吗？"
+      },
+      "answer": {
+        "en": "One CR2430 battery is included in the package.",
+        "zh-Hans": "青萍蓝牙时钟包装内包含 1 枚 CR2430 电池。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "chicken-1-battery-life",
+      "question": {
+        "en": "How long does the battery last?",
+        "zh-Hans": "待机时长是多久？"
+      },
+      "answer": {
+        "en": "If the alarm plays for 60 seconds per day, the battery can last about 280 days. Battery life also depends on battery quality.",
+        "zh-Hans": "如果每天播放 60 秒闹铃，则理论上可以待机 280 天。待机时长还会受到电池本身质量的影响。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    }
+  ]
+}

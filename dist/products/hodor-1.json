@@ -1,0 +1,275 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "hodor-1",
+  "model": "CGH1",
+  "models": [
+    "CGH1"
+  ],
+  "model_parts": {
+    "code": "HODOR",
+    "version": 1
+  },
+  "status": "discontinued",
+  "name": {
+    "en": "Qingping Door/Window Contact Sensor",
+    "zh-Hans": "青萍门窗传感器"
+  },
+  "summary": {
+    "en": "A Bluetooth contact sensor for doors and windows, connecting through a Bluetooth gateway to Mi Home or Qingping Home.",
+    "zh-Hans": "监测门窗开合状态的蓝牙传感器，通过蓝牙网关接入米家或青萍 Home。"
+  },
+  "description": {
+    "en": "Main body 44 × 21.5 × 13 mm, magnet 29 × 14 × 7 mm, powered by a CR1632 button cell and connected over Bluetooth 5.0. Use a Mi Home or Qingping Bluetooth gateway for remote access and automations.",
+    "zh-Hans": "主体 44 × 21.5 × 13 mm，磁铁 29 × 14 × 7 mm，使用 CR1632 纽扣电池，通过蓝牙 5.0 连接；配合米家或青萍蓝牙网关可实现远程查看与自动化联动。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "44 × 21.5 × 13",
+      "unit": "mm",
+      "data_type": "text",
+      "note": "磁铁 29 × 14 × 7 mm"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "6",
+      "unit": "g",
+      "data_type": "number",
+      "note": "不含电池；磁铁 7 g"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "CR1632 纽扣电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "蓝牙",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    }
+  ],
+  "sensors": [],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/hodor-1/cover.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": [
+    {
+      "slug": "hodor-1-mijia-automation",
+      "question": {
+        "en": "How do I create automations with other Mi Home devices?",
+        "zh-Hans": "如何实现和其他米家智能设备的联动？"
+      },
+      "answer": {
+        "en": "Add the Qingping Door/Window Contact Sensor to the Mi Home app. Make sure a Mi Home Bluetooth gateway (such as a Qingping Bluetooth Gateway, Qingping Air Monitor Lite or Xiaoai Smart Alarm Clock: https://home.mi.com/baike/index.html#/label/ability/688967186000000001) is within Bluetooth range and added to the same Mi Home account, then create an automation in the Mi Home app.",
+        "zh-Hans": "请将青萍门窗传感器添加到米家 app，并确保蓝牙传输范围内已有米家蓝牙网关设备（例如青萍蓝牙网关、青萍空气检测仪 Lite、小爱智能闹钟等：https://home.mi.com/baike/index.html#/label/ability/688967186000000001），且已添加到同一米家 app 账号下，然后在米家 app 中创建智能联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "hodor-1-global-use",
+      "question": {
+        "en": "Can it be used outside China?",
+        "zh-Hans": "在国外可以使用吗？"
+      },
+      "answer": {
+        "en": "The Qingping Door/Window Contact Sensor can be used outside China. In the Mi Home app, only the mainland China server supports it; if you keep the region set to Mainland China, it works normally, otherwise it does not. The Qingping+ app can be used abroad.",
+        "zh-Hans": "青萍门窗传感器可以在国外使用。目前米家 app 只有大陆服务器支持青萍门窗传感器，如果在国外依然将地区设置为「中国大陆」，就能正常使用，否则不能；青萍+ app 可在国外使用。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "hodor-1-battery-life",
+      "question": {
+        "en": "How long does the battery last?",
+        "zh-Hans": "待机时间是多久？"
+      },
+      "answer": {
+        "en": "The battery lasts about 8 months, based on 24 open or close events per day. Data from a Qingping partner laboratory.",
+        "zh-Hans": "待机时间为 8 个月（按每天开或关门 24 次计算，数据来自青萍合作实验室）。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "hodor-1-battery-type",
+      "question": {
+        "en": "Which battery does it use?",
+        "zh-Hans": "使用的电池型号是？"
+      },
+      "answer": {
+        "en": "CR1632.",
+        "zh-Hans": "CR1632。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "hodor-1-installation",
+      "question": {
+        "en": "How do I install it?",
+        "zh-Hans": "如何安装？"
+      },
+      "answer": {
+        "en": "Peel off the film on the back, then attach one part (the body or the magnet) to the fixed frame and the other to the moving door or window. Install the body with its large end up and the magnet to the left of the body, aligned by their centerlines or top edges, with a gap of less than 15 mm. If the door and frame are not on the same plane, rotate the magnet by 90 degrees and keep the gap under 15 mm.",
+        "zh-Hans": "请在撕下产品背面的覆膜后，将主体和磁铁一个粘在门或窗的固定件上，另一个粘在活动件上。安装时应使主体大头朝上、磁铁位于主体左方，并使它们中线对齐或顶部对齐、间距小于 15 毫米。如果门和门框不在同一平面上，可将磁铁方向转 90 度，保持间距小于 15 毫米即可。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "hodor-1-working-check",
+      "question": {
+        "en": "How can I tell whether the sensor is working?",
+        "zh-Hans": "如何判断产品工作正常？"
+      },
+      "answer": {
+        "en": "After inserting the battery correctly and installing the sensor on a door or window, the blue LED on the body flashes each time you open or close it. If it does not flash, check that the battery is inserted correctly and has not run out.",
+        "zh-Hans": "正确放入电池并安装在门或窗上后，每当您打开或关上门或窗时，产品主体上的蓝色小灯都会闪烁。如无灯光闪烁，请检查电池是否已正确装入、电量是否已耗尽。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "hodor-1-bathroom-use",
+      "question": {
+        "en": "Can it be installed in a bathroom?",
+        "zh-Hans": "可以安装在卫生间吗？"
+      },
+      "answer": {
+        "en": "It can be installed in humid environments such as a bathroom, but avoid immersing it in water.",
+        "zh-Hans": "可以安装在卫生间等空气潮湿的环境，但应避免浸入水中。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "hodor-1-factory-reset",
+      "question": {
+        "en": "How do I restore factory settings?",
+        "zh-Hans": "如何恢复出厂设置？"
+      },
+      "answer": {
+        "en": "Press and hold the button on the body for 6 seconds. The blue LED changes from flashing to solid for 4 seconds, and the reset is complete. Release the button when or before the LED starts flashing to cancel the reset.",
+        "zh-Hans": "按住产品主体上的按钮 6 秒，产品上的蓝色小灯会从闪烁变为长亮 4 秒，恢复出厂设置即完成。在小灯开始闪烁时或之前松手，可放弃恢复出厂设置操作。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "hodor-1-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日第 8 日–15 日内，可免费享受换货或维修服务；自签收次日起 12 个月内，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "hodor-1-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00–22:00；电话客服：400-697-2778（周一至周日 9:00–18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}

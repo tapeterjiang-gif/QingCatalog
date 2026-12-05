@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>产品报价单 · 青萍</title>
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="stylesheet" href="quote.css?v=20261120quote51">
+<link rel="stylesheet" href="quote-print.css?v=20261120quote51" media="print" id="print-styles">
+</head>
+<body>
+<header class="quote-toolbar" data-print="hide">
+  <a class="back-link" id="back-link" href="index.html">← 产品目录</a>
+  <div class="toolbar-actions">
+    <div class="lang-switch" role="group" aria-label="Language / 语言">
+      <button type="button" data-lang="zh">中文</button>
+      <button type="button" data-lang="en">English</button>
+    </div>
+    <button type="button" class="button ghost" id="reset-btn">清空价格</button>
+    <button type="button" class="button primary" id="print-btn">导出 PDF</button>
+  </div>
+</header>
+<p class="toolbar-hint" id="toolbar-hint" data-print="hide">
+  价格自动保存在本机浏览器，点击「导出 PDF」直接下载。
+</p>
+<main id="quote-root" class="quote-root" aria-live="polite"></main>
+<script src="quote.js?v=20261120quote51"></script>
+</body>
+</html>

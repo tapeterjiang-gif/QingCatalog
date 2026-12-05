@@ -1,0 +1,175 @@
+/* Print layout — also applied temporarily during PDF export */
+@page {
+  size: A4 portrait;
+  margin: 9mm 11mm;
+}
+
+html,
+body {
+  background: #fff !important;
+  color: #000;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body { font-size: 10pt; }
+
+.quote-toolbar,
+.toolbar-hint { display: none !important; }
+
+.quote-root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.quote-sheet {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.quote-sheet::before { display: none; }
+
+.quote-head {
+  padding-bottom: 12px;
+}
+
+.brand-wordmark { width: 132px; }
+.brand-slogan { font-size: 10pt; }
+.brand-slogan span { font-size: 9pt; margin-left: 9px; }
+html[lang="en"] .brand-slogan span { font-size: 9.5pt; }
+
+.doc-title h1 { font-size: 20pt; }
+.doc-title .subtitle { font-size: 8pt; margin-top: 3px; }
+html[lang="en"] .doc-title .subtitle { font-size: 10pt; letter-spacing: 0.04em; }
+
+.meta-row {
+  grid-template-columns: 70pt 60pt 195pt 115pt;
+  gap: 8pt 20pt;
+  padding: 12px 0;
+}
+
+.field label { font-size: 8pt; margin-bottom: 2px; }
+.field input,
+.currency-value { font-size: 10pt; min-height: 18px; padding: 0; }
+.currency-value { padding-top: 0; }
+.meta-value { font-size: 10pt; min-height: 18px; padding: 0; }
+
+.table-wrap {
+  margin-top: 12px;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.quote-table { min-width: 0; }
+
+.quote-table .col-image { width: 11.5%; }
+.quote-table .col-model-name { width: 13%; }
+.quote-table .col-tier { width: 11.5%; }
+.quote-table .col-price { width: 9%; }
+.quote-table .col-retail { width: 9%; }
+.quote-table .col-platform { width: 9.5%; }
+.quote-table .col-cert { width: 20.5%; }
+.quote-table .col-logistics { width: 16%; }
+
+.quote-table th,
+.quote-table td { padding: 3px 5px; }
+.quote-table thead th {
+  font-size: 9.2pt;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.quote-table thead th.col-model-name {
+  text-align: left;
+  font-size: 9pt;
+  letter-spacing: 0.01em;
+}
+.quote-table thead th.col-tier {
+  text-align: left;
+  padding-left: 4px;
+}
+.quote-table tbody td { font-size: 9.2pt; line-height: 1.45; }
+.quote-table tbody tr { break-inside: avoid; }
+.quote-table .product-group { break-inside: avoid; }
+.quote-table thead { display: table-header-group; }
+
+.cell-image { padding: 0; }
+.product-thumb {
+  width: 100%;
+  height: 70pt;
+}
+.cell-model-name { line-height: 1.45; }
+.model-code { font-size: 8.8pt; }
+.model-name { font-size: 8.3pt; margin-top: 2.5pt; line-height: 1.45; }
+.cell-tier { padding: 4px 5px; }
+.tier-cell-input { font-size: 8.6pt; line-height: 1.15; padding: 0; border: 0 !important; }
+.cell-platform { font-size: 7.7pt; line-height: 1.4; }
+.platform-list { gap: 2.5pt; }
+.badge-qingping { height: 12pt; width: auto; max-width: 100%; }
+.badge-matter { height: 10pt; width: auto; max-width: 100%; }
+.badge-partner { height: 14pt; width: auto; max-width: 100%; }
+.badge-mijia { height: 14pt; width: auto; max-width: 100%; }
+.cell-cert { font-size: 8.2pt; line-height: 1.42; }
+.cert-list { gap: 3.5pt; }
+.cert-region { grid-template-columns: 24pt minmax(0, 1fr); gap: 3.5pt; }
+.cert-region-label { font-size: 7.1pt; }
+.cert-region-items { font-size: 8.2pt; line-height: 1.42; }
+.cell-logistics { padding: 4px 5px; font-size: 8.2pt; line-height: 1.42; }
+.logistics-line { gap: 3.5pt; }
+.logistics-label { font-size: 7.1pt; }
+.logistics-value { font-size: 8.1pt; }
+.cell-retail { padding: 4px 5px; }
+.retail-input { font-size: 9.6pt; line-height: 1.1; padding: 0; border: 0 !important; }
+.quote-table thead th.col-price { letter-spacing: 0; }
+:lang(en) .quote-table thead th.col-price { font-size: 8pt; }
+.money-symbol { font-size: 7.5pt; }
+.price-input { font-size: 9.6pt; line-height: 1.1; padding: 0; border: 0 !important; }
+.price-input::placeholder { color: transparent; }
+.field input,
+.tier-cell-input,
+.retail-input {
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.terms {
+  margin-top: 10px;
+  padding-top: 10px;
+  break-inside: avoid;
+}
+
+.terms-grid { gap: 18px; }
+
+.term h3 { font-size: 8.3pt; margin-bottom: 4px; }
+.term p { font-size: 8.8pt; line-height: 1.62; }
+
+.statement {
+  margin-top: 7px;
+  padding-top: 5px;
+}
+
+.statement h2 { font-size: 8.3pt; margin-bottom: 4px; }
+.statement ol { font-size: 8.8pt; line-height: 1.62; padding-left: 12px; }
+.statement li { margin-bottom: 2px; }
+
+.signatures {
+  gap: 48px;
+  margin-top: 10px;
+  padding-top: 7px;
+  break-inside: avoid;
+}
+
+.signatures.single { grid-template-columns: 48%; }
+
+.signature { padding-top: 6px; }
+.signature span { font-size: 8.8pt; }
+.signature small { font-size: 7.7pt; }
+
+.quote-foot {
+  margin-top: 8px;
+  padding-top: 4px;
+  font-size: 7.2pt;
+}

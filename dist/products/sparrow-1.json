@@ -1,0 +1,1065 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "sparrow-1",
+  "model": "CGSPR1-1",
+  "models": [
+    "CGSPR1-1"
+  ],
+  "model_parts": {
+    "code": "SPARROW",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Bluetooth Gateway",
+    "zh-Hans": "青萍蓝牙网关"
+  },
+  "summary": {
+    "en": "A gateway that connects Bluetooth devices to Wi-Fi, supporting Mi Home and Qingping Home.",
+    "zh-Hans": "将蓝牙设备接入 Wi-Fi 网络的网关，支持米家与青萍 Home。"
+  },
+  "description": {
+    "en": "Plugs directly into a 100–240 V outlet, connects over 2.4 GHz Wi-Fi and relays data from Bluetooth 4.2 devices, so their status and automations are available in Mi Home or Qingping Home.",
+    "zh-Hans": "采用 100–240 V 市电直插供电，通过 Wi-Fi 2.4 GHz 联网并转发蓝牙 4.2 设备数据，可在米家或青萍 Home 中查看子设备状态并设置自动化。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "62.1 × 42 × 31.5",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "46",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "operating_temperature",
+      "group": "general",
+      "name": {
+        "en": "Operating temperature",
+        "zh-Hans": "工作温度"
+      },
+      "value": "-10 ~ 40",
+      "unit": "°C",
+      "data_type": "text"
+    },
+    {
+      "key": "operating_humidity",
+      "group": "general",
+      "name": {
+        "en": "Operating humidity",
+        "zh-Hans": "工作湿度"
+      },
+      "value": "0 ~ 90",
+      "unit": "%RH",
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "100–240 V~, 50/60 Hz, 0.2 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Wi-Fi",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "IEEE 802.11b/g/n 2.4 GHz",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "BLE 4.2",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "69 × 45 × 35",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "100",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "290 × 190 × 250",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "5.9",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/sparrow-1/Sparrow.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 222,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2025-1776",
+      "issued_on": "2025-01-21",
+      "valid_until": "2030-01-20",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 24J119Y6D590; model CGSPR1-1; valid for five years",
+        "zh-Hans": "CMIIT ID：24J119Y6D590；型号 CGSPR1-1；有效期五年"
+      },
+      "path": "media/documents/sparrow-1/compliance/cn/srrc-certificate-2025-1776.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 223,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "东莞市中标联科检测技术有限公司",
+      "reference_no": "SSP23090129-1",
+      "issued_on": "2023-09-28",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Safety Test Report",
+        "zh-Hans": "GB 4943.1 安规检测报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2022; passed inspection",
+        "zh-Hans": "GB 4943.1-2022；检验结论合格"
+      },
+      "path": "media/documents/sparrow-1/compliance/cn/gb4943-test-report-ssp23090129-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 224,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "深圳市弘标认证检测有限公司",
+      "reference_no": "HB20230925001E-01",
+      "issued_on": "2023-09-27",
+      "valid_until": null,
+      "title": {
+        "en": "EMC Test Report",
+        "zh-Hans": "EMC 检验报告"
+      },
+      "note": {
+        "en": "GB/T 9254, GB 17625.1; passed inspection",
+        "zh-Hans": "GB/T 9254、GB 17625.1；检验结论合格"
+      },
+      "path": "media/documents/sparrow-1/compliance/cn/emc-test-report-hb20230925001e-01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 225,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中国质量认证中心华南实验室",
+      "reference_no": "2019-DE-07036",
+      "issued_on": "2019-08-06",
+      "valid_until": null,
+      "title": {
+        "en": "CCC EMC Test Report",
+        "zh-Hans": "CCC 认证 EMC 检验报告"
+      },
+      "note": {
+        "en": "GB/T 9254-2008, GB 17625.1-2012; EMC confirmation inspection; passed",
+        "zh-Hans": "GB/T 9254-2008、GB 17625.1-2012；成品确认检验（EMC）；检验结论合格"
+      },
+      "path": "media/documents/sparrow-1/compliance/cn/ccc-emc-report-2019-de-07036.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 226,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中国质量认证中心华南实验室",
+      "reference_no": "2019-DK-07257",
+      "issued_on": "2019-08-13",
+      "valid_until": null,
+      "title": {
+        "en": "CCC Safety Test Report",
+        "zh-Hans": "CCC 认证安规检验报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2011; passed inspection",
+        "zh-Hans": "GB 4943.1-2011；检验结论合格"
+      },
+      "path": "media/documents/sparrow-1/compliance/cn/ccc-safety-report-2019-dk-07257.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 227,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "东莞精准通检测认证股份有限公司",
+      "reference_no": "PTC19070102102C-CN01",
+      "issued_on": "2019-07-11",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011; passed inspection",
+        "zh-Hans": "GB/T 26572-2011；检验结论合格"
+      },
+      "path": "media/documents/sparrow-1/compliance/cn/china-rohs-report-ptc19070102102c-cn01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 228,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS20002439",
+      "issued_on": "2020-09-11",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; EN 300 328 V2.2.2, EN 301 489-1/-17, EN 50385, EN 62368-1",
+        "zh-Hans": "指令 2014/53/EU；EN 300 328 V2.2.2、EN 301 489-1/-17、EN 50385、EN 62368-1"
+      },
+      "path": "media/documents/sparrow-1/compliance/eu/ce-red-certificate-zks20002439.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 229,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900053-1",
+          "issued_on": "2020-09-11",
+          "valid_until": null,
+          "title": {
+            "en": "CE RF Test Report (Wi-Fi)",
+            "zh-Hans": "CE RF 测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/sparrow-1/compliance/eu/ce-red-rf-wifi-report-zks200900053-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 230,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900053-2",
+          "issued_on": "2020-09-11",
+          "valid_until": null,
+          "title": {
+            "en": "CE RF Test Report (Bluetooth)",
+            "zh-Hans": "CE RF 测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/sparrow-1/compliance/eu/ce-red-rf-ble-report-zks200900053-2.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 231,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900053-3",
+          "issued_on": "2020-09-11",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMC Test Report",
+            "zh-Hans": "CE EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 V2.2.3, EN 301 489-17 V3.2.4",
+            "zh-Hans": "EN 301 489-1 V2.2.3、EN 301 489-17 V3.2.4"
+          },
+          "path": "media/documents/sparrow-1/compliance/eu/ce-red-emc-report-zks200900053-3.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 232,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900053-4",
+          "issued_on": "2020-09-11",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMF Test Report",
+            "zh-Hans": "CE EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50385:2017",
+            "zh-Hans": "EN 50385:2017"
+          },
+          "path": "media/documents/sparrow-1/compliance/eu/ce-red-emf-report-zks200900053-4.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 233,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900054-1",
+          "issued_on": "2020-10-22",
+          "valid_until": null,
+          "title": {
+            "en": "EN 62368-1 Safety Test Report",
+            "zh-Hans": "EN 62368-1 安规测试报告"
+          },
+          "note": {
+            "en": "EN 62368-1:2020+A11:2020",
+            "zh-Hans": "EN 62368-1:2020+A11:2020"
+          },
+          "path": "media/documents/sparrow-1/compliance/eu/ce-red-safety-report-zks200900054-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS20002473",
+      "issued_on": "2020-09-17",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 符合性证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and (EU) 2015/863",
+        "zh-Hans": "指令 2011/65/EU 与 (EU) 2015/863"
+      },
+      "path": "media/documents/sparrow-1/compliance/eu/rohs-certificate-zks20002473.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 235,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200900055-1",
+          "issued_on": "2020-09-17",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 测试报告"
+          },
+          "note": {
+            "en": "XRF screening and chemical confirmation testing",
+            "zh-Hans": "XRF 筛选与化学确认测试"
+          },
+          "path": "media/documents/sparrow-1/compliance/eu/rohs-test-report-zks200900055-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS20002065",
+      "issued_on": "2020-07-20",
+      "valid_until": null,
+      "title": {
+        "en": "FCC SDoC Certificate of Compliance",
+        "zh-Hans": "FCC SDoC 符合性证书"
+      },
+      "note": {
+        "en": "FCC Part 15 Subpart B; model CGSPR1",
+        "zh-Hans": "FCC Part 15 Subpart B；型号 CGSPR1"
+      },
+      "path": "media/documents/sparrow-1/compliance/na/fcc-sdoc-certificate-zks20002065.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 237,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600669-1",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Test Report",
+            "zh-Hans": "FCC 测试报告"
+          },
+          "note": {
+            "en": "FCC Part 15 Subpart B",
+            "zh-Hans": "FCC Part 15 Subpart B"
+          },
+          "path": "media/documents/sparrow-1/compliance/na/fcc-sdoc-test-report-zks200600669-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 238,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Espressif Systems (Shanghai) Co., Ltd.",
+          "reference_no": "2AC7Z-ESPWROOM32UE",
+          "issued_on": "2020-05-07",
+          "valid_until": null,
+          "title": {
+            "en": "ESP-WROOM-32UE FCC Module Grant",
+            "zh-Hans": "ESP-WROOM-32UE FCC 模块认证"
+          },
+          "note": {
+            "en": "FCC ID: 2AC7Z-ESPWROOM32UE; Wi-Fi and Bluetooth module",
+            "zh-Hans": "FCC ID：2AC7Z-ESPWROOM32UE；Wi-Fi 与蓝牙模块"
+          },
+          "path": "media/documents/sparrow-1/compliance/na/fcc-module-grant-esp-wroom-32ue.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "QAI Laboratories, Inc.",
+      "reference_no": "25329-SGW5",
+      "issued_on": "2024-05-15",
+      "valid_until": null,
+      "title": {
+        "en": "Canada ISED Certification Certificate",
+        "zh-Hans": "加拿大 ISED 认证证书"
+      },
+      "note": {
+        "en": "IC: 25329-SGW5; customized model SGW5; HVIN SGW5",
+        "zh-Hans": "IC：25329-SGW5；定制型号 SGW5；HVIN SGW5"
+      },
+      "path": "media/documents/sparrow-1/compliance/na/ised-certificate-25329-sgw5.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 240,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24040060-1E",
+          "issued_on": "2024-05-13",
+          "valid_until": null,
+          "title": {
+            "en": "RSS-247 RF Test Report (Bluetooth)",
+            "zh-Hans": "RSS-247 射频测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "RSS-247 Issue 3, RSS-Gen Issue 5",
+            "zh-Hans": "RSS-247 Issue 3、RSS-Gen Issue 5"
+          },
+          "path": "media/documents/sparrow-1/compliance/na/ised-rss247-ble-report-ssp24040060-1e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 241,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24040060-2E",
+          "issued_on": "2024-05-13",
+          "valid_until": null,
+          "title": {
+            "en": "RSS-247 RF Test Report (Wi-Fi)",
+            "zh-Hans": "RSS-247 射频测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "RSS-247 Issue 3, RSS-Gen Issue 5",
+            "zh-Hans": "RSS-247 Issue 3、RSS-Gen Issue 5"
+          },
+          "path": "media/documents/sparrow-1/compliance/na/ised-rss247-wifi-report-ssp24040060-2e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 242,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24040060-1&2&E",
+          "issued_on": "2024-05-13",
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (External Photos)",
+            "zh-Hans": "测试报告附件（外观照片）"
+          },
+          "note": {},
+          "path": "media/documents/sparrow-1/compliance/na/ised-test-report-annex-ssp24040060e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP24030061C",
+      "issued_on": "2024-04-15",
+      "valid_until": null,
+      "title": {
+        "en": "FCC SDoC Certificate of Compliance (iTalk Custom)",
+        "zh-Hans": "FCC SDoC 符合性证书（iTalk 定制）"
+      },
+      "note": {
+        "en": "FCC Part 15 Subpart B; customized model SGW5",
+        "zh-Hans": "FCC Part 15 Subpart B；定制型号 SGW5"
+      },
+      "path": "media/documents/sparrow-1/compliance/na/fcc-sdoc-certificate-ssp24030061c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 244,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24030061-1E",
+          "issued_on": "2024-04-15",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Part 15B Test Report",
+            "zh-Hans": "FCC Part 15B 测试报告"
+          },
+          "note": {
+            "en": "ANSI C63.4a-2017; passed",
+            "zh-Hans": "ANSI C63.4a-2017；结果合格"
+          },
+          "path": "media/documents/sparrow-1/compliance/na/fcc-sdoc-test-report-ssp24030061-1e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP24040915-1",
+      "issued_on": "2024-04-30",
+      "valid_until": null,
+      "title": {
+        "en": "California Proposition 65 Test Report",
+        "zh-Hans": "加州 65 提案检测报告"
+      },
+      "note": {
+        "en": "Total lead and phthalates content testing; passed",
+        "zh-Hans": "总铅与邻苯二甲酸酯含量检测；结果合格"
+      },
+      "path": "media/documents/sparrow-1/compliance/na/california-prop65-report-dsp24040915-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 246,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "TIMCO Engineering, Inc.",
+      "reference_no": "217-204055",
+      "issued_on": "2020-07-28",
+      "valid_until": null,
+      "title": {
+        "en": "Japan MIC Type Certification for Radio Equipment",
+        "zh-Hans": "日本 MIC 无线电设备型号认证"
+      },
+      "note": {
+        "en": "Certificate No. 217-204055; low power data communications system in the 2.4 GHz band (Article 2, Paragraph 1, Item 19)",
+        "zh-Hans": "证书编号 217-204055；低功率 2.4 GHz 设备（Article 2, Paragraph 1, Item 19）"
+      },
+      "path": "media/documents/sparrow-1/compliance/jp/mic-radio-certificate-217-204055.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 247,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600668-1",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "MIC RF Test Report (Wi-Fi)",
+            "zh-Hans": "MIC 射频测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "Item 19 of Article 2 Paragraph 1",
+            "zh-Hans": "Item 19 of Article 2 Paragraph 1"
+          },
+          "path": "media/documents/sparrow-1/compliance/jp/mic-wifi-test-report-zks200600668-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 248,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600668-2",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "MIC RF Test Report (Bluetooth)",
+            "zh-Hans": "MIC 射频测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "Item 19 of Article 2 Paragraph 1",
+            "zh-Hans": "Item 19 of Article 2 Paragraph 1"
+          },
+          "path": "media/documents/sparrow-1/compliance/jp/mic-ble-test-report-zks200600668-2.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 249,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600668",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (External Photos)",
+            "zh-Hans": "测试报告附件（外观照片）"
+          },
+          "note": {},
+          "path": "media/documents/sparrow-1/compliance/jp/mic-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 250,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600668",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Internal Photos)",
+            "zh-Hans": "测试报告附件（内部照片）"
+          },
+          "note": {},
+          "path": "media/documents/sparrow-1/compliance/jp/mic-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 251,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600668",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Label Information)",
+            "zh-Hans": "测试报告附件（标签信息）"
+          },
+          "note": {},
+          "path": "media/documents/sparrow-1/compliance/jp/mic-label-information.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 252,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200600668",
+          "issued_on": "2020-07-15",
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Test Setup Photos)",
+            "zh-Hans": "测试报告附件（测试布置照片）"
+          },
+          "note": {},
+          "path": "media/documents/sparrow-1/compliance/jp/mic-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS20003818",
+      "issued_on": "2020-12-21",
+      "valid_until": null,
+      "title": {
+        "en": "Round PSE Declaration of Conformity",
+        "zh-Hans": "圆形 PSE 符合性声明"
+      },
+      "note": {
+        "en": "J 62368-1:2020; certificate No. ZKS20003818",
+        "zh-Hans": "J 62368-1:2020；证书编号 ZKS20003818"
+      },
+      "path": "media/documents/sparrow-1/compliance/jp/pse-certificate-zks20003818.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 254,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS201200321-1",
+          "issued_on": "2020-12-21",
+          "valid_until": null,
+          "title": {
+            "en": "PSE Safety Test Report",
+            "zh-Hans": "PSE 安规测试报告"
+          },
+          "note": {
+            "en": "IEC 62368-1:2018 / J 62368-1:2020",
+            "zh-Hans": "IEC 62368-1:2018 / J 62368-1:2020"
+          },
+          "path": "media/documents/sparrow-1/compliance/jp/pse-j62368-report-zks201200321-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "Bluetooth SIG",
+      "reference_no": "D047233",
+      "issued_on": "2019-08-13",
+      "valid_until": null,
+      "title": {
+        "en": "Bluetooth BQB Product Listing",
+        "zh-Hans": "蓝牙 BQB 列名"
+      },
+      "note": {
+        "en": "Declaration ID: D047233; product name Qingping Bluetooth Gateway",
+        "zh-Hans": "Declaration ID：D047233；产品名称 Qingping Bluetooth Gateway"
+      },
+      "path": "media/documents/sparrow-1/compliance/global/bqb-listing-d047233.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "sparrow-1-purpose",
+      "question": {
+        "en": "What is the Qingping Bluetooth Gateway used for?",
+        "zh-Hans": "青萍蓝牙网关有什么用？"
+      },
+      "answer": {
+        "en": "The Qingping Bluetooth Gateway receives Bluetooth broadcasts from Mi Home Bluetooth sub-devices (such as Xiaomi Mi Smart Door Lock, Loock smart door locks, Mi Bluetooth Thermometer/Hygrometer, Qingping Bluetooth Thermometer/Hygrometer and Qingping Bluetooth Alarm Clock) and uploads them to the Mi Home server. This enables remote status checks, notifications such as door lock events, and device automations in the Mi Home app. With the Qingping+ app, it can work with the Qingping Bluetooth Alarm Clock and Qingping Bluetooth Clock to set alarms remotely, view temperature, humidity and history remotely, and synchronize time twice a day, or work with the Qingping Bluetooth Thermometer/Hygrometer for remote temperature, humidity and history. Bluetooth sub-devices are usually battery-powered and do not support Wi-Fi for power reasons, so a gateway is needed to receive their signals and upload them to the server for automation with other Mi Home devices.",
+        "zh-Hans": "青萍蓝牙网关用于接收米家蓝牙子设备（例如小米米家智能门锁、鹿客智能门锁、米家蓝牙温湿度计、青萍蓝牙温湿度计、青萍蓝牙闹钟等）发射的蓝牙广播，并将数据上传到米家服务器，从而实现远程查看设备状态、接收开锁等状态通知、在米家 app 中设置设备联动等功能。搭配青萍+ app 使用时，还可与青萍蓝牙闹钟、青萍蓝牙小钟配合实现远程设置闹钟、远程查看温湿度和历史记录、每天两次自动对时，或与青萍蓝牙温湿度计配合实现远程查看温湿度和历史记录。蓝牙子设备通常使用电池供电，出于功耗考虑不支持 Wi-Fi，需要蓝牙网关接收信号并上传到服务器，才能与其他接入米家的设备联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-supported-devices",
+      "question": {
+        "en": "Which sub-devices does the gateway support?",
+        "zh-Hans": "青萍蓝牙网关支持哪些子设备？"
+      },
+      "answer": {
+        "en": "It supports Mi Home Bluetooth sub-devices, such as Xiaomi Mi Smart Door Lock, Loock smart door locks, Mi Bluetooth Thermometer/Hygrometer, Qingping Bluetooth Thermometer/Hygrometer and Qingping Bluetooth Alarm Clock. For the full list, see https://home.mi.com/baike/index.html#/label/ability/753081211000000001. Zigbee sub-devices are not supported, including the Mi Motion Sensor, Mi Wireless Switch, Mi Door and Window Sensor and Mi Temperature and Humidity Sensor (without a screen).",
+        "zh-Hans": "支持米家蓝牙子设备，例如小米米家智能门锁、鹿客智能门锁、米家蓝牙温湿度计、青萍蓝牙温湿度计、青萍蓝牙闹钟等，具体列表可访问 https://home.mi.com/baike/index.html#/label/ability/753081211000000001 查看。青萍蓝牙网关不支持 ZigBee 子设备，例如米家人体传感器、米家无线开关、米家门窗传感器、米家温湿度传感器（不带屏）。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-lock-connection-status",
+      "question": {
+        "en": "Why does my smart door lock still show Unable to connect or Not connected in the Mi Home app after I add the gateway?",
+        "zh-Hans": "配备青萍蓝牙网关后，在米家 app 里查看智能门锁，为什么仍然显示「无法连接」或「未连接」？"
+      },
+      "answer": {
+        "en": "The Qingping Bluetooth Gateway is a standard Mi Home Bluetooth gateway. Mi Home Bluetooth gateways can receive events such as unlock actions from Bluetooth sub-devices, but they cannot replace a phone's direct Bluetooth connection to a smart door lock; this is a standard limitation of the Mi Home Bluetooth gateway protocol. With a gateway, you can set unlock notifications for the lock in Mi Home Scenes, view the lock battery level in Device consumables, and create automations with other devices in Smart. The Unable to connect or Not connected message appears because the lock plugin typically supports unlocking over a direct Bluetooth connection; it is unrelated to whether a Bluetooth gateway is connected.",
+        "zh-Hans": "青萍蓝牙网关是一枚标准米家蓝牙网关。米家蓝牙网关支持接收智能门锁等蓝牙子设备的开锁行为等事件，但无法替代手机与智能门锁等蓝牙子设备直接建立蓝牙连接，这是米家蓝牙网关协议的标准限制。配备网关后，您可以在米家 app 的「场景」中设置门锁的开锁通知、在「设备耗材」界面查看门锁剩余电量、在「智能」界面设置门锁与其他设备的联动。显示「无法连接」或「未连接」是因为门锁插件通常支持通过蓝牙连接门锁开锁，这个提示和是否连接了蓝牙网关没有关系。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-5ghz-wifi",
+      "question": {
+        "en": "Does the gateway support 5 GHz Wi-Fi?",
+        "zh-Hans": "青萍蓝牙网关是否支持 5GHz 的 Wi-Fi？"
+      },
+      "answer": {
+        "en": "No. The Qingping Bluetooth Gateway supports only 2.4 GHz Wi-Fi.",
+        "zh-Hans": "不支持。青萍蓝牙网关仅支持 2.4GHz 的 Wi-Fi。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-hidden-wifi",
+      "question": {
+        "en": "Does the gateway support hidden Wi-Fi networks?",
+        "zh-Hans": "青萍蓝牙网关是否支持隐藏的 Wi-Fi？"
+      },
+      "answer": {
+        "en": "Yes. If your phone is already connected to the hidden Wi-Fi network, add the gateway in the Mi Home app and it can connect to that network.",
+        "zh-Hans": "支持。在手机已连上隐藏 Wi-Fi 的情况下，在米家 app 里添加青萍蓝牙网关，可让青萍蓝牙网关连上该隐藏 Wi-Fi。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-check-subdevice-connected",
+      "question": {
+        "en": "How can I tell whether a Mi Home Bluetooth sub-device is connected to the gateway?",
+        "zh-Hans": "如何判断米家蓝牙网关子设备已连上青萍蓝牙网关？"
+      },
+      "answer": {
+        "en": "After adding the gateway to Mi Home, open its detail page and tap Connected Bluetooth devices to see the connected sub-devices. Some sub-devices (such as certain Mi Smart Door Lock models) do not show gateway connection status in their Mi Home pages. You can check as follows: 1) Your phone receives Mi Home notifications for the sub-device, such as door lock unlock notifications; 2) While out of direct Bluetooth range, go to My > Device consumables in Mi Home to view the remaining battery of the sub-device (such as a smart door lock or Bluetooth thermometer/hygrometer); 3) Configure an automation between the sub-device and another Mi Home device; in Scenes, tap + and the sub-device should appear under Smart devices.",
+        "zh-Hans": "将青萍蓝牙网关成功添加到米家 app 后，进入青萍蓝牙网关的详情界面，点击「已连接的蓝牙设备」，即可看到已连接的米家蓝牙网关子设备。部分子设备（例如部分型号的米家智能门锁）的米家 app 界面不会显示是否已连接网关，您可以通过以下方式判断：1）手机可以收到米家 app 发送的蓝牙子设备相关通知，例如智能门锁的开锁通知；2）在超出手机蓝牙连接距离的情况下，从米家 app 的「我的」界面进入「设备耗材」，可以看到蓝牙子设备（例如智能门锁、蓝牙温湿度计）的剩余电量；3）可在米家 app 里配置蓝牙子设备与其他米家设备的联动，在「场景」界面点击「+」，然后在「智能设备」里可以看到蓝牙子设备。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-max-devices",
+      "question": {
+        "en": "How many Bluetooth sub-devices can the gateway support at the same time?",
+        "zh-Hans": "最多支持同时连接多少个蓝牙子设备？"
+      },
+      "answer": {
+        "en": "Up to 50.",
+        "zh-Hans": "50 个。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "sparrow-1-region-plug",
+      "question": {
+        "en": "Can the gateway be used outside China?",
+        "zh-Hans": "青萍蓝牙网关是否可在国外使用？"
+      },
+      "answer": {
+        "en": "The gateway has a standard Chinese two-pin plug and supports 100–240 V. It cannot be used directly in countries or regions with a different outlet shape.",
+        "zh-Hans": "青萍蓝牙网关采用中国标准两脚插头，支持 100–240 V 电压。在电源插座形状不同的国家或地区，无法直接使用。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "sparrow-1-button-location",
+      "question": {
+        "en": "Where is the button on the gateway?",
+        "zh-Hans": "青萍蓝牙网关的按钮在哪里？"
+      },
+      "answer": {
+        "en": "The button is on top of the product. Press the circular recessed area on top and you will find that it can be pressed.",
+        "zh-Hans": "青萍蓝牙网关的按钮位于产品顶部。按下顶部带有圆形凹陷的区域，即可发现它是可以按下的按钮。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "sparrow-1-led-indicator",
+      "question": {
+        "en": "What do the lights on top of the gateway mean?",
+        "zh-Hans": "青萍蓝牙网关顶部的灯光是什么意思？"
+      },
+      "answer": {
+        "en": "Flashing orange: waiting to be added to the Mi Home app; complete the add process. Flashing green: connecting to Wi-Fi, incorrect Wi-Fi password, or unable to connect to Wi-Fi. If it keeps flashing, the gateway cannot connect to Wi-Fi. If too many devices are connected to the same Wi-Fi hotspot, unplug the gateway and plug it back in. If the Wi-Fi name, security mode or password has changed, delete the gateway from Mi Home and add it again. Solid green: working normally.",
+        "zh-Hans": "橙色闪烁：正在等候添加到「米家」app，请完成添加步骤。绿色闪烁：正在连接 Wi-Fi，或 Wi-Fi 密码错误，或无法连接 Wi-Fi。如长时间闪烁，说明青萍蓝牙网关无法连接 Wi-Fi。如果接入同一 Wi-Fi 热点的设备太多，可从电源上拔下青萍蓝牙网关，重新插上后再观察。如果 Wi-Fi 名称、加密方式或密码发生变化，请在米家 app 中删除青萍蓝牙网关，然后重新添加。绿色长亮：工作正常。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "sparrow-1-account-lost",
+      "question": {
+        "en": "What should I do if the phone or account bound to the product is lost?",
+        "zh-Hans": "绑定的手机或账号丢失后，如何继续使用？"
+      },
+      "answer": {
+        "en": "If only the phone is lost, sign in to the same Mi Home/Qingping+ account on another phone to control the product directly. If the account cannot be recovered, add the device again with a new account; note that re-adding will erase previously set alarms and history data.",
+        "zh-Hans": "如果只是手机丢失，其他手机登录同一个米家/青萍+ 账号，即可直接控制产品。如果账号无法找回，可使用新账号重新添加设备；重新添加会导致产品以前设置的闹钟和历史数据丢失。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    }
+  ]
+}

@@ -1,0 +1,933 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "magpie-1",
+  "model": "CGM1",
+  "models": [
+    "CGM1"
+  ],
+  "model_parts": {
+    "code": "MAGPIE",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "LEE GUITARS Thermo-Hygrometer",
+    "zh-Hans": "LEE GUITARS 温湿度计"
+  },
+  "summary": {
+    "en": "A Bluetooth thermo-hygrometer designed for guitar storage environments, connecting to the LEE GUITARS, Qingping Home and Mi Home apps.",
+    "zh-Hans": "为吉他存放环境设计的蓝牙温湿度计，可接入 LEE GUITARS、青萍 Home 与米家。"
+  },
+  "description": {
+    "en": "A slim 131 × 37 × 12.4 mm body with a 26 × 26 mm display, measuring 0 to 50 °C and 0 to 99.9 %RH. Powered by a CR2032 button cell and connected over Bluetooth 5.0; use a Qingping Bluetooth gateway for remote access and automations.",
+    "zh-Hans": "131 × 37 × 12.4 mm 细长机身，配备 26 × 26 mm 屏幕，监测 0 ~ 50 °C 温度与 0 ~ 99.9 %RH 湿度，使用 CR2032 纽扣电池，通过蓝牙 5.0 连接；搭配青萍蓝牙网关可实现远程查看与自动化。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "131 × 37 × 12.4",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "30",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "26 × 26 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "CR2032 纽扣电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "蓝牙",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "194 × 67 × 22",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "60",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "386 × 265 × 245",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "6.985",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 50.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.9
+      },
+      "unit": "%RH",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/magpie-1/cover.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 256,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2020-1969",
+      "issued_on": "2020-03-27",
+      "valid_until": "2025-03-26",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 2020DP1969; model CGM1; valid for five years",
+        "zh-Hans": "CMIIT ID：2020DP1969；型号 CGM1；有效期五年"
+      },
+      "path": "media/documents/magpie-1/compliance/cn/srrc-certificate-2020dp1969.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 257,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "精准通检测认证（广东）有限公司",
+      "reference_no": "PTC20021800602C-CN01",
+      "issued_on": "2020-02-24",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011; six RoHS substances; passed inspection",
+        "zh-Hans": "GB/T 26572-2011；RoHS 六项；检验结论合格"
+      },
+      "path": "media/documents/magpie-1/compliance/cn/china-rohs-report-ptc20021800602c-cn01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 258,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "精准通检测认证（广东）有限公司",
+      "reference_no": "PTC20021800601-GB01",
+      "issued_on": "2020-02-25",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Safety Inspection Report",
+        "zh-Hans": "GB 4943.1 安规检验报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2011; passed inspection",
+        "zh-Hans": "GB 4943.1-2011；检验结论合格"
+      },
+      "path": "media/documents/magpie-1/compliance/cn/gb4943-test-report-ptc20021800601-gb01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 259,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+      "reference_no": "ATE20200173",
+      "issued_on": "2020-03-17",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; covering EMC, RF, RF exposure and safety",
+        "zh-Hans": "指令 2014/53/EU；含 EMC、射频、射频暴露与安规评估"
+      },
+      "path": "media/documents/magpie-1/compliance/eu/ce-red-certificate-ate20200173.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 260,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "ATE20200173",
+          "issued_on": "2020-03-17",
+          "valid_until": null,
+          "title": {
+            "en": "EN 301 489 EMC Test Report",
+            "zh-Hans": "EN 301 489 EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 V2.2.3, EN 301 489-17 V3.1.1",
+            "zh-Hans": "EN 301 489-1 V2.2.3、EN 301 489-17 V3.1.1"
+          },
+          "path": "media/documents/magpie-1/compliance/eu/ce-red-emc-report-ate20200173.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 261,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "ATE20200174",
+          "issued_on": "2020-03-17",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report",
+            "zh-Hans": "EN 300 328 射频测试报告"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2:2019; Bluetooth LE",
+            "zh-Hans": "EN 300 328 V2.2.2:2019；蓝牙 BLE"
+          },
+          "path": "media/documents/magpie-1/compliance/eu/ce-red-rf-report-ate20200174.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 262,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "ATE20200175",
+          "issued_on": "2020-03-17",
+          "valid_until": null,
+          "title": {
+            "en": "EN 62479 RF Exposure Assessment Report",
+            "zh-Hans": "EN 62479 射频暴露评估报告"
+          },
+          "note": {
+            "en": "EN 62479:2010",
+            "zh-Hans": "EN 62479:2010"
+          },
+          "path": "media/documents/magpie-1/compliance/eu/ce-red-rf-exposure-report-ate20200175.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 263,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "ATS2020034",
+          "issued_on": "2020-03-09",
+          "valid_until": null,
+          "title": {
+            "en": "EN 62368-1 Safety Test Report",
+            "zh-Hans": "EN 62368-1 安规测试报告"
+          },
+          "note": {
+            "en": "EN 62368-1:2014+A11:2017",
+            "zh-Hans": "EN 62368-1:2014+A11:2017"
+          },
+          "path": "media/documents/magpie-1/compliance/eu/ce-red-safety-report-ats2020034.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "精准通检测认证（广东）有限公司",
+      "reference_no": "PTC20021800601C-EN01",
+      "issued_on": "2020-02-24",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Test Report",
+        "zh-Hans": "EU RoHS 测试报告"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and (EU) 2015/863; 10 RoHS substances; passed",
+        "zh-Hans": "指令 2011/65/EU 与 (EU) 2015/863；RoHS 10 项；结果合格"
+      },
+      "path": "media/documents/magpie-1/compliance/eu/rohs-test-report-ptc20021800601c-en01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 265,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Timco Engineering, Inc.",
+      "reference_no": "2AQ3F-CGM1",
+      "issued_on": "2020-03-25",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Grant of Equipment Authorization",
+        "zh-Hans": "FCC 认证证书"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGM1; FCC Part 15C",
+        "zh-Hans": "FCC ID：2AQ3F-CGM1；FCC Part 15C"
+      },
+      "path": "media/documents/magpie-1/compliance/na/fcc-grant-2aq3f-cgm1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 266,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "ATE20200172",
+          "issued_on": "2020-03-17",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Part 15C Test Report",
+            "zh-Hans": "FCC Part 15C 测试报告"
+          },
+          "note": {
+            "en": "FCC Part 15 Subpart C; Bluetooth LE",
+            "zh-Hans": "FCC Part 15 Subpart C；蓝牙 BLE"
+          },
+          "path": "media/documents/magpie-1/compliance/na/fcc-test-report-ate20200172.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 267,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "2AQ3F-CGM1",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (External Photos)",
+            "zh-Hans": "测试报告附件（外观照片）"
+          },
+          "note": {},
+          "path": "media/documents/magpie-1/compliance/na/fcc-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 268,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "2AQ3F-CGM1",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Internal Photos)",
+            "zh-Hans": "测试报告附件（内部照片）"
+          },
+          "note": {},
+          "path": "media/documents/magpie-1/compliance/na/fcc-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 269,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen Accurate Technology Co., Ltd.",
+          "reference_no": "2AQ3F-CGM1",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Test Photos)",
+            "zh-Hans": "测试报告附件（测试照片）"
+          },
+          "note": {},
+          "path": "media/documents/magpie-1/compliance/na/fcc-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "TIMCO Engineering, Inc.",
+      "reference_no": "217-200014",
+      "issued_on": "2020-03-16",
+      "valid_until": null,
+      "title": {
+        "en": "Japan MIC Type Certification for Radio Equipment",
+        "zh-Hans": "日本 MIC 无线电设备型号认证"
+      },
+      "note": {
+        "en": "Certificate No. 217-200014; low power data communications system in the 2.4 GHz band (Article 2, Paragraph 1, Item 19)",
+        "zh-Hans": "证书编号 217-200014；低功率 2.4 GHz 设备（Article 2, Paragraph 1, Item 19）"
+      },
+      "path": "media/documents/magpie-1/compliance/jp/mic-radio-certificate-217-200014.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 271,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200100720-1",
+          "issued_on": "2020-03-09",
+          "valid_until": null,
+          "title": {
+            "en": "MIC RF Test Report",
+            "zh-Hans": "MIC 射频测试报告"
+          },
+          "note": {
+            "en": "Item 19 of Article 2 Paragraph 1; Bluetooth LE",
+            "zh-Hans": "Item 19 of Article 2 Paragraph 1；蓝牙 BLE"
+          },
+          "path": "media/documents/magpie-1/compliance/jp/mic-test-report-zks200100720-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 272,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200100720",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (External Photos)",
+            "zh-Hans": "测试报告附件（外观照片）"
+          },
+          "note": {},
+          "path": "media/documents/magpie-1/compliance/jp/mic-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 273,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200100720",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Internal Photos)",
+            "zh-Hans": "测试报告附件（内部照片）"
+          },
+          "note": {},
+          "path": "media/documents/magpie-1/compliance/jp/mic-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 274,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "ZKS200100720",
+          "issued_on": null,
+          "valid_until": null,
+          "title": {
+            "en": "Test Report Annex (Test Setup Photos)",
+            "zh-Hans": "测试报告附件（测试布置照片）"
+          },
+          "note": {},
+          "path": "media/documents/magpie-1/compliance/jp/mic-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "Bluetooth SIG",
+      "reference_no": "D041766",
+      "issued_on": "2018-09-21",
+      "valid_until": null,
+      "title": {
+        "en": "Bluetooth BQB Product Listing",
+        "zh-Hans": "蓝牙 BQB 列名"
+      },
+      "note": {
+        "en": "Declaration ID: D041766; CGM1 listed on 2020-03-13",
+        "zh-Hans": "Declaration ID：D041766；CGM1 列名日期 2020-03-13"
+      },
+      "path": "media/documents/magpie-1/compliance/global/bqb-listing-d041766.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 276,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "The Hong Kong Standards and Testing Centre Ltd.",
+      "reference_no": "HK0012002250",
+      "issued_on": "2020-04-20",
+      "valid_until": null,
+      "title": {
+        "en": "Hong Kong OFCA Certificate of Type Approval",
+        "zh-Hans": "香港 OFCA 类型检定证书"
+      },
+      "note": {
+        "en": "Certificate No. HK0012002250; HKCA1035 (Issue 7); Bluetooth",
+        "zh-Hans": "证书编号 HK0012002250；HKCA1035（第七版）；蓝牙"
+      },
+      "path": "media/documents/magpie-1/compliance/global/ofca-certificate-hk0012002250.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 277,
+      "category": "certification",
+      "market": "GLOBAL",
+      "issuer": "敦吉检测科技股份有限公司",
+      "reference_no": "CCAO20LP0440T1",
+      "issued_on": "2020-04-10",
+      "valid_until": null,
+      "title": {
+        "en": "Taiwan NCC Type Approval Certificate",
+        "zh-Hans": "台湾 NCC 型式认证证明"
+      },
+      "note": {
+        "en": "Certification label: CCAO20LP0440T1; approved on 2020-04-10",
+        "zh-Hans": "审验合格标签：CCAO20LP0440T1；审验日期 2020-04-10"
+      },
+      "path": "media/documents/magpie-1/compliance/global/ncc-certificate-ccao20lp0440t1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 278,
+          "category": "certification",
+          "market": "GLOBAL",
+          "issuer": "MRT Technology (Taiwan) Co., Ltd.",
+          "reference_no": "2003TW0104-T1",
+          "issued_on": "2020-03-25",
+          "valid_until": null,
+          "title": {
+            "en": "NCC Low-power RF Equipment Type Test Report",
+            "zh-Hans": "NCC 低功率射频电机型式试验报告"
+          },
+          "note": {
+            "en": "LP0002 (2018 edition); ANSI C63.10-2013; Bluetooth LE",
+            "zh-Hans": "LP0002（107 年版）；ANSI C63.10-2013；蓝牙 BLE"
+          },
+          "path": "media/documents/magpie-1/compliance/global/ncc-test-report-2003tw0104-t1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP22121263-2",
+      "issued_on": "2023-02-23",
+      "valid_until": null,
+      "title": {
+        "en": "UN38.3 Test Report",
+        "zh-Hans": "UN38.3 测试报告"
+      },
+      "note": {
+        "en": "CR2032 button battery; T1–T6 and T8 passed",
+        "zh-Hans": "CR2032 纽扣电池；T1–T6、T8 合格"
+      },
+      "path": "media/documents/magpie-1/compliance/transport/un38-3-report-dsp22121263-2.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 280,
+          "category": "transport",
+          "market": "GLOBAL",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "DSP22121263-3",
+          "issued_on": "2023-02-23",
+          "valid_until": null,
+          "title": {
+            "en": "UN38.3 Test Summary",
+            "zh-Hans": "UN38.3 测试概要"
+          },
+          "note": {
+            "en": "Issued 2023-02-23; UN38.3 report No. DSP22121263-2",
+            "zh-Hans": "签发日期 2023-02-23；UN38.3 报告号 DSP22121263-2"
+          },
+          "path": "media/documents/magpie-1/compliance/transport/un38-3-summary-dsp22121263-3.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP22060504-2",
+      "issued_on": "2024-01-05",
+      "valid_until": null,
+      "title": {
+        "en": "MSDS Report",
+        "zh-Hans": "MSDS 报告"
+      },
+      "note": {
+        "en": "Battery model CR2032; IATA DGR 65th, IMDG 41-22",
+        "zh-Hans": "电池型号 CR2032；IATA DGR 第 65 版、IMDG 41-22"
+      },
+      "path": "media/documents/magpie-1/compliance/transport/msds-dsp22060504-2.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 282,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS24000117",
+      "issued_on": "2024-01-05",
+      "valid_until": "2024-12-31",
+      "title": {
+        "en": "Sea Transport Identification Report",
+        "zh-Hans": "海运运输条件鉴定书"
+      },
+      "note": {
+        "en": "Not restricted according to special provision 188; valid within 2024 only (until 2024-12-31); historical version",
+        "zh-Hans": "按非限制性货物办理；仅在本年度内有效（至 2024-12-31）；历史版本"
+      },
+      "path": "media/documents/magpie-1/compliance/transport/sea-transport-report-zks24000117.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 283,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Beijing DGM Air Transport Technology Development Co., Ltd.",
+      "reference_no": "PEKSZ202401086526LYY800001",
+      "issued_on": "2024-01-16",
+      "valid_until": "2024-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "空运运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Valid within 2024 only (until 2024-12-31); historical version",
+        "zh-Hans": "本年度内有效（至 2024-12-31）；历史版本"
+      },
+      "path": "media/documents/magpie-1/compliance/transport/air-transport-report-peksz202401086526lyy800001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "magpie-1-first-inaccurate",
+      "question": {
+        "en": "The readings seem inaccurate right after I receive the product. What should I do?",
+        "zh-Hans": "刚拿到手，觉得读数不准怎么办？"
+      },
+      "answer": {
+        "en": "When the ambient temperature changes sharply (for example, when the parcel is brought indoors from outdoors), the LEE GUITARS Thermo-Hygrometer needs time to warm up or cool down to room temperature; let it stand for 20 minutes or more before checking the readings. Holding it can affect temperature and humidity readings because of hand heat and sweat; avoid covering the sensor vents with your hand.",
+        "zh-Hans": "在所处环境的温度发生急剧变化时（例如刚由快递员从户外送到您家），LEE GUITARS 温湿度计需要一段时间来升高或降低到室内温度，请静置 20 分钟或更久之后再观察读数。手拿温湿度计时，手的温度及汗液会影响温湿度测量结果，请避免传感器通风口被手遮挡。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "magpie-1-accuracy",
+      "question": {
+        "en": "What is the temperature and humidity accuracy?",
+        "zh-Hans": "温湿度数据的精确度是多少？"
+      },
+      "answer": {
+        "en": "Temperature resolution is 0.1°C with a typical error of ±0.5°C (at 5–50°C). Humidity resolution is 0.1% with a typical error of ±5% (at 20%–80% RH).",
+        "zh-Hans": "温度的分度值是 0.1℃，典型误差是 ±0.5℃（在实际温度为 5–50℃ 时）；湿度的分度值是 0.1%，典型误差是 ±5%（在实际湿度为 20%–80% 时）。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "magpie-1-bluetooth-purpose",
+      "question": {
+        "en": "What is the Bluetooth connection for?",
+        "zh-Hans": "蓝牙的意义是什么？"
+      },
+      "answer": {
+        "en": "You can connect over Bluetooth to the LEE GUITARS app to read the temperature and humidity history stored on the device and export it. If you have a device that works as a Mi Home Bluetooth gateway (such as a Qingping Bluetooth Gateway or Xiaoai speaker), you can also add the LEE GUITARS Thermo-Hygrometer to the Mi Home app and then view current temperature and humidity and history remotely, and create automations with other Mi Home devices.",
+        "zh-Hans": "您可以通过蓝牙连接「李吉他温湿度」app，读取 LEE GUITARS 温湿度计本地保存的温湿度历史数据，并支持导出。如果您有支持米家蓝牙网关的设备（例如青萍蓝牙网关、小爱音箱等），还可以将 LEE GUITARS 温湿度计添加到米家 app，之后通过米家 app 远程查看当前温湿度、历史数据，并创建与其他米家智能设备的联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "magpie-1-add-device-failure",
+      "question": {
+        "en": "I cannot add the product in the phone app. What should I do?",
+        "zh-Hans": "无法在手机 app 中添加本产品怎么办？"
+      },
+      "answer": {
+        "en": "On Android, allow the app to access Location in system settings and turn on Location services (scanning for Bluetooth devices requires the Location permission on Android). If you use the Mi Home app, go to My > Settings > Region in Mi Home, select Mainland China, save, and try again.",
+        "zh-Hans": "如果您使用 Android 手机，请在系统设置中允许 app 使用「位置」信息，并开启「定位服务」（app 扫描蓝牙设备须获得 Android 系统的「位置」权限）。如果您使用米家 app，请从米家 app 的「我的」界面进入「设置」，再进入「地区」，选择「中国大陆」，保存后再试。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "magpie-1-local-history",
+      "question": {
+        "en": "How do I read the 30 days of history stored on the device?",
+        "zh-Hans": "本地存储的 30 天历史数据如何读取？"
+      },
+      "answer": {
+        "en": "Connect to the LEE GUITARS app and open the thermo-hygrometer detail page to view history. At the bottom of that page, open the Monthly report to export the history. The 30-day history has a 15-minute interval.",
+        "zh-Hans": "请连接「李吉他温湿度」app，在 app 内的 LEE GUITARS 温湿度计详情界面查看历史数据；在该界面下方进入「月报」界面，可导出历史数据。30 天历史数据的颗粒度为每 15 分钟一次。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "magpie-1-gateway-data-lag",
+      "question": {
+        "en": "Why does the temperature and humidity on the app card differ from the detail page when a Bluetooth gateway is connected?",
+        "zh-Hans": "已连接蓝牙网关时，为何在 app 主界面的卡片上看到的温湿度和详情界面看到的不一样？"
+      },
+      "answer": {
+        "en": "When a gateway is connected, it uploads temperature and humidity data to the server every 10–15 minutes, and the app card shows data from the server. If the thermo-hygrometer is near your phone, the detail page shows data received directly from the device over Bluetooth, which is newer than the server data. This time difference can make the readings on the card and the detail page differ.",
+        "zh-Hans": "已连接网关时，网关会每隔 10～15 分钟自动向服务器上报一次温湿度数据，app 主界面显示的是从服务器获取的数据；如果温湿度计就在您手机旁边，查看产品详情界面时，该界面显示的是直接从温湿度计接收的温湿度数据，会比服务器数据更新。由于这个时间差，app 主界面卡片和详情界面上显示的读数有时会有差异。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "magpie-1-screen-black-flash",
+      "question": {
+        "en": "Why does the screen occasionally turn black for a moment and then return to normal?",
+        "zh-Hans": "为什么屏幕会时不时地变黑一下，然后恢复正常？"
+      },
+      "answer": {
+        "en": "This is a characteristic of e-ink screens: after several partial refreshes, a full refresh is needed, which appears as a brief black flash. This is normal.",
+        "zh-Hans": "这是电子墨水屏的特性：局部刷新若干次之后需要全局刷新一次，全局刷新的表现就是「黑一下」，属于正常现象。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "magpie-1-screen-refresh",
+      "question": {
+        "en": "How often does the screen refresh?",
+        "zh-Hans": "屏幕多久刷新一次数据？"
+      },
+      "answer": {
+        "en": "When the environment changes rapidly, the screen refreshes every 2 seconds. If the temperature changes by less than 0.2°C and the humidity by less than 2%, the reading on the screen does not change.",
+        "zh-Hans": "当设备所处环境剧烈变化时，屏幕每 2 秒刷新一次；温度变化在 0.2℃ 以内、湿度变化在 2% 以内时，屏幕读数保持不变。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "magpie-1-instrument-suitability",
+      "question": {
+        "en": "What instruments is it suitable for? Is it only for instruments?",
+        "zh-Hans": "适合什么样的乐器？只能用于乐器吗？"
+      },
+      "answer": {
+        "en": "The product is designed mainly for acoustic guitars. Its bendable body and magnets at both ends make it easy to attach to the guitar soundhole. It can also monitor the temperature and humidity of other instruments or items; the e-ink screen, Bluetooth and history features are useful in most indoor environments.",
+        "zh-Hans": "本产品主要面向木吉他，可弯折的机身和两端磁吸设计使它能够方便地固定在吉他音孔上。当然，它也可以用于监测其他乐器或物品的温湿度；电子墨水屏、蓝牙和历史数据功能对大部分室内环境都非常有用。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "magpie-1-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日第 8 日–15 日内，可免费享受换货或维修服务；自签收次日起 12 个月内，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "magpie-1-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00–22:00；电话客服：400-697-2778（周一至周日 9:00–18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}
