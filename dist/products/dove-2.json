@@ -1,0 +1,166 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "dove-2",
+  "model": "QP-DOVE-2-BAE",
+  "models": [
+    "QP-DOVE-2-BAE"
+  ],
+  "model_parts": {
+    "code": "DOVE",
+    "version": 2,
+    "function": "A",
+    "comm": "B",
+    "color": "E",
+    "custom": "A"
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Bluetooth Alarm Clock 2",
+    "zh-Hans": "青萍蓝牙闹钟 2"
+  },
+  "summary": {
+    "en": "A Bluetooth alarm clock with temperature and humidity display, Bluetooth 5.0 and two AA batteries.",
+    "zh-Hans": "带温湿度显示的蓝牙闹钟，支持蓝牙 5.0，使用 2 节 AA 电池。"
+  },
+  "description": {
+    "en": "Shows time, temperature and humidity, connects to the Qingping app over Bluetooth, and supports alarms and hourly chimes.",
+    "zh-Hans": "显示时间、温度与湿度，可通过蓝牙接入青萍 App，并支持闹钟与整点报时。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "80.3 × 41 × 83",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "99",
+      "unit": "g",
+      "data_type": "number",
+      "note": "不含电池"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "61 × 61 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "2 节 AA 电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "蓝牙",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "米色",
+      "unit": null,
+      "data_type": "text"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -9.9,
+        "max": 49.9
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 100.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/dove-2/cover.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": []
+}

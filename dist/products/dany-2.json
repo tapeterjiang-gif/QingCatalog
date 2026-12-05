@@ -1,0 +1,360 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "dany-2",
+  "model": "QP-DANY-2-WAW",
+  "models": [
+    "QP-DANY-2-WAW",
+    "QP-DANY-2-WMW"
+  ],
+  "model_parts": {
+    "code": "DANY",
+    "version": 2,
+    "function": "A",
+    "comm": "W",
+    "color": "W",
+    "custom": "A"
+  },
+  "status": "active",
+  "name": {
+    "en": "Air Monitor Lite (2nd Gen)",
+    "zh-Hans": "空气检测仪Lite 2"
+  },
+  "summary": {
+    "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, temperature and humidity.",
+    "zh-Hans": "同时监测 PM2.5、PM10、CO₂、温度与湿度的桌面空气检测仪。"
+  },
+  "description": {
+    "en": "A desktop air monitor for PM2.5, PM10, CO2, temperature and humidity readings at a glance.",
+    "zh-Hans": "面向桌面场景的空气检测仪，可同时查看 PM2.5、PM10、CO₂、温度与湿度数据。"
+  },
+  "released_on": "2025-03-01",
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "76 × 65 × 49",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "400",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "operating_temperature",
+      "group": "general",
+      "name": {
+        "en": "Operating temperature",
+        "zh-Hans": "工作温度"
+      },
+      "value": "-10 ~ 50",
+      "unit": "°C",
+      "data_type": "text"
+    },
+    {
+      "key": "display_resolution",
+      "group": "general",
+      "name": {
+        "en": "Display resolution",
+        "zh-Hans": "屏幕分辨率"
+      },
+      "value": "502 × 410",
+      "unit": "px",
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "5 V ⎓ 1 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "charging_port",
+      "group": "power",
+      "name": {
+        "en": "Charging port",
+        "zh-Hans": "充电接口"
+      },
+      "value": "USB-C",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_capacity",
+      "group": "power",
+      "name": {
+        "en": "Battery capacity",
+        "zh-Hans": "电池容量"
+      },
+      "value": "2000",
+      "unit": "mAh",
+      "data_type": "number"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "可充电锂电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "IEEE 802.11a/b/g/n/ac/ax",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "QP-DANY-2-WAW",
+          "value": "IEEE 802.11a/b/g/n/ac/ax"
+        },
+        {
+          "model": "QP-DANY-2-WMW",
+          "value": "IEEE 802.11b/g/n/ax"
+        }
+      ]
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "Matter",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "QP-DANY-2-WAW",
+          "value": "Matter"
+        },
+        {
+          "model": "QP-DANY-2-WMW",
+          "value": "米家"
+        }
+      ]
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -10.0,
+        "max": 60.0
+      },
+      "unit": "°C",
+      "accuracy": "±0.3 °C"
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "unit": "%RH",
+      "accuracy": "±3 %RH"
+    },
+    {
+      "type": "co2",
+      "name": {
+        "en": "CO₂",
+        "zh-Hans": "二氧化碳"
+      },
+      "range": {
+        "min": 400.0,
+        "max": 9999.0
+      },
+      "unit": "ppm",
+      "accuracy": "±50 ppm"
+    },
+    {
+      "type": "pm25",
+      "name": {
+        "en": "PM2.5",
+        "zh-Hans": "PM2.5"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": "±10 %"
+    },
+    {
+      "type": "pm10",
+      "name": {
+        "en": "PM10",
+        "zh-Hans": "PM10"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/dany-2/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    },
+    {
+      "type": "image",
+      "path": "media/images/sample-air-monitor/back.webp",
+      "mime": "image/webp",
+      "title": {
+        "en": "Back",
+        "zh-Hans": "背面"
+      },
+      "available": false
+    },
+    {
+      "type": "video",
+      "path": "media/videos/sample-air-monitor/overview.mp4",
+      "mime": "video/mp4",
+      "title": {
+        "en": "Product overview",
+        "zh-Hans": "产品概览"
+      },
+      "available": false
+    },
+    {
+      "type": "model_3d",
+      "path": "media/models/sample-air-monitor/model.glb",
+      "mime": "model/gltf-binary",
+      "title": {
+        "en": "3D model",
+        "zh-Hans": "3D 模型"
+      },
+      "available": false
+    }
+  ],
+  "documents": [
+    {
+      "type": "manual",
+      "title": {
+        "en": "User manual (Chinese)",
+        "zh-Hans": "说明书（中文）"
+      },
+      "path": "media/documents/sample-air-monitor/manual-zh.pdf",
+      "lang": "zh-Hans",
+      "version": "v1.0",
+      "issued_on": "2025-03-01",
+      "available": false
+    },
+    {
+      "type": "manual",
+      "title": {
+        "en": "User manual (English)",
+        "zh-Hans": "说明书（英文）"
+      },
+      "path": "media/documents/sample-air-monitor/manual-en.pdf",
+      "lang": "en",
+      "version": "v1.0",
+      "issued_on": "2025-03-01",
+      "available": false
+    },
+    {
+      "type": "datasheet",
+      "title": {
+        "en": "Datasheet",
+        "zh-Hans": "数据表"
+      },
+      "path": "media/documents/sample-air-monitor/datasheet-en.pdf",
+      "lang": "en",
+      "version": "v1.0",
+      "issued_on": "2025-03-01",
+      "available": false
+    },
+    {
+      "type": "certification",
+      "title": {
+        "en": "CE certificate",
+        "zh-Hans": "CE 认证"
+      },
+      "path": "media/documents/sample-air-monitor/ce-certificate.pdf",
+      "lang": null,
+      "version": null,
+      "issued_on": "2025-01-15",
+      "available": false
+    }
+  ],
+  "compliance": [],
+  "faqs": [
+    {
+      "slug": "wi-fi-setup",
+      "question": {
+        "en": "How do I set up Wi-Fi on the device?",
+        "zh-Hans": "如何为设备配置 Wi-Fi？"
+      },
+      "answer": {
+        "en": "Open the companion app, choose \"Add device\", then enter your 2.4 GHz Wi-Fi name and password. A network icon appears on screen once connected.",
+        "zh-Hans": "在配套 App 中选择「添加设备」，按提示输入 2.4 GHz Wi-Fi 名称与密码，设备联网成功后屏幕会显示网络图标。"
+      }
+    },
+    {
+      "slug": "language-support",
+      "question": {
+        "en": "Which languages are supported?",
+        "zh-Hans": "设备支持哪些语言？"
+      },
+      "answer": {
+        "en": "The device interface and companion app support Simplified Chinese and English, switchable in app settings.",
+        "zh-Hans": "设备界面与配套 App 均支持简体中文和英文，可在 App 设置中切换。"
+      }
+    }
+  ]
+}

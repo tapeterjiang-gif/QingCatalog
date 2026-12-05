@@ -6,6 +6,22 @@
 
   const STRINGS = {
     "zh-Hans": {
+      navOverview: "型号总览",
+      overviewTitle: "产品型号总览",
+      overviewLede: "按产品代号查阅各版本与配置，产品脉络一目了然。",
+      overviewProduct: "产品",
+      overviewModel: "型号 / SKU",
+      overviewName: "品名",
+      overviewConnection: "主要通信方式",
+      overviewColor: "颜色",
+      overviewCustom: "定制配置",
+      overviewPlatform: "支持平台",
+      overviewEmpty: "暂无产品型号。",
+      overviewScroll: "左右滑动，查看完整配置",
+      overviewFamilies: "个产品代号",
+      overviewModels: "条型号",
+      showDiscontinued: "显示停售型号",
+
       htmlLang: "zh-Hans",
       titleHome: "产品资料 · 青萍 Qingping",
       titleProduct: "产品详情 · 青萍 Qingping",
@@ -17,71 +33,89 @@
       navLabel: "主导航",
       navProducts: "产品",
       navFaq: "常见问题",
+      navRules: "型号规则",
+      titleRules: "产品型号规则 · 青萍 Qingping",
+      descRules: "青萍产品型号规则：编号格式、产品代号、通信、定制与颜色代码。",
       langGroup: "语言",
-      filterLabel: "分类筛选",
       slogan: "看见环境，让舒适有据可依。",
       productsEyebrow: "产品",
       productsTitle: "全系产品",
+      catalogTitle: "产品资料库",
+      catalogLede: "查阅产品规格、传感器参数与使用资料。从在售到停售，每一款产品的资料都在这里。",
+      catalogCaption: "规格 · 文档 · 常见问题",
       productsLede: "包含在售与已停售产品，历史资料长期保留。",
-      allCategories: "全部",
-      countProducts: "共 {n} 款产品",
-      countFaqs: "共 {n} 条常见问题",
       loading: "正在加载…",
       loadError: "数据加载失败，请确认已生成 dist/ 下的 JSON 文件。",
-      noProducts: "该分类下暂无产品。",
+      noProducts: "暂无产品。",
       noFaqs: "暂无常见问题。",
-      faqEyebrow: "支持",
       faqTitle: "常见问题",
-      faqLede: "设备连接、使用与资料相关的问题。",
       viewAllFaqs: "查看全部问题",
-      footerNote: "本页所有产品资料均为公开信息。",
       footerData: "公开数据 JSON",
-      footerBrand: "青萍品牌规范",
       model: "型号",
+      modelTabsTitle: "产品型号：",
       sku: "SKU",
-      category: "分类",
       released: "上市时间",
       discontinuedOn: "停售时间",
       specsTitle: "产品规格",
-      specsLede: "统一字段与单位，便于对比与引用。",
       sensorsTitle: "传感器参数",
-      sensorsLede: "测量类型、量程、精度与分辨率。",
+      logisticsTitle: "物流规格",
       sensorName: "传感器",
       sensorRange: "量程",
       sensorAccuracy: "精度",
-      sensorResolution: "分辨率",
       docsTitle: "产品文档",
-      docsLede: "说明书、数据表与认证文件。",
+      complianceTitle: "认证与合规",
+      complianceCertifications: "市场准入",
+      complianceCalibration: "校准证书",
+      complianceTransport: "运输与电池报告",
+      complianceRef: "编号",
+      complianceIssued: "签发",
+      complianceValidUntil: "有效期至",
+      complianceLongTerm: "长期有效",
+      complianceValid: "有效",
+      complianceExpired: "已过期",
+      complianceAttachments: "附件",
+      productTabsLabel: "产品内容",
+      productTabInfo: "产品信息",
+      marketLabels: { CN: "中国", EU: "欧盟", NA: "北美", JP: "日本", KR: "韩国", GLOBAL: "国际" },
       download: "下载",
-      filePending: "文件待补充",
       assetsTitle: "产品素材",
-      assetsLede: "产品图片、视频与 3D 模型。",
-      faqProductTitle: "相关问题",
-      relatedTitle: "相关产品",
-      relatedLede: "同系列、配件或后继产品。",
+      faqProductTitle: "常见问题",
+      faqOtherCategory: "其他问题",
       discontinuedNotice: "该产品已停售，页面资料继续保留供查阅。",
       upcomingNotice: "该产品尚未上市，资料可能继续更新。",
       notFoundTitle: "未找到该产品",
       notFoundBody: "链接可能已失效，或产品尚未发布。",
       backToProducts: "返回产品列表",
-      allFaqTitle: "全部问题",
-      allFaqLede: "与青萍产品相关的问题与答案。",
+      faqDevice: "选择设备",
+      closeDialog: "关闭",
+      faqGeneral: "通用问题",
       relatedProducts: "关联产品",
-      viewProduct: "查看产品",
       noValue: "—",
       docTypes: { manual: "说明书", datasheet: "数据表", certification: "认证" },
       assetTypes: { image: "图片", video: "视频", model_3d: "3D 模型" },
-      groupLabels: { general: "一般规格", power: "供电", connectivity: "连接", sensor: "传感" },
-      relationLabels: {
-        related: "相关产品",
-        accessory: "配件",
-        successor: "后继产品",
-        predecessor: "前代产品",
-      },
-      langNames: { "zh-Hans": "简体中文", "zh-Hant": "繁體中文", en: "English", ja: "日本語", de: "德语" },
+      groupLabels: { general: "一般规格", power: "供电", sensor: "传感" },
+      langNames: { "zh-Hans": "简体中文", en: "English" },
       statuses: { active: "在售", discontinued: "已停售", upcoming: "即将上市" },
+      statusTabs: { active: "在售", discontinued: "停售" },
+      statusTabsLabel: "产品状态",
     },
     en: {
+      navOverview: "Model overview",
+      overviewTitle: "Product model overview",
+      overviewLede: "Explore each product family, version and configuration.",
+      overviewProduct: "Product",
+      overviewModel: "Model / SKU",
+      overviewName: "Product name",
+      overviewConnection: "Primary communication",
+      overviewColor: "Color",
+      overviewCustom: "Customization",
+      overviewPlatform: "Platforms",
+      overviewEmpty: "No product models available.",
+      overviewScroll: "Scroll sideways to view all configurations",
+      overviewFamilies: "product families",
+      overviewModels: "models",
+      showDiscontinued: "Show discontinued models",
+
       htmlLang: "en",
       titleHome: "Product Catalog · Qingping",
       titleProduct: "Product · Qingping",
@@ -93,229 +127,77 @@
       navLabel: "Main navigation",
       navProducts: "Products",
       navFaq: "FAQ",
+      navRules: "Model rules",
+      titleRules: "Model numbering · Qingping",
+      descRules: "Qingping model numbering: format, product codes, communication, customization and color.",
       langGroup: "Language",
-      filterLabel: "Filter by category",
       slogan: "See your environment. Know your comfort.",
       productsEyebrow: "Products",
       productsTitle: "The full range",
+      catalogTitle: "Product library",
+      catalogLede: "Specifications, sensor data and resources for every Qingping product. Current and discontinued, all in one place.",
+      catalogCaption: "Specifications · Resources · FAQs",
       productsLede: "Current and discontinued products, with documentation kept available.",
-      allCategories: "All",
-      countProducts: "{n} products",
-      countFaqs: "{n} FAQs",
       loading: "Loading…",
       loadError: "Could not load data. Make sure the JSON files in dist/ have been generated.",
-      noProducts: "No products in this category.",
+      noProducts: "No products available.",
       noFaqs: "No FAQs available.",
-      faqEyebrow: "Support",
       faqTitle: "Frequently asked questions",
-      faqLede: "Setup, everyday use and documentation questions.",
       viewAllFaqs: "View all questions",
-      footerNote: "All product information on this site is public.",
       footerData: "Public JSON",
-      footerBrand: "Brand guidelines",
       model: "Model",
+      modelTabsTitle: "Product models:",
       sku: "SKU",
-      category: "Category",
       released: "Released",
       discontinuedOn: "Discontinued",
       specsTitle: "Specifications",
-      specsLede: "Consistent fields and units for comparison and reference.",
       sensorsTitle: "Sensors",
-      sensorsLede: "Measurement types, ranges, accuracy and resolution.",
+      logisticsTitle: "Logistics specifications",
       sensorName: "Sensor",
       sensorRange: "Range",
       sensorAccuracy: "Accuracy",
-      sensorResolution: "Resolution",
       docsTitle: "Documentation",
-      docsLede: "Manuals, datasheets and certificates.",
+      complianceTitle: "Certifications & Compliance",
+      complianceCertifications: "Market approvals",
+      complianceCalibration: "Calibration certificates",
+      complianceTransport: "Transport & battery reports",
+      complianceRef: "Ref.",
+      complianceIssued: "Issued",
+      complianceValidUntil: "Valid until",
+      complianceLongTerm: "No expiry",
+      complianceValid: "Valid",
+      complianceExpired: "Expired",
+      complianceAttachments: "Attachments",
+      productTabsLabel: "Product content",
+      productTabInfo: "Product information",
+      marketLabels: { CN: "China", EU: "EU", NA: "North America", JP: "Japan", KR: "Korea", GLOBAL: "Global" },
       download: "Download",
-      filePending: "File pending",
       assetsTitle: "Product assets",
-      assetsLede: "Images, video and 3D models.",
-      faqProductTitle: "Related questions",
-      relatedTitle: "Related products",
-      relatedLede: "Same series, accessories or successors.",
+      faqProductTitle: "FAQ",
+      faqOtherCategory: "Other questions",
       discontinuedNotice: "This product has been discontinued. Its documentation remains available for reference.",
       upcomingNotice: "This product has not launched yet. Details may still change.",
       notFoundTitle: "Product not found",
       notFoundBody: "The link may be out of date, or the product has not been published.",
       backToProducts: "Back to products",
-      allFaqTitle: "All questions",
-      allFaqLede: "Questions and answers about Qingping products.",
+      faqDevice: "Select device",
+      closeDialog: "Close",
+      faqGeneral: "General questions",
       relatedProducts: "Related products",
-      viewProduct: "View product",
       noValue: "—",
       docTypes: { manual: "Manual", datasheet: "Datasheet", certification: "Certificate" },
       assetTypes: { image: "Image", video: "Video", model_3d: "3D model" },
-      groupLabels: { general: "General", power: "Power", connectivity: "Connectivity", sensor: "Sensing" },
-      relationLabels: {
-        related: "Related",
-        accessory: "Accessory",
-        successor: "Successor",
-        predecessor: "Predecessor",
-      },
-      langNames: { "zh-Hans": "Simplified Chinese", "zh-Hant": "Traditional Chinese", en: "English", ja: "Japanese", de: "German" },
+      groupLabels: { general: "General", power: "Power", sensor: "Sensing" },
+      langNames: { "zh-Hans": "Simplified Chinese", en: "English" },
       statuses: { active: "On sale", discontinued: "Discontinued", upcoming: "Coming soon" },
-    },
-    "zh-Hant": {
-      htmlLang: "zh-Hant",
-      titleHome: "產品資料 · 青萍 Qingping",
-      titleProduct: "產品詳情 · 青萍 Qingping",
-      titleFaq: "常見問題 · 青萍 Qingping",
-      descHome: "青萍產品資料庫：產品規格、感測器參數、產品文件與常見問題。",
-      descProduct: "青萍產品詳情：規格、感測器參數、產品文件與常見問題。",
-      descFaq: "青萍產品常見問題與解答。",
-      skip: "跳至主要內容",
-      navLabel: "主要導覽",
-      navProducts: "產品",
-      navFaq: "常見問題",
-      langGroup: "語言",
-      filterLabel: "分類篩選",
-      slogan: "看見環境，讓舒適有據可依。",
-      productsEyebrow: "產品",
-      productsTitle: "全系列產品",
-      productsLede: "包含在售與已停售產品，歷史資料長期保留。",
-      allCategories: "全部",
-      countProducts: "共 {n} 款產品",
-      countFaqs: "共 {n} 條常見問題",
-      loading: "正在載入…",
-      loadError: "資料載入失敗，請確認已產生 dist/ 下的 JSON 檔案。",
-      noProducts: "此分類下暫無產品。",
-      noFaqs: "暫無常見問題。",
-      faqEyebrow: "支援",
-      faqTitle: "常見問題",
-      faqLede: "裝置連線、使用與資料相關的問題。",
-      viewAllFaqs: "查看全部問題",
-      footerNote: "本頁所有產品資料均為公開資訊。",
-      footerData: "公開資料 JSON",
-      footerBrand: "青萍品牌規範",
-      model: "型號",
-      sku: "SKU",
-      category: "分類",
-      released: "上市時間",
-      discontinuedOn: "停售時間",
-      specsTitle: "產品規格",
-      specsLede: "統一欄位與單位，便於比較與引用。",
-      sensorsTitle: "感測器參數",
-      sensorsLede: "測量類型、量程、精度與解析度。",
-      sensorName: "感測器",
-      sensorRange: "量程",
-      sensorAccuracy: "精度",
-      sensorResolution: "解析度",
-      docsTitle: "產品文件",
-      docsLede: "說明書、資料表與認證文件。",
-      download: "下載",
-      filePending: "檔案待補充",
-      assetsTitle: "產品素材",
-      assetsLede: "產品圖片、影片與 3D 模型。",
-      faqProductTitle: "相關問題",
-      relatedTitle: "相關產品",
-      relatedLede: "同系列、配件或後繼產品。",
-      discontinuedNotice: "該產品已停售，頁面資料繼續保留供查閱。",
-      upcomingNotice: "該產品尚未上市，資料可能繼續更新。",
-      notFoundTitle: "找不到該產品",
-      notFoundBody: "連結可能已失效，或產品尚未發布。",
-      backToProducts: "返回產品列表",
-      allFaqTitle: "全部問題",
-      allFaqLede: "與青萍產品相關的問題與答案。",
-      relatedProducts: "關聯產品",
-      viewProduct: "查看產品",
-      noValue: "—",
-      docTypes: { manual: "說明書", datasheet: "資料表", certification: "認證" },
-      assetTypes: { image: "圖片", video: "影片", model_3d: "3D 模型" },
-      groupLabels: { general: "一般規格", power: "供電", connectivity: "連線", sensor: "感測" },
-      relationLabels: {
-        related: "相關產品",
-        accessory: "配件",
-        successor: "後繼產品",
-        predecessor: "前代產品",
-      },
-      langNames: { "zh-Hans": "簡體中文", "zh-Hant": "繁體中文", en: "English", ja: "日本語", de: "德語" },
-      statuses: { active: "在售", discontinued: "已停售", upcoming: "即將上市" },
-    },
-    ja: {
-      htmlLang: "ja",
-      titleHome: "製品情報 · Qingping",
-      titleProduct: "製品詳細 · Qingping",
-      titleFaq: "よくある質問 · Qingping",
-      descHome: "Qingping の製品情報：仕様、センサー、ドキュメント、よくある質問。",
-      descProduct: "Qingping 製品の詳細：仕様、センサー、ドキュメント、よくある質問。",
-      descFaq: "Qingping 製品に関するよくある質問と回答。",
-      skip: "メインコンテンツへスキップ",
-      navLabel: "メインナビゲーション",
-      navProducts: "製品",
-      navFaq: "よくある質問",
-      langGroup: "言語",
-      filterLabel: "カテゴリーで絞り込む",
-      slogan: "環境を見て、快適さを確かなものに。",
-      productsEyebrow: "製品",
-      productsTitle: "製品ラインナップ",
-      productsLede: "販売中および販売終了製品を掲載し、資料は長期保存しています。",
-      allCategories: "すべて",
-      countProducts: "全 {n} 製品",
-      countFaqs: "全 {n} 件のよくある質問",
-      loading: "読み込み中…",
-      loadError: "データを読み込めませんでした。dist/ の JSON が生成されているか確認してください。",
-      noProducts: "このカテゴリーに製品はありません。",
-      noFaqs: "よくある質問はありません。",
-      faqEyebrow: "サポート",
-      faqTitle: "よくある質問",
-      faqLede: "接続、使い方、資料に関する質問。",
-      viewAllFaqs: "すべての質問を見る",
-      footerNote: "本ページの製品情報はすべて公開情報です。",
-      footerData: "公開 JSON",
-      footerBrand: "ブランドガイドライン",
-      model: "型番",
-      sku: "SKU",
-      category: "カテゴリー",
-      released: "発売日",
-      discontinuedOn: "販売終了日",
-      specsTitle: "製品仕様",
-      specsLede: "統一された項目と単位で、比較と引用が容易です。",
-      sensorsTitle: "センサー仕様",
-      sensorsLede: "測定項目、測定範囲、精度、分解能。",
-      sensorName: "センサー",
-      sensorRange: "測定範囲",
-      sensorAccuracy: "精度",
-      sensorResolution: "分解能",
-      docsTitle: "ドキュメント",
-      docsLede: "取扱説明書、データシート、認証資料。",
-      download: "ダウンロード",
-      filePending: "ファイル準備中",
-      assetsTitle: "製品素材",
-      assetsLede: "製品画像、動画、3D モデル。",
-      faqProductTitle: "関連する質問",
-      relatedTitle: "関連製品",
-      relatedLede: "同シリーズ、アクセサリー、後継製品。",
-      discontinuedNotice: "この製品は販売終了しました。資料は引き続き閲覧できます。",
-      upcomingNotice: "この製品は未発売です。情報は変更される場合があります。",
-      notFoundTitle: "製品が見つかりません",
-      notFoundBody: "リンクが無効か、製品が未公開の可能性があります。",
-      backToProducts: "製品一覧へ戻る",
-      allFaqTitle: "すべての質問",
-      allFaqLede: "Qingping 製品に関する質問と回答。",
-      relatedProducts: "関連製品",
-      viewProduct: "製品を見る",
-      noValue: "—",
-      docTypes: { manual: "取扱説明書", datasheet: "データシート", certification: "認証" },
-      assetTypes: { image: "画像", video: "動画", model_3d: "3D モデル" },
-      groupLabels: { general: "一般仕様", power: "電源", connectivity: "接続", sensor: "センサー" },
-      relationLabels: {
-        related: "関連製品",
-        accessory: "アクセサリー",
-        successor: "後継製品",
-        predecessor: "前世代製品",
-      },
-      langNames: { "zh-Hans": "簡体字中国語", "zh-Hant": "繁体字中国語", en: "英語", ja: "日本語", de: "ドイツ語" },
-      statuses: { active: "販売中", discontinued: "販売終了", upcoming: "発売予定" },
+      statusTabs: { active: "On sale", discontinued: "Discontinued" },
+      statusTabsLabel: "Product status",
     },
   };
 
   const LOCALE_FALLBACK = {
     "zh-Hans": [],
-    "zh-Hant": ["zh-Hans"],
     en: ["zh-Hans"],
-    ja: ["en", "zh-Hans"],
   };
 
   const state = {
@@ -323,7 +205,10 @@
     index: null,
     faqs: null,
     product: null,
-    category: "all",
+    overviewProducts: null,
+    showDiscontinued: true,
+    status: "active",
+    selectedModel: null,
     notFound: false,
   };
 
@@ -339,22 +224,12 @@
       /* localStorage unavailable */
     }
     const preferred = (navigator.language || "").toLowerCase();
-    if (preferred.startsWith("zh")) {
-      return /(hant|tw|hk|mo)/.test(preferred) ? "zh-Hant" : "zh-Hans";
-    }
-    if (preferred.startsWith("ja")) return "ja";
-    return "en";
+    return preferred.startsWith("zh") ? "zh-Hans" : "en";
   }
 
   function t(key) {
     const value = STRINGS[state.lang] ? STRINGS[state.lang][key] : undefined;
     return value === undefined ? STRINGS["zh-Hans"][key] || key : value;
-  }
-
-  function tf(key, vars = {}) {
-    return t(key).replace(/\{(\w+)\}/g, (match, name) =>
-      Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match
-    );
   }
 
   function localize(value) {
@@ -407,7 +282,27 @@
     return `<span class="status ${esc(status)}">${esc(statusLabel(status))}</span>`;
   }
 
+  let bundlePromise = null;
+
+  // 直接双击打开（file://）时浏览器禁止 fetch 本地 JSON，改用导出的数据包。
+  function loadDataBundle() {
+    if (bundlePromise) return bundlePromise;
+    bundlePromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = `${DATA_BASE}catalog-data.js?t=${Date.now()}`;
+      script.onload = () => resolve(window.QINGCATALOG_DATA || {});
+      script.onerror = () => reject(new Error("catalog-data.js: failed to load"));
+      document.head.append(script);
+    });
+    return bundlePromise;
+  }
+
   async function loadJSON(path) {
+    if (location.protocol === "file:") {
+      const bundle = await loadDataBundle();
+      if (!(path in bundle)) throw new Error(`catalog-data.js: missing ${path}`);
+      return bundle[path];
+    }
     const response = await fetch(DATA_BASE + path, { cache: "no-cache" });
     if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
     return response.json();
@@ -424,12 +319,17 @@
     if (page === "home") setMeta(t("titleHome"), t("descHome"));
     else if (page === "faqs") setMeta(t("titleFaq"), t("descFaq"));
     else if (page === "product") setMeta(t("titleProduct"), t("descProduct"));
+    else if (page === "rules") setMeta(t("titleRules"), t("descRules"));
+    else if (page === "overview") setMeta(`${t("overviewTitle")} · Qingping`, t("overviewLede"));
   }
 
   function applyStaticI18n() {
     document.documentElement.lang = t("htmlLang");
     $$("[data-i18n]").forEach((element) => {
       element.textContent = t(element.dataset.i18n);
+    });
+    $$("[data-i18n-placeholder]").forEach((element) => {
+      element.placeholder = t(element.dataset.i18nPlaceholder);
     });
     $$("[data-i18n-aria]").forEach((element) => {
       element.setAttribute("aria-label", t(element.dataset.i18nAria));
@@ -478,27 +378,26 @@
   }
 
   function productCard(product, index) {
-    const category = product.category ? localize(product.category.name) : "";
     const sensors = product.sensors || [];
     const visibleSensors = sensors.slice(0, 4);
     const extraSensors = sensors.length - visibleSensors.length;
     const hasCover = Boolean(product.cover);
+    const catalogLabel =
+      product.code_name && product.version
+        ? `${product.code_name} ${product.version}`
+        : product.model;
     return `
       <a class="product-card reveal" style="--delay:${index * 50}ms" href="product.html?slug=${encodeURIComponent(product.slug)}">
         <div class="card-visual ${product.status === "discontinued" ? "is-discontinued" : ""} ${hasCover ? "has-cover" : ""}">
+          <span class="card-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
           ${hasCover ? `<img class="card-cover" src="${esc(product.cover)}" alt="" data-hide-on-error>` : ""}
-          <div class="card-top">
-            <span class="card-category">${esc(category)}</span>
-            ${statusBadge(product.status)}
-          </div>
           <img class="card-mark" src="assets/brand/qingping-q-white.svg" alt="" aria-hidden="true">
-          <div class="card-bottom">
-            <span class="card-model">${esc(product.model)}</span>
-          </div>
         </div>
         <div class="card-body">
-          <h3 class="card-title">${esc(localize(product.name))}</h3>
-          <p class="card-sub">${esc(product.model)}${product.sku ? ` · ${esc(product.sku)}` : ""}</p>
+          <div class="card-heading">
+            <span class="card-sub">${esc(catalogLabel)}</span>
+            <h3 class="card-title">${esc(localize(product.name))}</h3>
+          </div>
           <p class="card-summary">${esc(localize(product.summary))}</p>
           ${
             visibleSensors.length
@@ -507,7 +406,6 @@
                   .join("")}${extraSensors > 0 ? `<span class="card-sensor">+${extraSensors}</span>` : ""}</div>`
               : ""
           }
-          <span class="card-arrow">${esc(t("viewProduct"))} →</span>
         </div>
       </a>`;
   }
@@ -532,31 +430,6 @@
       </details>`;
   }
 
-  function renderFilters() {
-    const container = $("#category-filters");
-    if (!container || !state.index) return;
-    const products = state.index.products || [];
-    const options = [
-      { slug: "all", name: t("allCategories"), count: products.length },
-      ...(state.index.categories || []).map((category) => ({
-        slug: category.slug,
-        name: localize(category.name),
-        count: products.filter(
-          (product) => product.category && product.category.slug === category.slug
-        ).length,
-      })),
-    ];
-    container.innerHTML = options
-      .map(
-        (option) => `
-        <button type="button" class="filter" data-category="${esc(option.slug)}"
-          aria-pressed="${option.slug === state.category}">
-          ${esc(option.name)}<span class="filter-count">${option.count}</span>
-        </button>`
-      )
-      .join("");
-  }
-
   function renderProductGrid(products) {
     const grid = $("#product-grid");
     if (!grid) return;
@@ -567,55 +440,69 @@
     observeReveals(grid);
   }
 
-  function renderFaqPreview() {
-    const container = $("#faq-preview");
-    if (!container || !state.faqs) return;
-    const faqs = (state.faqs.faqs || []).slice(0, 3);
-    container.innerHTML = faqs.length
-      ? faqs.map((faq) => faqItem(faq, false)).join("")
-      : `<p class="empty">${esc(t("noFaqs"))}</p>`;
+  function renderStatusTabs() {
+    const container = $("#status-tabs");
+    if (!container || !state.index) return;
+    const products = state.index.products || [];
+    const labels = t("statusTabs");
+    const tabs = [
+      { status: "active", label: labels.active },
+      { status: "discontinued", label: labels.discontinued },
+    ];
+    container.innerHTML = tabs
+      .map((tab) => {
+        const count = products.filter((product) => product.status === tab.status).length;
+        return `<button type="button" class="status-tab" data-status="${tab.status}" aria-pressed="${tab.status === state.status}">${esc(tab.label)}<span class="status-count">${count}</span></button>`;
+      })
+      .join("");
   }
 
   function renderHome() {
     if (!state.index) return;
     setMeta(t("titleHome"), t("descHome"));
     const products = state.index.products || [];
-    const filtered =
-      state.category === "all"
-        ? products
-        : products.filter(
-            (product) => product.category && product.category.slug === state.category
-          );
-    const meta = $("#catalog-meta");
-    if (meta) {
-      const faqCount =
-        state.index.counts && state.index.counts.faqs != null
-          ? state.index.counts.faqs
-          : state.faqs
-            ? (state.faqs.faqs || []).length
-            : 0;
-      meta.textContent = `${tf("countProducts", { n: products.length })} · ${tf("countFaqs", { n: faqCount })}`;
-    }
-    renderFilters();
-    renderProductGrid(filtered);
-    renderFaqPreview();
+    const visible = products.filter((product) => product.status === state.status);
+    renderStatusTabs();
+    renderProductGrid(visible);
   }
 
-  function detailSection(id, title, lede, body) {
+  function detailSection(id, title, body) {
     return `
       <section class="detail-section" id="${id}">
-        <div class="container">
+        <div class="container detail-grid">
           <div class="detail-head">
             <h2>${esc(title)}</h2>
-            ${lede ? `<p>${esc(lede)}</p>` : ""}
           </div>
-          ${body}
+          <div class="detail-body">${body}</div>
         </div>
       </section>`;
   }
 
-  function renderSpecs(product) {
-    const specs = product.specs || [];
+  function detailPanel(id, body) {
+    return `
+      <section class="detail-section detail-section-panel" id="${id}">
+        <div class="detail-body">${body}</div>
+      </section>`;
+  }
+
+  function specRowsHtml(specs, model) {
+    return specs
+      .map((spec) => {
+        const override = Array.isArray(spec.model_values)
+          ? spec.model_values.find((item) => item.model === model)
+          : null;
+        const value = override ? override.value : spec.value;
+        return `
+              <div class="spec-row">
+                <dt>${esc(localize(spec.name))}</dt>
+                <dd>${esc(value)}${spec.unit ? ` ${esc(spec.unit)}` : ""}</dd>
+              </div>`;
+      })
+      .join("");
+  }
+
+  function renderSpecs(product, model) {
+    const specs = (product.specs || []).filter((spec) => spec.group !== "logistics");
     if (!specs.length) return "";
     const groups = [];
     const byGroup = new Map();
@@ -631,26 +518,39 @@
         (group) => `
         <section class="spec-group">
           <h3>${esc(mapLabel(t("groupLabels"), group))}</h3>
-          <dl>
-            ${byGroup
-              .get(group)
-              .map(
-                (spec) => `
-              <div class="spec-row">
-                <dt>${esc(localize(spec.name))}</dt>
-                <dd>${esc(spec.value)}${spec.unit ? ` ${esc(spec.unit)}` : ""}</dd>
-              </div>`
-              )
-              .join("")}
-          </dl>
+          <dl>${specRowsHtml(byGroup.get(group), model)}</dl>
         </section>`
       )
       .join("")}</div>`;
-    return detailSection("specs", t("specsTitle"), t("specsLede"), body);
+    return detailSection("specs", t("specsTitle"), body);
   }
 
-  function renderSensors(product) {
-    const sensors = product.sensors || [];
+  function renderLogisticsSpecs(product, model) {
+    const specs = (product.specs || []).filter((spec) => spec.group === "logistics");
+    if (!specs.length) return "";
+    return detailSection(
+      "logistics",
+      t("logisticsTitle"),
+      `<dl class="spec-list">${specRowsHtml(specs, model)}</dl>`
+    );
+  }
+
+  function sensorsForModel(product, model) {
+    const overrides = product.model_sensors || {};
+    return Object.prototype.hasOwnProperty.call(overrides, model)
+      ? overrides[model]
+      : product.sensors || [];
+  }
+
+  function assetsForModel(product, model) {
+    const overrides = product.model_assets || {};
+    return Object.prototype.hasOwnProperty.call(overrides, model)
+      ? overrides[model]
+      : product.assets || [];
+  }
+
+  function renderSensors(product, model) {
+    const sensors = sensorsForModel(product, model);
     if (!sensors.length) return "";
     const rows = sensors
       .map((sensor) => {
@@ -661,14 +561,10 @@
               range.max != null ? fmtNum(range.max) : t("noValue")
             }${sensor.unit ? ` ${sensor.unit}` : ""}`
           : t("noValue");
-        const resolution = sensor.resolution
-          ? `${sensor.resolution}${sensor.unit ? ` ${sensor.unit}` : ""}`
-          : t("noValue");
         return `<tr>
-          <td>${esc(localize(sensor.name))}</td>
-          <td class="num">${esc(rangeText)}</td>
-          <td class="num">${esc(sensor.accuracy || t("noValue"))}</td>
-          <td class="num">${esc(resolution)}</td>
+          <td data-label="${esc(t("sensorName"))}">${esc(localize(sensor.name))}</td>
+          <td class="num" data-label="${esc(t("sensorRange"))}">${esc(rangeText)}</td>
+          <td class="num" data-label="${esc(t("sensorAccuracy"))}">${esc(sensor.accuracy || t("noValue"))}</td>
         </tr>`;
       })
       .join("");
@@ -680,26 +576,22 @@
               <th>${esc(t("sensorName"))}</th>
               <th>${esc(t("sensorRange"))}</th>
               <th>${esc(t("sensorAccuracy"))}</th>
-              <th>${esc(t("sensorResolution"))}</th>
             </tr>
           </thead>
           <tbody>${rows}</tbody>
         </table>
       </div>`;
-    return detailSection("sensors", t("sensorsTitle"), t("sensorsLede"), body);
+    return detailSection("sensors", t("sensorsTitle"), body);
   }
 
   function renderDocuments(product) {
-    const documents = product.documents || [];
+    const documents = (product.documents || []).filter((document) => document.available);
     if (!documents.length) return "";
     const rows = documents
       .map((document) => {
         const meta = [langLabel(document.lang), document.version, document.issued_on]
           .filter(Boolean)
           .join(" · ");
-        const action = document.available
-          ? `<a class="doc-link" href="${esc(document.path)}" download>${esc(t("download"))} ↓</a>`
-          : `<span class="doc-link is-disabled">${esc(t("filePending"))}</span>`;
         return `
           <div class="doc-item">
             <span class="doc-type">${esc(mapLabel(t("docTypes"), document.type))}</span>
@@ -707,16 +599,120 @@
               <p class="doc-title">${esc(localize(document.title))}</p>
               ${meta ? `<p class="doc-meta">${esc(meta)}</p>` : ""}
             </div>
-            ${action}
+            <a class="doc-link" href="${esc(document.path)}" download>${esc(t("download"))} ↓</a>
           </div>`;
       })
       .join("");
-    return detailSection("documents", t("docsTitle"), t("docsLede"), `<div class="doc-list">${rows}</div>`);
+    return detailSection("documents", t("docsTitle"), `<div class="doc-list">${rows}</div>`);
   }
 
-  function renderAssets(product) {
-    const assets = product.assets || [];
-    const images = assets.filter((asset) => asset.type === "image" && asset.available);
+  function renderCompliance(product) {
+    const records = (product.compliance || []).filter((record) => record.available);
+    if (!records.length) return "";
+    const today = new Date().toISOString().slice(0, 10);
+    const statusBadge = (record) => {
+      if (!record.valid_until) {
+        return `<span class="compliance-badge is-valid">${esc(t("complianceLongTerm"))}</span>`;
+      }
+      const valid = record.valid_until >= today;
+      return `<span class="compliance-badge ${valid ? "is-valid" : "is-expired"}">${esc(
+        valid ? t("complianceValid") : t("complianceExpired")
+      )}</span>`;
+    };
+    const metaFor = (record) =>
+      [
+        record.issuer,
+        record.reference_no ? `${t("complianceRef")} ${record.reference_no}` : "",
+        record.issued_on ? `${t("complianceIssued")} ${record.issued_on}` : "",
+        record.valid_until ? `${t("complianceValidUntil")} ${record.valid_until}` : "",
+      ]
+        .filter(Boolean)
+        .join(" · ");
+    const item = (record, attachment = false) => {
+      const note = attachment ? "" : localize(record.note);
+      const attachments = (record.attachments || []).filter((entry) => entry.available);
+      return `
+        <li class="compliance-item${attachment ? " is-attachment" : ""}">
+          <div class="compliance-body">
+            <p class="compliance-title">${esc(localize(record.title))}</p>
+            ${attachment ? "" : `<p class="compliance-meta">${esc(metaFor(record))}</p>`}
+            ${note ? `<p class="compliance-note">${esc(note)}</p>` : ""}
+          </div>
+          <div class="compliance-side">
+            ${attachment ? "" : statusBadge(record)}
+            <a class="doc-link" href="${esc(record.path)}" download>${esc(t("download"))} ↓</a>
+          </div>
+          ${
+            attachments.length
+              ? `<details class="compliance-attachments">
+                  <summary>${esc(t("complianceAttachments"))} (${attachments.length})</summary>
+                  <ul class="compliance-sublist">${attachments.map((entry) => item(entry, true)).join("")}</ul>
+                </details>`
+              : ""
+          }
+        </li>`;
+    };
+    const list = (items) => `<ul class="compliance-list">${items.map((record) => item(record)).join("")}</ul>`;
+    const marketGroups = ["CN", "EU", "NA", "JP", "KR", "GLOBAL"]
+      .map((market) => {
+        const items = records.filter(
+          (record) => record.category === "certification" && record.market === market
+        );
+        if (!items.length) return "";
+        return `<div class="compliance-market">
+          <h4>${esc(mapLabel(t("marketLabels"), market))}<span>${items.length}</span></h4>
+          ${list(items)}
+        </div>`;
+      })
+      .join("");
+    const calibration = records.filter((record) => record.category === "calibration");
+    const transport = records.filter((record) => record.category === "transport");
+    const groups = [];
+    if (marketGroups) {
+      groups.push({
+        id: "certifications",
+        title: t("complianceCertifications"),
+        html: marketGroups,
+      });
+    }
+    if (calibration.length) {
+      groups.push({
+        id: "calibration",
+        title: t("complianceCalibration"),
+        html: list(calibration),
+      });
+    }
+    if (transport.length) {
+      groups.push({
+        id: "transport",
+        title: t("complianceTransport"),
+        html: list(transport),
+      });
+    }
+    if (!groups.length) return "";
+    if (groups.length === 1) return detailPanel("compliance", groups[0].html);
+    return groups
+      .map((group) => detailSection(`compliance-${group.id}`, group.title, group.html))
+      .join("");
+  }
+
+  function productHeroImage(product) {
+    return (
+      assetsForModel(product, product.model).find(
+        (asset) => asset.type === "image" && asset.available
+      ) || null
+    );
+  }
+
+  function renderAssets(product, model) {
+    const assets = assetsForModel(product, model);
+    const hero = productHeroImage(product);
+    const images = assets.filter(
+      (asset) =>
+        asset.type === "image" &&
+        asset.available &&
+        (!hero || asset.path !== hero.path)
+    );
     const others = assets.filter((asset) => asset.type !== "image" && asset.available);
     if (!images.length && !others.length) return "";
     const imageHtml = images.length
@@ -740,49 +736,49 @@
           )
           .join("")}</div>`
       : "";
-    return detailSection("assets", t("assetsTitle"), t("assetsLede"), imageHtml + links);
+    return detailSection("assets", t("assetsTitle"), imageHtml + links);
   }
 
   function renderProductFaqs(product) {
     const faqs = product.faqs || [];
     if (!faqs.length) return "";
-    return detailSection(
-      "faqs",
-      t("faqProductTitle"),
-      "",
-      `<div class="faq-list">${faqs.map((faq) => faqItem(faq, false)).join("")}</div>`
-    );
-  }
-
-  function renderRelated(product) {
-    const related = product.related_products || [];
-    if (!related.length) return "";
-    const cards = related
-      .map(
-        (item) => `
-      <a class="related-card" href="product.html?slug=${encodeURIComponent(item.slug)}">
-        <span class="related-relation">${esc(mapLabel(t("relationLabels"), item.relation))}</span>
-        <span class="related-name">${esc(localize(item.name))}</span>
-        <span class="related-meta">${esc(statusLabel(item.status))}</span>
-      </a>`
-      )
+    const groups = [];
+    const byCategory = new Map();
+    faqs.forEach((faq) => {
+      const key = faq.category || "other";
+      if (!byCategory.has(key)) {
+        const group = {
+          key,
+          title: faq.category
+            ? localize(faq.category_name) || t("faqOtherCategory")
+            : t("faqOtherCategory"),
+          items: [],
+        };
+        byCategory.set(key, group);
+        groups.push(group);
+      }
+      byCategory.get(key).items.push(faq);
+    });
+    const list = (items) =>
+      `<div class="faq-list">${items.map((faq) => faqItem(faq, false)).join("")}</div>`;
+    if (groups.length === 1) return detailPanel("faqs", list(groups[0].items));
+    return groups
+      .map((group) => detailSection(`faqs-${group.key}`, group.title, list(group.items)))
       .join("");
-    return detailSection("related", t("relatedTitle"), t("relatedLede"), `<div class="related-grid">${cards}</div>`);
   }
 
   function renderBreadcrumb(product) {
     const breadcrumb = $("#breadcrumb");
     if (!breadcrumb) return;
     const items = [`<a href="index.html">${esc(t("navProducts"))}</a>`];
-    if (product.category) {
-      items.push(
-        `<a href="index.html?category=${encodeURIComponent(product.category.slug)}#products">${esc(
-          localize(product.category.name)
-        )}</a>`
-      );
-    }
     items.push(`<span class="current">${esc(localize(product.name))}</span>`);
     breadcrumb.innerHTML = items.join('<span class="sep">/</span>');
+  }
+
+  function renderProductCapabilities(product, model) {
+    return sensorsForModel(product, model).map((sensor) =>
+      `<span class="product-capability">${esc(localize(sensor.name))}</span>`
+    ).join("");
   }
 
   function renderProduct() {
@@ -794,26 +790,33 @@
     setMeta(`${localize(product.name)} · Qingping`, localize(product.summary) || product.model);
     renderBreadcrumb(product);
 
-    const sensors = product.sensors || [];
+    const hero = productHeroImage(product);
+    const models =
+      Array.isArray(product.models) && product.models.length
+        ? product.models
+        : [product.model];
+    if (!models.includes(state.selectedModel)) state.selectedModel = models[0];
+    const modelTabs =
+      models.length > 1
+        ? `<div class="container model-selector">
+            <h2 class="model-selector-title" id="model-selector-title">${esc(t("modelTabsTitle"))}</h2>
+            <div class="model-tabs" role="tablist" aria-labelledby="model-selector-title">
+              ${models
+                .map(
+                  (model) =>
+                    `<button type="button" class="model-tab" role="tab" data-model="${esc(model)}" aria-selected="${model === state.selectedModel}" tabindex="${model === state.selectedModel ? "0" : "-1"}">${esc(model)}</button>`
+                )
+                .join("")}
+            </div>
+          </div>`
+        : "";
     const notice =
       product.status === "discontinued"
         ? t("discontinuedNotice")
         : product.status === "upcoming"
           ? t("upcomingNotice")
           : "";
-    const facts = [
-      `<div class="fact"><dt>${esc(t("model"))}</dt><dd>${esc(product.model)}</dd></div>`,
-    ];
-    if (product.sku) {
-      facts.push(`<div class="fact"><dt>${esc(t("sku"))}</dt><dd>${esc(product.sku)}</dd></div>`);
-    }
-    if (product.category) {
-      facts.push(
-        `<div class="fact"><dt>${esc(t("category"))}</dt><dd><a href="index.html?category=${encodeURIComponent(
-          product.category.slug
-        )}#products">${esc(localize(product.category.name))}</a></dd></div>`
-      );
-    }
+    const facts = [];
     if (product.released_on) {
       facts.push(`<div class="fact"><dt>${esc(t("released"))}</dt><dd>${esc(product.released_on)}</dd></div>`);
     }
@@ -823,44 +826,138 @@
       );
     }
 
+    const sections = [
+      { id: "specs", title: t("specsTitle"), html: renderSpecs(product, state.selectedModel) },
+      { id: "sensors", title: t("sensorsTitle"), html: renderSensors(product, state.selectedModel) },
+      { id: "logistics", title: t("logisticsTitle"), html: renderLogisticsSpecs(product, state.selectedModel) },
+      { id: "documents", title: t("docsTitle"), html: renderDocuments(product) },
+      { id: "assets", title: t("assetsTitle"), html: renderAssets(product, state.selectedModel) },
+    ].filter((section) => section.html);
+    const complianceHtml = renderCompliance(product);
+    const faqsHtml = renderProductFaqs(product);
+    const productTabItems = [
+      { id: "info", label: t("productTabInfo") },
+      ...(complianceHtml ? [{ id: "compliance", label: t("complianceTitle") }] : []),
+      ...(faqsHtml ? [{ id: "faqs", label: t("faqProductTitle") }] : []),
+    ];
+    const hasProductTabs = productTabItems.length > 1;
+    if (!hasProductTabs || !productTabItems.some((tab) => tab.id === state.productTab)) {
+      state.productTab = "info";
+    }
+    const productTabs = hasProductTabs
+      ? `<div class="container product-tabs" role="tablist" aria-label="${esc(t("productTabsLabel"))}">
+          ${productTabItems
+            .map(
+              (tab) =>
+                `<button type="button" class="product-tab" role="tab" data-product-tab="${tab.id}" aria-selected="${state.productTab === tab.id}" tabindex="${state.productTab === tab.id ? "0" : "-1"}">${esc(tab.label)}</button>`
+            )
+            .join("")}
+        </div>`
+      : "";
+
     root.innerHTML = `
       ${notice ? `<div class="container"><p class="notice">${esc(notice)}</p></div>` : ""}
       <section class="product-head">
-        <div class="container">
-          <div class="product-status-line">
-            ${statusBadge(product.status)}
-            <span class="product-model">${esc(product.model)}</span>
-          </div>
-          <h1 class="product-title">${esc(localize(product.name))}</h1>
-          <p class="product-summary">${esc(localize(product.summary))}</p>
-          ${localize(product.description) ? `<p class="product-description">${esc(localize(product.description))}</p>` : ""}
-          ${
-            sensors.length
-              ? `<div class="product-tags">${sensors
-                  .map((sensor) => `<span>${esc(localize(sensor.name))}</span>`)
-                  .join("")}</div>`
-              : ""
-          }
-          <dl class="facts">${facts.join("")}</dl>
-          <div class="product-actions">
+        <div class="container product-hero ${hero ? "has-media" : ""}">
+          <div class="product-hero-copy">
             ${
-              (product.documents || []).length
-                ? `<a class="btn btn-primary" href="#documents">${esc(t("docsTitle"))}</a>`
+              product.status !== "active"
+                ? `<div class="product-status-line">${statusBadge(product.status)}</div>`
                 : ""
             }
-            <a class="btn-link" href="index.html#products">${esc(t("backToProducts"))}</a>
+            <div class="product-title-row">
+              <h1 class="product-title">${esc(localize(product.name))}</h1>
+              <span class="product-model"><span class="product-model-label">${esc(t("model"))}</span><span id="active-product-model">${esc(state.selectedModel)}</span></span>
+            </div>
+            <p class="product-summary">${esc(localize(product.summary))}</p>
+            <div class="product-capabilities" id="product-capabilities">${renderProductCapabilities(product, state.selectedModel)}</div>
+            ${facts.length ? `<dl class="facts">${facts.join("")}</dl>` : ""}
           </div>
+          ${
+            hero
+              ? `<figure class="product-hero-media">
+            <img src="${esc(hero.path)}" alt="${esc(localize(hero.title) || localize(product.name))}" data-hide-on-error>
+          </figure>`
+              : ""
+          }
         </div>
       </section>
-      ${renderSpecs(product)}
-      ${renderSensors(product)}
-      ${renderDocuments(product)}
-      ${renderAssets(product)}
-      ${renderProductFaqs(product)}
-      ${renderRelated(product)}`;
+      ${productTabs}
+      ${
+        state.productTab === "compliance"
+          ? complianceHtml
+          : state.productTab === "faqs"
+            ? faqsHtml
+            : `${modelTabs}
+      ${sections.map((section) => {
+        const wrapId = section.id === "specs" ? "product-specs" : section.id === "sensors" ? "product-sensors" : section.id === "assets" ? "product-assets" : "";
+        return wrapId ? `<div id="${wrapId}">${section.html}</div>` : section.html;
+      }).join("")}`
+      }`;
 
     bindImageFallbacks(root);
     observeReveals(root);
+
+    $$(".product-tab", root).forEach((tab) => {
+      tab.addEventListener("keydown", (event) => {
+        const tabs = $$(".product-tab", root);
+        const index = tabs.indexOf(tab);
+        let next;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].focus();
+        tabs[next].click();
+      });
+      tab.addEventListener("click", () => {
+        const tabId = tab.dataset.productTab;
+        if (tabId === state.productTab) return;
+        state.productTab = tabId;
+        const url = new URL(location.href);
+        if (tabId === "info") url.searchParams.delete("tab");
+        else url.searchParams.set("tab", tabId);
+        history.replaceState(null, "", url);
+        renderProduct();
+        window.scrollTo({ top: 0, behavior: "auto" });
+      });
+    });
+
+    $$(".model-tab", root).forEach((tab) => {
+      tab.addEventListener("keydown", (event) => {
+        const tabs = $$(".model-tab", root);
+        const index = tabs.indexOf(tab);
+        let next;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].focus();
+        tabs[next].click();
+      });
+      tab.addEventListener("click", () => {
+        state.selectedModel = tab.dataset.model;
+        $$(".model-tab", root).forEach((item) => {
+          item.setAttribute("aria-selected", String(item === tab));
+          item.tabIndex = item === tab ? 0 : -1;
+        });
+        const activeModel = $("#active-product-model", root);
+        if (activeModel) activeModel.textContent = state.selectedModel;
+        const capabilities = $("#product-capabilities", root);
+        if (capabilities) capabilities.innerHTML = renderProductCapabilities(product, state.selectedModel);
+        const specsRoot = $("#product-specs", root);
+        if (specsRoot) specsRoot.innerHTML = renderSpecs(product, state.selectedModel);
+        const sensorsRoot = $("#product-sensors", root);
+        if (sensorsRoot) sensorsRoot.innerHTML = renderSensors(product, state.selectedModel);
+        const assetsRoot = $("#product-assets", root);
+        if (assetsRoot) assetsRoot.innerHTML = renderAssets(product, state.selectedModel);
+        bindImageFallbacks(root);
+      });
+    });
   }
 
   function renderNotFound() {
@@ -891,37 +988,73 @@
     const list = $("#faq-list");
     if (!list) return;
     const faqs = state.faqs.faqs || [];
-    list.innerHTML = faqs.length
-      ? faqs.map((faq) => faqItem(faq, true)).join("")
-      : `<p class="empty">${esc(t("noFaqs"))}</p>`;
+    const select = $("#faq-device");
+    const groups = new Map();
+    const general = { label: t("faqGeneral"), items: [] };
+    for (const faq of faqs) {
+      const products = faq.products || [];
+      if (!products.length) general.items.push(faq);
+      for (const product of products) {
+        if (!groups.has(product.slug)) {
+          groups.set(product.slug, { label: localize(product.name), items: [] });
+        }
+        groups.get(product.slug).items.push(faq);
+      }
+    }
+    if (general.items.length) groups.set("", general);
+    const dialog = $("#device-dialog");
+    const options = $("#device-options");
+    select.hidden = !groups.size;
+    if (!groups.size) {
+      list.innerHTML = `<p class="empty">${esc(t("noFaqs"))}</p>`;
+      return;
+    }
+    const showDevice = (slug) => {
+      const group = groups.get(slug);
+      select.dataset.device = slug;
+      $("#device-current").textContent = group.label;
+      options.innerHTML = Array.from(groups, ([key, device]) =>
+        `<button type="button" data-device="${esc(key)}" aria-pressed="${key === slug}">
+          <span>${esc(device.label)}</span><small>${device.items.length}</small>
+        </button>`
+      ).join("");
+      list.innerHTML = group.items.map((faq) => faqItem(faq, false)).join("");
+    };
+    select.onclick = () => {
+      dialog.showModal();
+      options.querySelector('[aria-pressed="true"]').focus();
+    };
+    options.onclick = (event) => {
+      const option = event.target.closest("button[data-device]");
+      if (!option) return;
+      dialog.close();
+      showDevice(option.dataset.device);
+    };
+    showDevice(groups.has(select.dataset.device) ? select.dataset.device : groups.keys().next().value);
   }
 
   async function initHome() {
-    const requested = new URLSearchParams(location.search).get("category");
     try {
-      const [index, faqs] = await Promise.all([loadJSON("index.json"), loadJSON("faqs.json")]);
+      const index = await loadJSON("index.json");
       state.index = index;
-      state.faqs = faqs;
-      if (requested && (index.categories || []).some((category) => category.slug === requested)) {
-        state.category = requested;
-      }
       renderHome();
       observeReveals();
     } catch (error) {
       console.error(error);
       const grid = $("#product-grid");
       if (grid) grid.innerHTML = `<p class="empty">${esc(t("loadError"))}</p>`;
-      const preview = $("#faq-preview");
-      if (preview) preview.innerHTML = `<p class="empty">${esc(t("loadError"))}</p>`;
     }
   }
 
   async function initProduct() {
-    const slug = new URLSearchParams(location.search).get("slug");
+    const params = new URLSearchParams(location.search);
+    const slug = params.get("slug");
     if (!slug) {
       renderNotFound();
       return;
     }
+    const tabParam = params.get("tab");
+    state.productTab = tabParam === "compliance" || tabParam === "faqs" ? tabParam : "info";
     try {
       const [product, index] = await Promise.all([
         loadJSON(`products/${encodeURIComponent(slug)}.json`),
@@ -947,6 +1080,101 @@
     }
   }
 
+  function overviewGroups() {
+    const groups = new Map();
+    (state.overviewProducts || []).forEach(({ summary, product }) => {
+      if (!state.showDiscontinued && product.status === "discontinued") return;
+      const family = summary.code_name || summary.code || product.model;
+      const models = [...new Set(product.models?.length ? product.models : [product.model])];
+      if (!groups.has(family)) groups.set(family, { family, cover: summary.cover, products: [] });
+      const group = groups.get(family);
+      if (!group.cover && summary.cover) group.cover = summary.cover;
+      group.products.push({ summary, product, models });
+    });
+    return [...groups.values()];
+  }
+
+  function renderModelOverview() {
+    const root = $("#model-overview-root");
+    if (!root || !state.overviewProducts) return;
+    const groups = overviewGroups();
+    const modelCount = groups.reduce((total, group) => total + group.products.reduce((sum, item) => sum + item.models.length, 0), 0);
+    const counts = $("#overview-counts");
+    if (counts) counts.textContent = `${groups.length} ${t("overviewFamilies")} · ${modelCount} ${t("overviewModels")}`;
+    if (!groups.length) {
+      root.innerHTML = `<p class="empty">${esc(t("overviewEmpty"))}</p>`;
+      return;
+    }
+    const comms = state.lang === "en"
+      ? { W: "Wi-Fi", T: "Thread", C: "Cellular", S: "Sub-G", R: "LoRa", B: "Bluetooth", X: "Multi-communication" }
+      : { W: "Wi-Fi", T: "Thread", C: "Cellular", S: "Sub-G", R: "LoRa", B: "蓝牙", X: "多种通信" };
+    const colors = state.lang === "en"
+      ? { W: "White", S: "Silver", B: "Black", U: "Blue", E: "Beige", G: "Green", Y: "Gray" }
+      : { W: "白色", S: "银色", B: "黑色", U: "蓝色", E: "米色", G: "绿色", Y: "灰色" };
+    const customs = state.lang === "en" ? { A: "Standard", M: "Mi Home", H: "Heating" } : { A: "标准版", M: "米家版", H: "供热版" };
+    const specValue = (product, model, key) => {
+      const spec = (product.specs || []).find((item) => item.key === key);
+      return spec?.model_values?.find((item) => item.model === model)?.value ?? spec?.value ?? "";
+    };
+    const rows = groups.map((group) => {
+      let firstInFamily = true;
+      return group.products.map(({ summary, product, models }) => {
+        const version = summary.version ?? product.model_parts?.version ?? "—";
+        const versionLabel = group.family ? `${group.family} ${version}` : `V${version}`;
+        const imagesCell = `<th class="overview-family" scope="rowgroup" rowspan="${models.length}"><div class="overview-family-inner">${summary.cover ? `<img src="${esc(summary.cover)}" alt="${esc(versionLabel)}" loading="lazy">` : ""}<span>${esc(versionLabel)}</span></div></th>`;
+        const nameContent = `<span>${esc(product.name?.["zh-Hans"] || "")}</span><span class="name-en">${esc(product.name?.en || "")}</span>`;
+        const isFamilyStart = firstInFamily;
+        firstInFamily = false;
+        return models.map((model, i) => {
+          const parts = /^QP-[A-Z0-9]+-([1-9])-[ABCPFLM]?([WTCRSBX])([AMH])([WSBUEGY])?$/.exec(model);
+          const connection = parts ? comms[parts[2]] : specValue(product, model, "connection");
+          const color = parts ? (parts[4] ? colors[parts[4]] : "") : specValue(product, model, "color");
+          const custom = parts ? customs[parts[3]] || parts[3] : specValue(product, model, "customization");
+          const platform = specValue(product, model, "platforms");
+          const rowClass = [
+            i === 0 && isFamilyStart ? "overview-family-start" : "",
+            product.status === "discontinued" ? "is-discontinued" : "",
+          ].filter(Boolean).join(" ");
+          return `<tr class="${rowClass}">
+            ${i === 0 ? imagesCell : ""}
+            <td data-label="${esc(t("overviewModel"))}"><a class="overview-model${parts ? "" : " is-legacy"}" href="product.html?slug=${encodeURIComponent(product.slug)}"><code>${esc(model)}</code></a></td>
+            <td class="overview-name">${nameContent}</td>
+            <td data-label="${esc(t("overviewConnection"))}">${esc(connection || t("noValue"))}</td>
+            <td data-label="${esc(t("overviewColor"))}">${esc(color || t("noValue"))}</td>
+            <td data-label="${esc(t("overviewPlatform"))}">${esc(platform || t("noValue"))}</td>
+            <td data-label="${esc(t("overviewCustom"))}">${esc(custom || t("noValue"))}</td>
+          </tr>`;
+        }).join("");
+    }).join("");
+  }).join("");
+    root.innerHTML = `<div class="overview-table-scroll" role="region" aria-label="${esc(t("overviewTitle"))}" tabindex="0"><table class="overview-table"><colgroup><col class="col-image"><col class="col-model"><col class="col-name"><col class="col-connection"><col class="col-color"><col class="col-platform"><col class="col-custom"></colgroup><caption class="sr-only">${esc(t("overviewLede"))}</caption><thead><tr>${["overviewProduct", "overviewModel", "overviewName", "overviewConnection", "overviewColor", "overviewPlatform", "overviewCustom"].map((key) => `<th scope="col">${esc(t(key))}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+
+  async function initModelOverview() {
+    const discontinuedSwitch = $("#show-discontinued");
+    if (discontinuedSwitch) {
+      discontinuedSwitch.checked = state.showDiscontinued;
+      discontinuedSwitch.addEventListener("change", () => {
+        state.showDiscontinued = discontinuedSwitch.checked;
+        renderModelOverview();
+      });
+    }
+    try {
+      state.index = await loadJSON("index.json");
+      const entries = state.index.products.flatMap((summary) =>
+        (summary.variants?.length ? summary.variants : [summary]).map((variant) => ({ summary, slug: variant.slug })));
+      const unique = [...new Map(entries.map((entry) => [entry.slug, entry])).values()];
+      state.overviewProducts = await Promise.all(unique.map(async ({ summary, slug }) => ({
+        summary, product: await loadJSON(`products/${encodeURIComponent(slug)}.json`),
+      })));
+      renderModelOverview();
+    } catch (error) {
+      console.error(error);
+      const root = $("#model-overview-root");
+      if (root) root.innerHTML = `<p class="empty">${esc(t("loadError"))}</p>`;
+    }
+  }
+
   function refreshPage() {
     const page = document.body.dataset.page;
     if (page === "home") {
@@ -954,6 +1182,8 @@
     } else if (page === "product") {
       if (state.product) renderProduct();
       else if (state.notFound) renderNotFound();
+    } else if (page === "overview") {
+      renderModelOverview();
     } else if (page === "faqs") {
       renderFaqPage();
     }
@@ -977,24 +1207,14 @@
     });
   }
 
-  function bindFilters() {
-    const container = $("#category-filters");
+  function bindStatusTabs() {
+    const container = $("#status-tabs");
     if (!container) return;
     container.addEventListener("click", (event) => {
-      const button = event.target.closest("button[data-category]");
-      if (!button) return;
-      const category = button.dataset.category;
-      if (category === state.category) return;
-      state.category = category;
-      const products = state.index ? state.index.products || [] : [];
-      const filtered =
-        category === "all"
-          ? products
-          : products.filter(
-              (product) => product.category && product.category.slug === category
-            );
-      renderFilters();
-      renderProductGrid(filtered);
+      const button = event.target.closest("button[data-status]");
+      if (!button || button.dataset.status === state.status) return;
+      state.status = button.dataset.status;
+      renderHome();
     });
   }
 
@@ -1002,13 +1222,14 @@
     applyStaticI18n();
     setPageMeta();
     bindLanguageSwitch();
-    bindFilters();
+    bindStatusTabs();
     const year = $("#year");
     if (year) year.textContent = String(new Date().getFullYear());
     const page = document.body.dataset.page;
     if (page === "home") await initHome();
     else if (page === "product") await initProduct();
     else if (page === "faqs") await initFaqPage();
+    else if (page === "overview") await initModelOverview();
   }
 
   document.addEventListener("DOMContentLoaded", init);

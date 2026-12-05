@@ -1,0 +1,253 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "snow-3",
+  "model": "QP-SNOW-3-WAW",
+  "models": [
+    "QP-SNOW-3-WAW",
+    "QP-SNOW-3-WAB"
+  ],
+  "model_parts": {
+    "code": "SNOW",
+    "version": 3,
+    "function": "A",
+    "comm": "W",
+    "color": "W",
+    "custom": "A"
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Air Monitor 3",
+    "zh-Hans": "青萍空气检测仪 3"
+  },
+  "summary": {
+    "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, formaldehyde, noise, temperature and humidity.",
+    "zh-Hans": "同时监测 PM2.5、PM10、CO₂、甲醛、噪声、温度与湿度的桌面空气检测仪。"
+  },
+  "description": {
+    "en": "Basic product information is registered; detailed specifications and sensor data will be added later.",
+    "zh-Hans": "产品基础资料已建档，详细规格与传感器参数将在后续补充。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "74 × 85 × 104",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "250",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "4 英寸",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "display_resolution",
+      "group": "general",
+      "name": {
+        "en": "Display resolution",
+        "zh-Hans": "屏幕分辨率"
+      },
+      "value": "720 × 720",
+      "unit": "px",
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "5 V ⎓ 1 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "charging_port",
+      "group": "power",
+      "name": {
+        "en": "Charging port",
+        "zh-Hans": "充电接口"
+      },
+      "value": "USB-C",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_capacity",
+      "group": "power",
+      "name": {
+        "en": "Battery capacity",
+        "zh-Hans": "电池容量"
+      },
+      "value": "1800",
+      "unit": "mAh",
+      "data_type": "number"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "锂离子电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "IEEE 802.11a/b/g/n/ac/ax",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "Matter / 米家",
+      "unit": null,
+      "data_type": "text"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -10.0,
+        "max": 60.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    },
+    {
+      "type": "co2",
+      "name": {
+        "en": "CO₂",
+        "zh-Hans": "二氧化碳"
+      },
+      "range": {
+        "min": 400.0,
+        "max": 9999.0
+      },
+      "unit": "ppm",
+      "accuracy": null
+    },
+    {
+      "type": "pm25",
+      "name": {
+        "en": "PM2.5",
+        "zh-Hans": "PM2.5"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "pm10",
+      "name": {
+        "en": "PM10",
+        "zh-Hans": "PM10"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "formaldehyde",
+      "name": {
+        "en": "Formaldehyde",
+        "zh-Hans": "甲醛"
+      },
+      "range": {
+        "min": null,
+        "max": null
+      },
+      "unit": "mg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "noise",
+      "name": {
+        "en": "Noise",
+        "zh-Hans": "噪音"
+      },
+      "range": {
+        "min": 36.0,
+        "max": 95.0
+      },
+      "unit": "dB",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/snow-3/white/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": []
+}

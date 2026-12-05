@@ -1,0 +1,72 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "hodor-2",
+  "model": "QP-HODOR-2-TAW",
+  "models": [
+    "QP-HODOR-2-TAW"
+  ],
+  "model_parts": {
+    "code": "HODOR",
+    "version": 2,
+    "function": "A",
+    "comm": "T",
+    "color": "W",
+    "custom": "A"
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Door/Window Contact Sensor",
+    "zh-Hans": "青萍门窗传感器"
+  },
+  "summary": {
+    "en": "A Thread-based door/window contact sensor with Matter support.",
+    "zh-Hans": "基于 Thread 并支持 Matter 的门窗开合传感器。"
+  },
+  "description": {
+    "en": "Connects over Thread and supports Matter, integrating with Matter-compatible platforms to report open/closed state and trigger automations.",
+    "zh-Hans": "通过 Thread 连接并支持 Matter，可接入支持 Matter 的平台，实时上报门窗开合状态并触发自动化。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Thread",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "Matter",
+      "unit": null,
+      "data_type": "text"
+    }
+  ],
+  "sensors": [],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/hodor-2/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": []
+}

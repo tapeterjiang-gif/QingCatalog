@@ -1,0 +1,422 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "parrot-1",
+  "model": "CGPR1T",
+  "models": [
+    "CGPR1T",
+    "CGPR1"
+  ],
+  "model_parts": {
+    "code": "PARROT",
+    "version": 1
+  },
+  "status": "discontinued",
+  "name": {
+    "en": "Qingping Motion & Light Sensor",
+    "zh-Hans": "青萍人体感应光照传感器"
+  },
+  "summary": {
+    "en": "A motion and illuminance sensor, available in Bluetooth/Thread and Bluetooth-only versions.",
+    "zh-Hans": "监测人体移动与光照度的传感器，提供蓝牙 / Thread 与纯蓝牙两个版本。"
+  },
+  "description": {
+    "en": "Detects motion up to 7 m with a 15° angle at 7 m widening to 120° within 2 m, and also measures -10 to 45 °C and 0 to 90 %RH. Powered by two CR2450 button cells. The T version connects over Bluetooth or Thread, while the M version is Bluetooth-only.",
+    "zh-Hans": "感应距离 7 m，感应角度 15°（7 m）~ 120°（2 m 内），同时监测 -10 ~ 45 °C 温度与 0 ~ 90 %RH 湿度，使用 2 节 CR2450 纽扣电池。T 版支持蓝牙 / Thread，M 版为纯蓝牙连接。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "38 × 38 × 35.9",
+      "unit": "mm",
+      "data_type": "text",
+      "note": "底座 36 × 36 × 13.7 mm"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "33.8",
+      "unit": "g",
+      "data_type": "number",
+      "note": "底座 6.6 g"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "2 节 CR2450 纽扣电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "蓝牙 / Thread",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGPR1T",
+          "value": "Thread"
+        },
+        {
+          "model": "CGPR1",
+          "value": "蓝牙"
+        }
+      ]
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "HomeKit",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGPR1T",
+          "value": "HomeKit"
+        },
+        {
+          "model": "CGPR1",
+          "value": "米家"
+        }
+      ]
+    },
+    {
+      "key": "motion_range",
+      "group": "general",
+      "name": {
+        "en": "Motion detection range",
+        "zh-Hans": "感应距离"
+      },
+      "value": "7",
+      "unit": "m",
+      "data_type": "number"
+    },
+    {
+      "key": "motion_angle",
+      "group": "general",
+      "name": {
+        "en": "Motion detection angle",
+        "zh-Hans": "感应角度"
+      },
+      "value": "15°（7 m）~ 120°（2 m 内）",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -10.0,
+        "max": 45.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 90.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    },
+    {
+      "type": "light",
+      "name": {
+        "en": "Light level",
+        "zh-Hans": "光照度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 83000.0
+      },
+      "unit": "lux",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/parrot-1/cover.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": [
+    {
+      "slug": "parrot-1-illuminance",
+      "question": {
+        "en": "What is illuminance?",
+        "zh-Hans": "光照强度是什么？"
+      },
+      "answer": {
+        "en": "Illuminance indicates the intensity of light and how much a surface is lit. It is measured in lux. A typical office environment has an illuminance of 320–500 lux.",
+        "zh-Hans": "光照强度是用于指示光照的强弱和物体表面积被照明程度的量，单位为 lux。一般的办公室环境光照强度为 320～500 lux。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "parrot-1-pet-trigger",
+      "question": {
+        "en": "Will pets trigger the sensor?",
+        "zh-Hans": "宠物进入传感器的触发区域时，会不会触发传感器？"
+      },
+      "answer": {
+        "en": "Yes. If you do not want pets to trigger the sensor, adjust the lens angle or the installation position to change the motion detection area so that it avoids areas where pets move.",
+        "zh-Hans": "会。如果不想被宠物触发，请调整本产品的透镜角度或安装位置，从而调整动作检测区域，避开宠物活动区域。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "parrot-1-high-temp-sensitivity",
+      "question": {
+        "en": "Why does motion detection sensitivity decrease when it is hot?",
+        "zh-Hans": "气温较高时，动作检测灵敏度为什么会下降？"
+      },
+      "answer": {
+        "en": "When the ambient temperature is around 36 °C, the difference between human body temperature and the background temperature becomes very small, so the infrared sensor may not reliably detect human movement. You can cool the environment, for example by turning on an air conditioner.",
+        "zh-Hans": "当环境温度为 36°C 左右时，人体温度与背景温度的差异很小，红外传感器可能会无法准确辨识人体的移动。您可对环境做降温处理，例如开启空调。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "parrot-1-ble-update-frequency",
+      "question": {
+        "en": "How often does the standard version update its readings?",
+        "zh-Hans": "标准版读数的更新频率是多少？"
+      },
+      "answer": {
+        "en": "Illuminance is updated every 11 minutes. When motion is detected, the detection status and illuminance reading are updated immediately.",
+        "zh-Hans": "光照强度每 11 分钟更新一次；当检测到有人移动时，会立即更新检测状态和光照强度读数。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "parrot-1-thread-update-frequency",
+      "question": {
+        "en": "How often does the T version update its readings?",
+        "zh-Hans": "T 版读数的更新频率是多少？"
+      },
+      "answer": {
+        "en": "When the illuminance changes by more than 10 lux or motion is detected, the detection status and illuminance reading are updated immediately.",
+        "zh-Hans": "光照强度变化超过 10 lux 或检测到有人移动时，会立即更新检测状态和光照强度读数。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "parrot-1-mijia-gateway",
+      "question": {
+        "en": "Can the standard version (M version, Bluetooth-only) be used on its own?",
+        "zh-Hans": "标准版（M 版，纯蓝牙）能否单独使用？"
+      },
+      "answer": {
+        "en": "The standard version must be used with a Mi Home Bluetooth gateway to enable automation with other Mi Home smart devices. After adding the Qingping Motion & Light Sensor to the Mi Home app, make sure that a Mi Home Bluetooth gateway (such as a Qingping Bluetooth Gateway, Xiaomi Smart Alarm Clock, or Mi Home Xiaobai Smart Camera; see the supported device list at https://home.mi.com/baike/index.html#/label/ability/688967186000000001) is associated with the same Mi Home account and within Bluetooth range.",
+        "zh-Hans": "标准版须搭配米家蓝牙网关设备使用，以实现和其他米家智能设备的联动。将青萍人体感应光照传感器添加到米家 app 后，请确保同一米家 app 账号下有米家蓝牙网关设备（例如青萍蓝牙网关、小爱智能闹钟、米家小白智能摄像头等，支持设备列表见 https://home.mi.com/baike/index.html#/label/ability/688967186000000001），且设备在蓝牙传输范围内。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "parrot-1-homekit-hub",
+      "question": {
+        "en": "Can the T version be used on its own?",
+        "zh-Hans": "T 版能否单独使用？"
+      },
+      "answer": {
+        "en": "The T version requires a HomePod or Apple TV as a home hub to enable automation with other HomeKit devices. To connect over Thread, a Thread-capable home hub is also required, such as HomePod (2nd generation), HomePod mini, Apple TV 4K (2nd generation or 3rd generation with Ethernet), or a third-party Thread border router.",
+        "zh-Hans": "T 版需配备 HomePod 或 Apple TV 作为家居中枢，以实现和其他 HomeKit 设备的联动。如需使用 Thread 连接，还需配备支持 Thread 的家居中枢设备，例如 HomePod（第二代）、HomePod mini、Apple TV 4K（第二代或带有网线接口的第三代），或第三方 Thread 边界路由器。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "parrot-1-battery-life",
+      "question": {
+        "en": "How long does the battery last?",
+        "zh-Hans": "电池可以用多久？"
+      },
+      "answer": {
+        "en": "The battery of the Qingping Motion & Light Sensor lasts about 2 years. This figure is measured at an ambient temperature of 25 °C with an average of 120 motion detections per day.",
+        "zh-Hans": "青萍人体感应光照传感器的电池可以使用 2 年。该数据在环境温度为 25℃、平均每天探测到 120 次人体移动的条件下测得。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "parrot-1-installation",
+      "question": {
+        "en": "How do I install the Qingping Motion & Light Sensor?",
+        "zh-Hans": "青萍人体感应光照传感器如何安装？"
+      },
+      "answer": {
+        "en": "Method 1: Peel the protective film off the adhesive on the base, stick the base at the chosen location, then attach the sensor body to the base. Method 2: Peel one side of the extra double-sided tape included in the package and attach it to the back of the sensor body, peel the other side, then stick the sensor body at the chosen location.\nInstallation notes: do not install next to a heat or cold source or an air vent; do not install facing glass doors or windows to avoid interference from strong light; do not install facing objects that sway easily; aim the lens at the area where you want to detect motion. You can connect the sensor in the app and observe triggering to fine-tune the detection area.",
+        "zh-Hans": "方式一：撕下底座的双面胶覆膜，将底座粘在选好的位置，然后把产品主体吸附到底座上。方式二：撕下包装内另附的双面胶的一侧覆膜，将其粘在产品主体背部，再撕下另一侧覆膜，把产品主体粘到选好的位置。\n安装时请注意：请勿安装在冷热源或通风口旁；请勿安装在正对玻璃门窗的位置，以免强光干扰；请勿安装在正对着容易摆动的物品的位置；将透镜对准您打算检测人体动作的区域。您可以使用 app 连接本产品观察触发情况，以便调整确认人体动作检测区域。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "parrot-1-fridge-magnet",
+      "question": {
+        "en": "Can it be attached to a refrigerator?",
+        "zh-Hans": "可以吸附在冰箱上吗？"
+      },
+      "answer": {
+        "en": "The Qingping Motion & Light Sensor has a built-in magnet and can attach to ferromagnetic surfaces such as a refrigerator door. Some refrigerator doors are not ferromagnetic, so the sensor cannot attach to them directly.",
+        "zh-Hans": "青萍人体感应光照传感器内置磁铁，可吸附在铁质物体表面，例如冰箱门。部分冰箱门并非铁质，因此无法直接吸附在它们上面。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "parrot-1-bathroom",
+      "question": {
+        "en": "Can it be installed in a bathroom?",
+        "zh-Hans": "可以安装在卫生间吗？"
+      },
+      "answer": {
+        "en": "The sensor operates at 0–90% RH. Installing it in an environment with relative humidity above 90% is not recommended, as high humidity can shorten the sensor's service life.",
+        "zh-Hans": "传感器的工作湿度为 0～90%，不建议安装在相对湿度大于 90% 的环境，高湿度环境会影响传感器的使用寿命。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "parrot-1-factory-reset",
+      "question": {
+        "en": "How do I restore factory settings?",
+        "zh-Hans": "如何恢复出厂设置？"
+      },
+      "answer": {
+        "en": "Open the back cover and press and hold the blue button until the indicator light changes from blinking to steady on.",
+        "zh-Hans": "打开产品后盖，按住蓝色按钮，直至指示灯从闪烁变为长亮。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "parrot-1-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日起第 8～15 日内，出现上述性能故障，可免费享受换货或维修服务；自签收次日起 12 个月内，出现上述性能故障，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "parrot-1-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00～22:00；电话客服：400-697-2778（周一至周日 9:00～18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}

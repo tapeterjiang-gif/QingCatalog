@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 11,
   "default_locale": "zh-Hans",
   "locales": [
     {
@@ -8,184 +8,1071 @@
       "fallback": null
     },
     {
-      "code": "zh-Hant",
-      "name": "繁體中文",
-      "fallback": "zh-Hans"
-    },
-    {
       "code": "en",
       "name": "English",
       "fallback": "zh-Hans"
-    },
-    {
-      "code": "ja",
-      "name": "日本語",
-      "fallback": "en"
     }
   ],
-  "generated_at": "2026-11-17T02:24:22Z",
+  "generated_at": "2026-12-05T12:14:23Z",
   "counts": {
-    "products": 2,
-    "categories": 2,
-    "faqs": 3
+    "products": 20,
+    "faqs": 226
   },
-  "categories": [
-    {
-      "slug": "air-monitoring",
-      "name": {
-        "en": "Air Monitoring",
-        "ja": "空気品質モニタリング",
-        "zh-Hans": "空气检测",
-        "zh-Hant": "空氣檢測"
-      }
-    },
-    {
-      "slug": "temp-humidity",
-      "name": {
-        "en": "Temperature & Humidity",
-        "ja": "温湿度モニタリング",
-        "zh-Hans": "温湿度监测",
-        "zh-Hant": "溫濕度監測"
-      }
-    }
-  ],
   "products": [
     {
-      "slug": "sample-air-monitor",
-      "model": "QP-DANY-02-WF",
-      "model_scheme": "standard",
+      "slug": "snow-3",
+      "code": "SNOW",
+      "code_name": "Snow",
+      "version": 3,
+      "model": "QP-SNOW-3-WAW",
       "model_parts": {
-        "code": "DANY",
-        "version": 2,
-        "comm": "WF"
+        "code": "SNOW",
+        "version": 3,
+        "function": "A",
+        "comm": "W",
+        "color": "W",
+        "custom": "A"
       },
-      "sku": null,
       "status": "active",
-      "category": {
-        "slug": "air-monitoring",
-        "name": {
-          "en": "Air Monitoring",
-          "ja": "空気品質モニタリング",
-          "zh-Hans": "空气检测",
-          "zh-Hant": "空氣檢測"
-        }
-      },
       "name": {
-        "en": "Air Monitor Lite (2nd Gen)",
-        "ja": "空気品質モニター Lite 第2世代",
-        "zh-Hans": "空气检测仪Lite版2代",
-        "zh-Hant": "空氣檢測儀 Lite 版 2 代"
+        "en": "Qingping Air Monitor 3",
+        "zh-Hans": "青萍空气检测仪 3"
       },
       "summary": {
-        "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, temperature and humidity.",
-        "ja": "PM2.5、PM10、CO₂、温度、湿度を同時に測定するデスクトップ型空気品質モニター。",
-        "zh-Hans": "同时监测 PM2.5、PM10、CO₂、温度与湿度的桌面空气检测仪。",
-        "zh-Hant": "同時監測 PM2.5、PM10、CO₂、溫度與濕度的桌面空氣檢測儀。"
+        "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, formaldehyde, noise, temperature and humidity.",
+        "zh-Hans": "同时监测 PM2.5、PM10、CO₂、甲醛、噪声、温度与湿度的桌面空气检测仪。"
       },
-      "cover": null,
+      "cover": "media/images/snow-3/white/cover-normalized.png",
       "sensors": [
         {
-          "type": "pm25",
+          "type": "temperature",
           "name": {
-            "en": "PM2.5",
-            "ja": "PM2.5",
-            "zh-Hans": "PM2.5",
-            "zh-Hant": "PM2.5"
+            "en": "Temperature",
+            "zh-Hans": "温度"
           }
         },
         {
-          "type": "pm10",
+          "type": "humidity",
           "name": {
-            "en": "PM10",
-            "ja": "PM10",
-            "zh-Hans": "PM10",
-            "zh-Hant": "PM10"
+            "en": "Humidity",
+            "zh-Hans": "湿度"
           }
         },
         {
           "type": "co2",
           "name": {
             "en": "CO₂",
-            "ja": "二酸化炭素",
-            "zh-Hans": "二氧化碳",
-            "zh-Hant": "二氧化碳"
+            "zh-Hans": "二氧化碳"
           }
         },
         {
-          "type": "temperature",
+          "type": "pm25",
           "name": {
-            "en": "Temperature",
-            "ja": "温度",
-            "zh-Hans": "温度",
-            "zh-Hant": "溫度"
+            "en": "PM2.5",
+            "zh-Hans": "PM2.5"
           }
         },
         {
-          "type": "humidity",
+          "type": "pm10",
           "name": {
-            "en": "Humidity",
-            "ja": "湿度",
-            "zh-Hans": "湿度",
-            "zh-Hant": "濕度"
+            "en": "PM10",
+            "zh-Hans": "PM10"
+          }
+        },
+        {
+          "type": "formaldehyde",
+          "name": {
+            "en": "Formaldehyde",
+            "zh-Hans": "甲醛"
+          }
+        },
+        {
+          "type": "noise",
+          "name": {
+            "en": "Noise",
+            "zh-Hans": "噪音"
           }
         }
       ],
-      "json": "products/sample-air-monitor.json",
-      "released_on": "2025-03-01",
-      "discontinued_on": null
+      "json": "products/snow-3.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "snow-3",
+          "model": "QP-SNOW-3-WAW",
+          "status": "active"
+        }
+      ]
     },
     {
-      "slug": "sample-temp-rh-monitor",
-      "model": "QP-TH-100",
-      "model_scheme": "legacy",
-      "model_parts": null,
-      "sku": "QP-TH-100-CN",
-      "status": "discontinued",
-      "category": {
-        "slug": "temp-humidity",
-        "name": {
-          "en": "Temperature & Humidity",
-          "ja": "温湿度モニタリング",
-          "zh-Hans": "温湿度监测",
-          "zh-Hant": "溫濕度監測"
-        }
+      "slug": "snow-2",
+      "code": "SNOW",
+      "code_name": "Snow",
+      "version": 2,
+      "model": "CGS2",
+      "model_parts": {
+        "code": "SNOW",
+        "version": 2
       },
+      "status": "active",
       "name": {
-        "en": "Sample Temp & RH Monitor",
-        "ja": "サンプル温湿度計",
-        "zh-Hans": "示例温湿度计",
-        "zh-Hant": "示例溫濕度計"
+        "en": "Qingping Air Monitor 2",
+        "zh-Hans": "青萍空气检测仪 2"
       },
       "summary": {
-        "en": "An e-ink temperature and humidity monitor; discontinued with documentation retained.",
-        "ja": "電子ペーパーディスプレイ搭載の温湿度計。販売終了後も資料を引き続き保持しています。",
-        "zh-Hans": "电子墨水屏温湿度计，已停售，历史资料继续保留。",
-        "zh-Hant": "電子墨水螢幕溫濕度計，已停售，歷史資料繼續保留。"
+        "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, eTVOC, noise, temperature and humidity.",
+        "zh-Hans": "同时监测 PM2.5、PM10、CO₂、eTVOC、噪声、温度与湿度的桌面空气检测仪。"
       },
-      "cover": null,
+      "cover": "media/images/snow-2/white/cover-normalized.png",
       "sensors": [
         {
           "type": "temperature",
           "name": {
             "en": "Temperature",
-            "ja": "温度",
-            "zh-Hans": "温度",
-            "zh-Hant": "溫度"
+            "zh-Hans": "温度"
           }
         },
         {
           "type": "humidity",
           "name": {
             "en": "Humidity",
-            "ja": "湿度",
-            "zh-Hans": "湿度",
-            "zh-Hant": "濕度"
+            "zh-Hans": "湿度"
+          }
+        },
+        {
+          "type": "co2",
+          "name": {
+            "en": "CO₂",
+            "zh-Hans": "二氧化碳"
+          }
+        },
+        {
+          "type": "pm25",
+          "name": {
+            "en": "PM2.5",
+            "zh-Hans": "PM2.5"
+          }
+        },
+        {
+          "type": "pm10",
+          "name": {
+            "en": "PM10",
+            "zh-Hans": "PM10"
+          }
+        },
+        {
+          "type": "etvoc",
+          "name": {
+            "en": "eTVOC",
+            "zh-Hans": "eTVOC"
+          }
+        },
+        {
+          "type": "noise",
+          "name": {
+            "en": "Noise",
+            "zh-Hans": "噪音"
           }
         }
       ],
-      "json": "products/sample-temp-rh-monitor.json",
-      "released_on": "2022-06-01",
-      "discontinued_on": "2024-12-31"
+      "json": "products/snow-2.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "snow-2",
+          "model": "CGS2",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "dany-2",
+      "code": "DANY",
+      "code_name": "Dany",
+      "version": 2,
+      "model": "QP-DANY-2-WAW",
+      "model_parts": {
+        "code": "DANY",
+        "version": 2,
+        "function": "A",
+        "comm": "W",
+        "color": "W",
+        "custom": "A"
+      },
+      "status": "active",
+      "name": {
+        "en": "Air Monitor Lite (2nd Gen)",
+        "zh-Hans": "空气检测仪Lite 2"
+      },
+      "summary": {
+        "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, temperature and humidity.",
+        "zh-Hans": "同时监测 PM2.5、PM10、CO₂、温度与湿度的桌面空气检测仪。"
+      },
+      "cover": "media/images/dany-2/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        },
+        {
+          "type": "co2",
+          "name": {
+            "en": "CO₂",
+            "zh-Hans": "二氧化碳"
+          }
+        },
+        {
+          "type": "pm25",
+          "name": {
+            "en": "PM2.5",
+            "zh-Hans": "PM2.5"
+          }
+        },
+        {
+          "type": "pm10",
+          "name": {
+            "en": "PM10",
+            "zh-Hans": "PM10"
+          }
+        }
+      ],
+      "json": "products/dany-2.json",
+      "released_on": "2025-03-01",
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "dany-2",
+          "model": "QP-DANY-2-WAW",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "dany-1",
+      "code": "DANY",
+      "code_name": "Dany",
+      "version": 1,
+      "model": "CGDN1",
+      "model_parts": {
+        "code": "DANY",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Air Monitor Lite",
+        "zh-Hans": "空气检测仪Lite"
+      },
+      "summary": {
+        "en": "Qingping's first-generation desktop air monitor, tracking PM2.5, PM10, CO2, temperature and humidity.",
+        "zh-Hans": "青萍第一代桌面空气检测仪，监测 PM2.5、PM10、CO₂、温度与湿度。"
+      },
+      "cover": "media/images/dany-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        },
+        {
+          "type": "co2",
+          "name": {
+            "en": "CO₂",
+            "zh-Hans": "二氧化碳"
+          }
+        },
+        {
+          "type": "pm25",
+          "name": {
+            "en": "PM2.5",
+            "zh-Hans": "PM2.5"
+          }
+        },
+        {
+          "type": "pm10",
+          "name": {
+            "en": "PM10",
+            "zh-Hans": "PM10"
+          }
+        }
+      ],
+      "json": "products/dany-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "dany-1",
+          "model": "CGDN1",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "robb-1",
+      "code": "ROBB",
+      "code_name": "Robb",
+      "version": 1,
+      "model": "CGR1W",
+      "model_parts": {
+        "code": "ROBB",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Indoor Environment Monitor",
+        "zh-Hans": "青萍室内环境监测仪"
+      },
+      "summary": {
+        "en": "An indoor environment monitor tracking temperature, humidity, CO₂, particulate matter, noise and light, with Wi-Fi, 4G or LoRa connectivity.",
+        "zh-Hans": "监测温度、湿度、二氧化碳、颗粒物、噪声与光照的室内环境监测仪，支持 Wi-Fi、4G 与 LoRa 联网。"
+      },
+      "cover": "media/images/robb-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        },
+        {
+          "type": "co2",
+          "name": {
+            "en": "CO₂",
+            "zh-Hans": "二氧化碳"
+          }
+        },
+        {
+          "type": "pm25",
+          "name": {
+            "en": "PM2.5",
+            "zh-Hans": "PM2.5"
+          }
+        },
+        {
+          "type": "pm10",
+          "name": {
+            "en": "PM10",
+            "zh-Hans": "PM10"
+          }
+        },
+        {
+          "type": "noise",
+          "name": {
+            "en": "Noise",
+            "zh-Hans": "噪音"
+          }
+        },
+        {
+          "type": "light",
+          "name": {
+            "en": "Light level",
+            "zh-Hans": "光照度"
+          }
+        }
+      ],
+      "json": "products/robb-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "robb-1",
+          "model": "CGR1W",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "goose-3",
+      "code": "GOOSE",
+      "code_name": "Goose",
+      "version": 3,
+      "model": "CGG3T",
+      "model_parts": {
+        "code": "GOOSE",
+        "version": 3
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Temp & RH Monitor",
+        "zh-Hans": "青萍温湿度计"
+      },
+      "summary": {
+        "en": "Monitors temperature and relative humidity over Thread, powered by an AAA battery.",
+        "zh-Hans": "监测温度与相对湿度，采用 Thread 连接，使用 AAA 电池。"
+      },
+      "cover": "media/images/goose-3/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/goose-3.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "goose-3",
+          "model": "CGG3T",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "duck-3",
+      "code": "DUCK",
+      "code_name": "Duck",
+      "version": 3,
+      "model": "CGDK3",
+      "model_parts": {
+        "code": "DUCK",
+        "version": 3
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Temp & RH Monitor",
+        "zh-Hans": "青萍温湿度计"
+      },
+      "summary": {
+        "en": "Monitors temperature and relative humidity over Bluetooth, powered by an AAA battery.",
+        "zh-Hans": "监测温度与相对湿度，采用蓝牙连接，使用 AAA 电池。"
+      },
+      "cover": "media/images/duck-3/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/duck-3.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "duck-3",
+          "model": "CGDK3",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "pheasant-1",
+      "code": "PHE",
+      "code_name": "Pheasant",
+      "version": 1,
+      "model": "CGP23W",
+      "model_parts": {
+        "code": "PHE",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Temp & RH Monitor Pro S",
+        "zh-Hans": "青萍温湿度计 Pro S"
+      },
+      "summary": {
+        "en": "A professional temperature and humidity monitor with Wi-Fi, NB-IoT, 4G and LoRa options, plus barometer versions.",
+        "zh-Hans": "专业级温湿度监测仪，支持 Wi-Fi、NB-IoT、4G 与 LoRa 联网，另有带气压版本。"
+      },
+      "cover": "media/images/pheasant-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/pheasant-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "pheasant-1",
+          "model": "CGP23W",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "pheasant-co2-1",
+      "code": "PHE",
+      "code_name": "Pheasant CO2",
+      "version": 1,
+      "model": "CGP22C",
+      "model_parts": {
+        "code": "PHE",
+        "version": 1,
+        "function": "C"
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping CO₂ & Temp & RH Monitor",
+        "zh-Hans": "青萍二氧化碳温湿度计"
+      },
+      "summary": {
+        "en": "A desktop monitor for CO₂, temperature and humidity, with Wi-Fi, NB-IoT, 4G and LoRa connectivity.",
+        "zh-Hans": "监测二氧化碳、温度与相对湿度的桌面监测仪，支持 Wi-Fi、NB-IoT、4G 与 LoRa 联网。"
+      },
+      "cover": "media/images/pheasant-co2-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        },
+        {
+          "type": "co2",
+          "name": {
+            "en": "CO₂",
+            "zh-Hans": "二氧化碳"
+          }
+        }
+      ],
+      "json": "products/pheasant-co2-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "pheasant-co2-1",
+          "model": "CGP22C",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "magpie-1",
+      "code": "MAGPIE",
+      "code_name": "Magpie",
+      "version": 1,
+      "model": "CGM1",
+      "model_parts": {
+        "code": "MAGPIE",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "LEE GUITARS Thermo-Hygrometer",
+        "zh-Hans": "LEE GUITARS 温湿度计"
+      },
+      "summary": {
+        "en": "A Bluetooth thermo-hygrometer designed for guitar storage environments, connecting to the LEE GUITARS, Qingping Home and Mi Home apps.",
+        "zh-Hans": "为吉他存放环境设计的蓝牙温湿度计，可接入 LEE GUITARS、青萍 Home 与米家。"
+      },
+      "cover": "media/images/magpie-1/cover.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/magpie-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "magpie-1",
+          "model": "CGM1",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "frog-1",
+      "code": "FROG",
+      "code_name": "Frog",
+      "version": 1,
+      "model": "QP-FROG-1-WAW",
+      "model_parts": {
+        "code": "FROG",
+        "version": 1,
+        "function": "A",
+        "comm": "W",
+        "color": "W",
+        "custom": "A"
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Multi-Role Monitor Pro",
+        "zh-Hans": "青萍商用多功能检测仪"
+      },
+      "summary": {
+        "en": "A multi-role temperature and humidity monitor with external probe support and Wi-Fi, NB-IoT or LoRa connectivity.",
+        "zh-Hans": "监测温度与湿度的多功能监测仪，支持外接探头，提供 Wi-Fi、NB-IoT 与 LoRa 联网。"
+      },
+      "cover": "media/images/frog-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/frog-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "frog-1",
+          "model": "QP-FROG-1-WAW",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "dove-2",
+      "code": "DOVE",
+      "code_name": "Dove",
+      "version": 2,
+      "model": "QP-DOVE-2-BAE",
+      "model_parts": {
+        "code": "DOVE",
+        "version": 2,
+        "function": "A",
+        "comm": "B",
+        "color": "E",
+        "custom": "A"
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Bluetooth Alarm Clock 2",
+        "zh-Hans": "青萍蓝牙闹钟 2"
+      },
+      "summary": {
+        "en": "A Bluetooth alarm clock with temperature and humidity display, Bluetooth 5.0 and two AA batteries.",
+        "zh-Hans": "带温湿度显示的蓝牙闹钟，支持蓝牙 5.0，使用 2 节 AA 电池。"
+      },
+      "cover": "media/images/dove-2/cover.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/dove-2.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "dove-2",
+          "model": "QP-DOVE-2-BAE",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "dove-1",
+      "code": "DOVE",
+      "code_name": "Dove",
+      "version": 1,
+      "model": "CGD1",
+      "model_parts": {
+        "code": "DOVE",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Bluetooth Alarm Clock",
+        "zh-Hans": "青萍蓝牙闹钟"
+      },
+      "summary": {
+        "en": "A Bluetooth alarm clock with temperature and humidity display, Bluetooth 5.0 and two AA batteries.",
+        "zh-Hans": "带温湿度显示的蓝牙闹钟，支持蓝牙 5.0，使用 2 节 AA 电池。"
+      },
+      "cover": "media/images/dove-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/dove-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "dove-1",
+          "model": "CGD1",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "gecko-1",
+      "code": "GECKO",
+      "code_name": "Gecko",
+      "version": 1,
+      "model": "CGGK1N",
+      "model_parts": {
+        "code": "GECKO",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Wall Socket Thermometer",
+        "zh-Hans": "青萍插座温度计"
+      },
+      "summary": {
+        "en": "A wall-socket thermometer with NB-IoT or 4G connectivity, available with or without a screen.",
+        "zh-Hans": "安装于 86 型墙面插座的温度计，提供 NB-IoT 与 4G 联网及有屏、无屏版本。"
+      },
+      "cover": "media/images/gecko-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        }
+      ],
+      "json": "products/gecko-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "gecko-1",
+          "model": "CGGK1N",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "swift-1",
+      "code": "SWIFT",
+      "code_name": "Swift",
+      "version": 1,
+      "model": "CGSW1SC",
+      "model_parts": {
+        "code": "SWIFT",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Wall-Switch Thermometer",
+        "zh-Hans": "青萍墙壁开关式温度计"
+      },
+      "summary": {
+        "en": "A thermometer that replaces a wall switch, with 4G connectivity and single- or double-key versions.",
+        "zh-Hans": "安装于墙壁开关位置的温度计，支持 4G 联网，提供单键与双键版本。"
+      },
+      "cover": "media/images/swift-1/cover-normalized.png",
+      "sensors": [],
+      "json": "products/swift-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "swift-1",
+          "model": "CGSW1SC",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "sparrow-1",
+      "code": "SPARROW",
+      "code_name": "Sparrow",
+      "version": 1,
+      "model": "CGSPR1-1",
+      "model_parts": {
+        "code": "SPARROW",
+        "version": 1
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Bluetooth Gateway",
+        "zh-Hans": "青萍蓝牙网关"
+      },
+      "summary": {
+        "en": "A gateway that connects Bluetooth devices to Wi-Fi, supporting Mi Home and Qingping Home.",
+        "zh-Hans": "将蓝牙设备接入 Wi-Fi 网络的网关，支持米家与青萍 Home。"
+      },
+      "cover": "media/images/sparrow-1/Sparrow.png",
+      "sensors": [],
+      "json": "products/sparrow-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "sparrow-1",
+          "model": "CGSPR1-1",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "hodor-2",
+      "code": "HODOR",
+      "code_name": "Hodor",
+      "version": 2,
+      "model": "QP-HODOR-2-TAW",
+      "model_parts": {
+        "code": "HODOR",
+        "version": 2,
+        "function": "A",
+        "comm": "T",
+        "color": "W",
+        "custom": "A"
+      },
+      "status": "active",
+      "name": {
+        "en": "Qingping Door/Window Contact Sensor",
+        "zh-Hans": "青萍门窗传感器"
+      },
+      "summary": {
+        "en": "A Thread-based door/window contact sensor with Matter support.",
+        "zh-Hans": "基于 Thread 并支持 Matter 的门窗开合传感器。"
+      },
+      "cover": "media/images/hodor-2/cover-normalized.png",
+      "sensors": [],
+      "json": "products/hodor-2.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "hodor-2",
+          "model": "QP-HODOR-2-TAW",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "slug": "hodor-1",
+      "code": "HODOR",
+      "code_name": "Hodor",
+      "version": 1,
+      "model": "CGH1",
+      "model_parts": {
+        "code": "HODOR",
+        "version": 1
+      },
+      "status": "discontinued",
+      "name": {
+        "en": "Qingping Door/Window Contact Sensor",
+        "zh-Hans": "青萍门窗传感器"
+      },
+      "summary": {
+        "en": "A Bluetooth contact sensor for doors and windows, connecting through a Bluetooth gateway to Mi Home or Qingping Home.",
+        "zh-Hans": "监测门窗开合状态的蓝牙传感器，通过蓝牙网关接入米家或青萍 Home。"
+      },
+      "cover": "media/images/hodor-1/cover.png",
+      "sensors": [],
+      "json": "products/hodor-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "hodor-1",
+          "model": "CGH1",
+          "status": "discontinued"
+        }
+      ]
+    },
+    {
+      "slug": "parrot-1",
+      "code": "PARROT",
+      "code_name": "Parrot",
+      "version": 1,
+      "model": "CGPR1T",
+      "model_parts": {
+        "code": "PARROT",
+        "version": 1
+      },
+      "status": "discontinued",
+      "name": {
+        "en": "Qingping Motion & Light Sensor",
+        "zh-Hans": "青萍人体感应光照传感器"
+      },
+      "summary": {
+        "en": "A motion and illuminance sensor, available in Bluetooth/Thread and Bluetooth-only versions.",
+        "zh-Hans": "监测人体移动与光照度的传感器，提供蓝牙 / Thread 与纯蓝牙两个版本。"
+      },
+      "cover": "media/images/parrot-1/cover.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        },
+        {
+          "type": "light",
+          "name": {
+            "en": "Light level",
+            "zh-Hans": "光照度"
+          }
+        }
+      ],
+      "json": "products/parrot-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "parrot-1",
+          "model": "CGPR1T",
+          "status": "discontinued"
+        }
+      ]
+    },
+    {
+      "slug": "chicken-1",
+      "code": "CHICKEN",
+      "code_name": "Chicken",
+      "version": 1,
+      "model": "CGC1",
+      "model_parts": {
+        "code": "CHICKEN",
+        "version": 1
+      },
+      "status": "discontinued",
+      "name": {
+        "en": "Qingping Bluetooth Clock",
+        "zh-Hans": "青萍蓝牙时钟"
+      },
+      "summary": {
+        "en": "A Bluetooth clock with temperature and humidity display, powered by a CR2430 button cell.",
+        "zh-Hans": "带温湿度显示的蓝牙时钟，使用 CR2430 纽扣电池。"
+      },
+      "cover": "media/images/chicken-1/cover-normalized.png",
+      "sensors": [
+        {
+          "type": "temperature",
+          "name": {
+            "en": "Temperature",
+            "zh-Hans": "温度"
+          }
+        },
+        {
+          "type": "humidity",
+          "name": {
+            "en": "Humidity",
+            "zh-Hans": "湿度"
+          }
+        }
+      ],
+      "json": "products/chicken-1.json",
+      "released_on": null,
+      "discontinued_on": null,
+      "variants": [
+        {
+          "slug": "chicken-1",
+          "model": "CGC1",
+          "status": "discontinued"
+        }
+      ]
     }
   ]
 }

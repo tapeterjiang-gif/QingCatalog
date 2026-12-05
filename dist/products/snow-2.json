@@ -1,0 +1,1680 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "snow-2",
+  "model": "CGS2",
+  "models": [
+    "CGS2"
+  ],
+  "model_parts": {
+    "code": "SNOW",
+    "version": 2
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Air Monitor 2",
+    "zh-Hans": "青萍空气检测仪 2"
+  },
+  "summary": {
+    "en": "A desktop air monitor that tracks PM2.5, PM10, CO2, eTVOC, noise, temperature and humidity.",
+    "zh-Hans": "同时监测 PM2.5、PM10、CO₂、eTVOC、噪声、温度与湿度的桌面空气检测仪。"
+  },
+  "description": {
+    "en": "A 74 × 85 × 104 mm body weighing 250 g, with a 4-inch 720 × 720 display, an 1800 mAh battery and USB-C charging. It measures -10 to 60 °C and 0 to 99 %RH, and tracks CO2, PM2.5/PM10, eTVOC and noise over Wi-Fi.",
+    "zh-Hans": "74 × 85 × 104 mm 机身，重 250 g，配备 4 英寸 720 × 720 屏幕、1800 mAh 锂电池与 USB-C 接口，支持 Wi-Fi 联网。测温范围 -10 ~ 60 °C，湿度 0 ~ 99 %RH，同时监测 CO₂、PM2.5/PM10、eTVOC 与噪声。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "104 × 85 × 74",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "250",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "4 英寸",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "display_resolution",
+      "group": "general",
+      "name": {
+        "en": "Display resolution",
+        "zh-Hans": "屏幕分辨率"
+      },
+      "value": "720 × 720",
+      "unit": "px",
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "5 V ⎓ 1 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "charging_port",
+      "group": "power",
+      "name": {
+        "en": "Charging port",
+        "zh-Hans": "充电接口"
+      },
+      "value": "USB-C",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_capacity",
+      "group": "power",
+      "name": {
+        "en": "Battery capacity",
+        "zh-Hans": "电池容量"
+      },
+      "value": "1800",
+      "unit": "mAh",
+      "data_type": "number"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "锂离子电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Wi-Fi",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "wifi",
+      "group": "general",
+      "name": {
+        "en": "Wi-Fi",
+        "zh-Hans": "无线网络"
+      },
+      "value": "IEEE 802.11a/b/g/n/ac/ax",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "米家",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色 / 黑色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "customization",
+      "group": "general",
+      "name": {
+        "en": "Customization",
+        "zh-Hans": "定制配置"
+      },
+      "value": "标准版",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "145 × 120 × 82",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "30",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "617 × 308 × 272",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "17",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -10.0,
+        "max": 60.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    },
+    {
+      "type": "co2",
+      "name": {
+        "en": "CO₂",
+        "zh-Hans": "二氧化碳"
+      },
+      "range": {
+        "min": 400.0,
+        "max": 9999.0
+      },
+      "unit": "ppm",
+      "accuracy": null
+    },
+    {
+      "type": "pm25",
+      "name": {
+        "en": "PM2.5",
+        "zh-Hans": "PM2.5"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "pm10",
+      "name": {
+        "en": "PM10",
+        "zh-Hans": "PM10"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 999.0
+      },
+      "unit": "µg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "etvoc",
+      "name": {
+        "en": "eTVOC",
+        "zh-Hans": "eTVOC"
+      },
+      "range": {
+        "min": 0.005,
+        "max": 9.999
+      },
+      "unit": "mg/m³",
+      "accuracy": null
+    },
+    {
+      "type": "noise",
+      "name": {
+        "en": "Noise",
+        "zh-Hans": "噪音"
+      },
+      "range": {
+        "min": 36.0,
+        "max": 95.0
+      },
+      "unit": "dB",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/snow-2/white/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 16,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2024-5083",
+      "issued_on": "2024-03-28",
+      "valid_until": "2029-03-27",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 24J119Y6N107; valid for five years",
+        "zh-Hans": "CMIIT ID：24J119Y6N107；有效期五年"
+      },
+      "path": "media/documents/snow-2/compliance/cn/srrc-certificate-2024-5083.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 17,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "深圳安博检测股份有限公司",
+      "reference_no": "18300RC30493001",
+      "issued_on": "2024-01-12",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011",
+        "zh-Hans": "GB/T 26572-2011"
+      },
+      "path": "media/documents/snow-2/compliance/cn/rohs-test-report-18300rc30493001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 18,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "深圳安博检测股份有限公司",
+      "reference_no": "18230SC30118701",
+      "issued_on": "2024-01-12",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Quality Inspection Report",
+        "zh-Hans": "GB 4943.1 质检报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2022 label rub, steady force, drop and strain relief tests",
+        "zh-Hans": "GB 4943.1-2022 标签擦拭、恒定力、跌落与应力消除"
+      },
+      "path": "media/documents/snow-2/compliance/cn/gb4943-test-report-18230sc30118701.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 1,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+      "reference_no": "AT18220WC302346",
+      "issued_on": "2024-01-24",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; covers Wi-Fi 2.4 GHz / 5.2 GHz / 5.8 GHz",
+        "zh-Hans": "指令 2014/53/EU；覆盖 Wi-Fi 2.4 GHz / 5.2 GHz / 5.8 GHz"
+      },
+      "path": "media/documents/snow-2/compliance/eu/ce-red-certificate-at18220wc302346.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 2,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "EN 301 489 EMC Test Report",
+            "zh-Hans": "EN 301 489 EMC 测试报告"
+          },
+          "note": {
+            "en": "ETSI EN 301 489-1 / -3 / -17",
+            "zh-Hans": "ETSI EN 301 489-1 / -3 / -17"
+          },
+          "path": "media/documents/snow-2/compliance/eu/ce-red-emc-report-en301489.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 3,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "EN 301 893 (5.2 GHz) Test Report",
+            "zh-Hans": "EN 301 893（5.2 GHz）测试报告"
+          },
+          "note": {
+            "en": "ETSI EN 301 893 V2.1.1",
+            "zh-Hans": "ETSI EN 301 893 V2.1.1"
+          },
+          "path": "media/documents/snow-2/compliance/eu/ce-red-radio-report-en301893-rlan52.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 4,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 440 (5.8 GHz) Test Report",
+            "zh-Hans": "EN 300 440（5.8 GHz）测试报告"
+          },
+          "note": {
+            "en": "ETSI EN 300 440 V2.2.1",
+            "zh-Hans": "ETSI EN 300 440 V2.2.1"
+          },
+          "path": "media/documents/snow-2/compliance/eu/ce-red-radio-report-en300440-rlan58.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 5,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 (Wi-Fi 2.4 GHz) Test Report",
+            "zh-Hans": "EN 300 328（Wi-Fi 2.4 GHz）测试报告"
+          },
+          "note": {
+            "en": "ETSI EN 300 328 V2.2.2",
+            "zh-Hans": "ETSI EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/snow-2/compliance/eu/ce-red-radio-report-en300328-wlan.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 6,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "EN IEC 62311 Health Assessment Report",
+            "zh-Hans": "EN IEC 62311 健康评估报告"
+          },
+          "note": {
+            "en": "EN IEC 62311:2020",
+            "zh-Hans": "EN IEC 62311:2020"
+          },
+          "path": "media/documents/snow-2/compliance/eu/ce-red-health-report-en62311.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 7,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "RF Test Setup Photographs",
+            "zh-Hans": "射频测试布置照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/eu/ce-red-test-setup-photo-rf.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 8,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "EMC Test Setup Photographs",
+            "zh-Hans": "EMC 测试布置照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/eu/ce-red-test-setup-photo-emc.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 9,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "External Photographs",
+            "zh-Hans": "外观照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/eu/ce-red-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 10,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "Internal Photographs",
+            "zh-Hans": "内部照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/eu/ce-red-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 11,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "RLAN Appendix Data",
+            "zh-Hans": "RLAN 测试数据附录"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/eu/ce-red-rlan-appendix-data.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 12,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "AT18220WC302346",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "WLAN Appendix Data",
+            "zh-Hans": "WLAN 测试数据附录"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/eu/ce-red-wlan-appendix-data.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+      "reference_no": "AT18300RC304929",
+      "issued_on": "2024-01-12",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 认证证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and 2015/863/EU",
+        "zh-Hans": "指令 2011/65/EU 与 2015/863/EU"
+      },
+      "path": "media/documents/snow-2/compliance/eu/rohs-certificate-at18300rc304929.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 14,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "18300RC30492901",
+          "issued_on": "2024-01-12",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 检测报告"
+          },
+          "note": {
+            "en": "IEC 62321 series methods",
+            "zh-Hans": "IEC 62321 系列方法"
+          },
+          "path": "media/documents/snow-2/compliance/eu/rohs-test-report-18300rc30492901.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+      "reference_no": "18270BC30344601",
+      "issued_on": "2024-01-16",
+      "valid_until": null,
+      "title": {
+        "en": "IEC 62133-2 Battery Safety Report",
+        "zh-Hans": "IEC 62133-2 电池安全报告"
+      },
+      "note": {
+        "en": "Battery model GSP984038",
+        "zh-Hans": "电池型号 GSP984038"
+      },
+      "path": "media/documents/snow-2/compliance/eu/battery-iec62133-report-18270bc30344601.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 19,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "MiCOM Labs",
+      "reference_no": "2AQ3F-CGS2",
+      "issued_on": "2024-01-23",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Part 15C Certification",
+        "zh-Hans": "FCC Part 15C 认证"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGS2; 2412–2462 MHz",
+        "zh-Hans": "FCC ID：2AQ3F-CGS2；频段 2412–2462 MHz"
+      },
+      "path": "media/documents/snow-2/compliance/na/fcc-part15c-grant.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 20,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Part 15C Wi-Fi Test Report",
+            "zh-Hans": "FCC Part 15C Wi-Fi 测试报告"
+          },
+          "note": {
+            "en": "47 CFR Part 15.247",
+            "zh-Hans": "47 CFR Part 15.247"
+          },
+          "path": "media/documents/snow-2/compliance/na/fcc-part15c-wlan-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 21,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Wi-Fi Appendix Data",
+            "zh-Hans": "FCC Wi-Fi 测试数据附录"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/na/fcc-part15c-wlan-appendix-data.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "MiCOM Labs",
+      "reference_no": "2AQ3F-CGS2",
+      "issued_on": "2024-01-23",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Part 15E Certification",
+        "zh-Hans": "FCC Part 15E 认证"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGS2; 5180–5240 / 5745–5825 MHz",
+        "zh-Hans": "FCC ID：2AQ3F-CGS2；频段 5180–5240 / 5745–5825 MHz"
+      },
+      "path": "media/documents/snow-2/compliance/na/fcc-part15e-grant.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 23,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Part 15E Test Report",
+            "zh-Hans": "FCC Part 15E 测试报告"
+          },
+          "note": {
+            "en": "47 CFR Part 15E",
+            "zh-Hans": "47 CFR Part 15E"
+          },
+          "path": "media/documents/snow-2/compliance/na/fcc-part15e-rlan-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 24,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC RLAN Appendix Data",
+            "zh-Hans": "FCC RLAN 测试数据附录"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/na/fcc-part15e-rlan-appendix-data.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 25,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC RF Test Setup Photographs",
+            "zh-Hans": "FCC 射频测试布置照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/na/fcc-test-setup-photo-rf.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 26,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC External Photographs",
+            "zh-Hans": "FCC 外观照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/na/fcc-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 27,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "MiCOM Labs",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-23",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Internal Photographs",
+            "zh-Hans": "FCC 内部照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/na/fcc-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Linkwld LLC",
+      "reference_no": "2AQ3F-CGS2",
+      "issued_on": "2024-01-09",
+      "valid_until": null,
+      "title": {
+        "en": "U.S. Agent Designation",
+        "zh-Hans": "美国代理人授权信"
+      },
+      "note": {
+        "en": "U.S. agent: Linkwld LLC; FRN 0033625682",
+        "zh-Hans": "美国代理人：Linkwld LLC；FRN 0033625682"
+      },
+      "path": "media/documents/snow-2/compliance/na/us-agent-letter.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 29,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Linkwld LLC",
+          "reference_no": "2AQ3F-CGS2",
+          "issued_on": "2024-01-09",
+          "valid_until": null,
+          "title": {
+            "en": "U.S. Agent Supplemental Agreement",
+            "zh-Hans": "美国代理人补充协议"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/na/us-agent-agreement.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "MiCOM Labs",
+      "reference_no": "R210-227840",
+      "issued_on": "2024-01-24",
+      "valid_until": null,
+      "title": {
+        "en": "TELEC Certification",
+        "zh-Hans": "TELEC 认证"
+      },
+      "note": {
+        "en": "Certification body: MiCOM Labs (RCB 210)",
+        "zh-Hans": "认证机构 MiCOM Labs（RCB 210）"
+      },
+      "path": "media/documents/snow-2/compliance/jp/telec-certificate-r210-227840.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 31,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC 2.4 GHz Wi-Fi Test Report",
+            "zh-Hans": "TELEC 2.4 GHz Wi-Fi 测试报告"
+          },
+          "note": {
+            "en": "Article 2 paragraph 1 item (19)",
+            "zh-Hans": "Article 2 paragraph 1 item (19)"
+          },
+          "path": "media/documents/snow-2/compliance/jp/telec-report-19-wifi24.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 32,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC 5.2 GHz Wi-Fi Test Report",
+            "zh-Hans": "TELEC 5.2 GHz Wi-Fi 测试报告"
+          },
+          "note": {
+            "en": "Article 2 paragraph 1 item (19)-3",
+            "zh-Hans": "Article 2 paragraph 1 item (19)-3"
+          },
+          "path": "media/documents/snow-2/compliance/jp/telec-report-19-3-wifi52.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 33,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC WLAN Appendix Data",
+            "zh-Hans": "TELEC WLAN 测试数据附录"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/telec-wlan-appendix-data.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 34,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC RLAN Appendix Data",
+            "zh-Hans": "TELEC RLAN 测试数据附录"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/telec-rlan-appendix-data.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 35,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC RLAN Appendix Data (2)",
+            "zh-Hans": "TELEC RLAN 测试数据附录（二）"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/telec-rlan-appendix-data-2.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 36,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC Test Setup Photographs",
+            "zh-Hans": "TELEC 测试布置照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/telec-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 37,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC External Photographs",
+            "zh-Hans": "TELEC 外观照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/telec-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 38,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "MiCOM Labs",
+          "reference_no": "R210-227840",
+          "issued_on": "2024-01-24",
+          "valid_until": null,
+          "title": {
+            "en": "TELEC Internal Photographs",
+            "zh-Hans": "TELEC 内部照片"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/telec-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+      "reference_no": "AT18270BC303447",
+      "issued_on": "2024-01-12",
+      "valid_until": null,
+      "title": {
+        "en": "PSE Verification of Conformance",
+        "zh-Hans": "PSE 电池符合性证明"
+      },
+      "note": {
+        "en": "Battery model GSP984038; JIS C 62133-2:2020",
+        "zh-Hans": "电池型号 GSP984038；JIS C 62133-2:2020"
+      },
+      "path": "media/documents/snow-2/compliance/jp/pse-battery-certificate-at18270bc303447.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 40,
+          "category": "certification",
+          "market": "JP",
+          "issuer": "Shenzhen Anbotek Compliance Laboratory Limited",
+          "reference_no": "18270BC30344701",
+          "issued_on": "2024-01-12",
+          "valid_until": null,
+          "title": {
+            "en": "PSE 62133 Battery Test Report",
+            "zh-Hans": "PSE 62133 电池测试报告"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/jp/pse62133-report-18270bc30344701.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "上海释格检测技术有限公司",
+      "reference_no": "SGC260202001001",
+      "issued_on": "2026-02-03",
+      "valid_until": null,
+      "title": {
+        "en": "Temperature & Humidity Calibration Certificate",
+        "zh-Hans": "温湿度校准证书"
+      },
+      "note": {
+        "en": "Instrument model CGS2",
+        "zh-Hans": "仪器型号 CGS2"
+      },
+      "path": "media/documents/snow-2/compliance/calibration/temp-humidity-calibration-sgc260202001001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 42,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "深圳市计量质量检测研究院",
+      "reference_no": "JL2620779611",
+      "issued_on": "2026-02-10",
+      "valid_until": null,
+      "title": {
+        "en": "PM2.5 Calibration Certificate",
+        "zh-Hans": "PM2.5 校准证书"
+      },
+      "note": {
+        "en": "Serial No. P945800678; JJF 1659-2017",
+        "zh-Hans": "仪器编号 P945800678；JJF 1659-2017"
+      },
+      "path": "media/documents/snow-2/compliance/calibration/pm25-calibration-jl2620779611.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 43,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "深圳市计量质量检测研究院",
+      "reference_no": "JL2620779621",
+      "issued_on": "2026-01-27",
+      "valid_until": null,
+      "title": {
+        "en": "CO2 Calibration Certificate",
+        "zh-Hans": "CO₂ 校准证书"
+      },
+      "note": {
+        "en": "Serial No. MSNS2D400E509255; JJG 635-2011",
+        "zh-Hans": "仪器编号 MSNS2D400E509255；JJG 635-2011"
+      },
+      "path": "media/documents/snow-2/compliance/calibration/co2-calibration-jl2620779621.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 44,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "PEKGZ202511300824GA920001",
+      "issued_on": "2026-01-01",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "航空运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Lithium battery UN3481; valid until 2026-12-31",
+        "zh-Hans": "内置锂电池 UN3481；有效期至 2026-12-31"
+      },
+      "path": "media/documents/snow-2/compliance/transport/air-transport-report-pekgz202511300824ga920001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 45,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "SEKGZ202511302087GA760001",
+      "issued_on": "2026-01-01",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Sea Transport Identification and Classification Report",
+        "zh-Hans": "海运运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Not subject to these Regulations; valid until 2026-12-31",
+        "zh-Hans": "非限制性货物；有效期至 2026-12-31"
+      },
+      "path": "media/documents/snow-2/compliance/transport/sea-transport-report-sekgz202511302087ga760001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 46,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "深圳诚测检测技术有限公司",
+      "reference_no": "CCJC2516735R01",
+      "issued_on": "2025-11-03",
+      "valid_until": null,
+      "title": {
+        "en": "UN38.3 Test Report",
+        "zh-Hans": "UN38.3 测试报告"
+      },
+      "note": {
+        "en": "Battery model 104038; 3.7 V 1800 mAh",
+        "zh-Hans": "电池型号 104038；3.7 V 1800 mAh"
+      },
+      "path": "media/documents/snow-2/compliance/transport/un38-3-report-ccjc2516735r01.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 47,
+          "category": "transport",
+          "market": "GLOBAL",
+          "issuer": "深圳诚测检测技术有限公司",
+          "reference_no": "CCJC2516735S1",
+          "issued_on": "2025-11-03",
+          "valid_until": null,
+          "title": {
+            "en": "UN38.3 Test Summary",
+            "zh-Hans": "UN38.3 测试概要"
+          },
+          "note": {},
+          "path": "media/documents/snow-2/compliance/transport/un38-3-summary-ccjc2516735s1.docx",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "深圳诚测检测技术有限公司",
+      "reference_no": "CCJC2516735R02",
+      "issued_on": "2025-11-03",
+      "valid_until": null,
+      "title": {
+        "en": "MSDS Report",
+        "zh-Hans": "MSDS 报告"
+      },
+      "note": {
+        "en": "Effective 2026-01-01; battery model 104038",
+        "zh-Hans": "生效日期 2026-01-01；电池型号 104038"
+      },
+      "path": "media/documents/snow-2/compliance/transport/msds-ccjc2516735r02.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 49,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "深圳诚测检测技术有限公司",
+      "reference_no": "CCJC2516735R03",
+      "issued_on": "2025-11-03",
+      "valid_until": null,
+      "title": {
+        "en": "Stacking Test Report",
+        "zh-Hans": "堆码测试报告"
+      },
+      "note": {
+        "en": "Battery model 104038; package stacking test",
+        "zh-Hans": "电池型号 104038；包装堆码测试"
+      },
+      "path": "media/documents/snow-2/compliance/transport/stacking-test-ccjc2516735r03.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "snow-2-formaldehyde-etvoc",
+      "question": {
+        "zh-Hans": "能不能检测甲醛？eTVOC 是否等于甲醛？"
+      },
+      "answer": {
+        "zh-Hans": "不能检测甲醛！本产品可以检测 eTVOC，也就是总挥发性有机物，包含上千种化合物。室内人员增多，或进行烹饪、进餐、清洁、化妆等活动时，eTVOC 读数可能升高，通常会在相关活动结束或通风后回落。当检测仪附近有未密封的含有酒精的物质时，eTVOC 读数也会显著升高。室内 VOC 还可能来自煤或天然气、烟草等的燃烧产物，以及建筑和装饰、家具、家用电器使用的材料。部分 VOC 对人体有害，开窗通风或打开新风换气设备可有效降低室内 eTVOC。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-co2-meaning",
+      "question": {
+        "zh-Hans": "测量二氧化碳的意义是什么？"
+      },
+      "answer": {
+        "zh-Hans": "室内二氧化碳主要来自人的呼吸。当室内二氧化碳高于 1000 ppm 时，有些人可能会出现困倦的感觉。当高于 2000 ppm 时，有些人可能会出现恶心和头疼的症状。当高于 5000 ppm 时，请避免在该环境下停留超过 8 小时。开窗通风或打开新风换气设备可有效降低室内二氧化碳浓度。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-accuracy",
+      "question": {
+        "zh-Hans": "测量精度是多少？"
+      },
+      "answer": {
+        "zh-Hans": "温度：±0.8℃（需要注意的是，测试时需要将设备开机并放在无风的环境下静置 30 分钟。）\n湿度：±8%（需要注意的是，测试时需要将设备开机放在无风的环境下静置 30 分钟。）\nPM2.5：\n- 0~100 µg/㎥：±10 µg/㎥\n- 101~500 µg/㎥：±10%\n- 501~999 µg/㎥：±15%\n（需要注意的是，激光式 PM2.5 传感器易受超声波式加湿器的影响，测试时建议关闭加湿器。）\nPM10：±20%\neTVOC：不承诺准确性\n二氧化碳：±15%（需要注意的是，空气中的二氧化碳分布并不均匀，需要较为专业的环境来测试准确性。）\n噪音：±2 dB"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-humidifier-pm25",
+      "question": {
+        "zh-Hans": "为什么开启加湿器后 PM2.5 读数会爆表？"
+      },
+      "answer": {
+        "zh-Hans": "超声波式加湿器工作时喷出的部分水珠的体积与 PM2.5 颗粒近似，常会导致激光式 PM2.5 传感器读数急剧升高。（工作时喷出白色水雾的通常是超声波式加湿器，建议选用湿膜蒸发式加湿器。）"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-etvoc-definition",
+      "question": {
+        "zh-Hans": "什么是 eTVOC？"
+      },
+      "answer": {
+        "zh-Hans": "TVOC 即总挥发性有机物，包含上千种化合物，可能有刺激性气味，其中部分有机物对人体有害。室内人员增多时，或进行烹饪、进餐、清洁、化妆等活动时，TVOC 浓度可能大幅升高，通常会在相关活动结束或通风后回落。室内的 TVOC 还可能来自煤或天然气、烟草等的燃烧产物，以及建筑和装饰、家具、家用电器使用的材料。\n本产品采用的 TVOC 传感器会自动根据过去一段时间的读数水平自动调整测量基线，故本产品显示的是 eTVOC（即「TVOC 等效值」），并非准确的 TVOC 绝对读数，仅供用户观察环境 TVOC 浓度的相对变化趋势。\n当检测仪附近有未密封的含有酒精的物质时，eTVOC 读数会显著升高。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-etvoc-init",
+      "question": {
+        "zh-Hans": "eTVOC 开机后初始化需要多久？"
+      },
+      "answer": {
+        "zh-Hans": "50 秒。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-etvoc-threshold",
+      "question": {
+        "zh-Hans": "eTVOC 检测数值为多少代表空气质量合格？"
+      },
+      "answer": {
+        "zh-Hans": "eTVOC，也就是总挥发性有机物，包含上千种化合物，其中部分化合物对人体有害，部分则没有。室内人员增多，或进行烹饪、进餐、清洁、化妆等活动时，eTVOC 读数可能升高，通常会在相关活动结束或通风后回落。当检测仪附近有未密封的含有酒精的物质时，eTVOC 读数也会显著升高。室内 VOC 还可能来自煤或天然气、烟草等的燃烧产物，以及建筑和装饰、家具、家用电器使用的材料。开窗通风或打开新风换气设备可有效降低室内 eTVOC。我们结合中国标准和德国标准，认为当浓度低于 1 mg/m³（毫克/立方米）时，比较适宜。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-etvoc-high",
+      "question": {
+        "zh-Hans": "eTVOC 浓度过高，是代表不适宜居住吗？"
+      },
+      "answer": {
+        "zh-Hans": "eTVOC，也就是总挥发性有机物，包含上千种化合物，其中部分化合物对人体有害，部分则没有。室内人员增多，或进行烹饪、进餐、清洁、化妆等活动时，eTVOC 读数可能升高，通常会在相关活动结束或通风后回落。当检测仪附近有未密封的含有酒精的物质时，eTVOC 读数也会显著升高。室内 VOC 还可能来自煤或天然气、烟草等的燃烧产物，以及建筑和装饰、家具、家用电器使用的材料。开窗通风或打开新风换气设备可有效降低室内 eTVOC。当浓度超过 3 mg/m³（毫克/立方米）时，请注意查找并移除挥发源，并避免在该环境下停留超过 1 个月。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-self-heating",
+      "question": {
+        "zh-Hans": "设备自身发热是否会影响温湿度测量准确性？"
+      },
+      "answer": {
+        "zh-Hans": "的确有影响，但青萍空气检测仪内置了完善的补偿算法来消除这种影响，设备实际显示的温湿度读数是准确的：1）除了屏幕背面条形槽中用于测量外部温湿度的传感器，设备内部还有一颗额外的温度传感器，用于推算机身内部温度对机身表面温度的影响；2）设备内置的算法会根据屏幕亮度、CPU 负载、电池充放电情况，对温度和湿度数值进行完整的补偿。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-humidity-compare",
+      "question": {
+        "zh-Hans": "和其他温湿度计测得的温湿度差异较大？"
+      },
+      "answer": {
+        "zh-Hans": "请将要做比较的温湿度检测设备一起放在完全无风的室内环境下、彼此相距 20 厘米，静置 30 分钟后再观察。不同房间的温湿度有差异是很常见的，另外，被空调或风扇直吹也会影响设备测量温湿度的准确性。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "snow-2-remote-view",
+      "question": {
+        "zh-Hans": "支持远程查看家里空气情况吗？"
+      },
+      "answer": {
+        "zh-Hans": "支持。您可以在手机上安装「青萍+」「青萍物联」或「米家」app，添加您购买的青萍空气检测仪，然后就可以远程查看了。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-mijia-automation",
+      "question": {
+        "zh-Hans": "支持和米家设备联动吗？"
+      },
+      "answer": {
+        "zh-Hans": "支持。添加青萍空气检测仪到米家 app 之后，您可以在米家 app 中创建自动化，让青萍空气检测仪和您的其他设备联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-screen-automation",
+      "question": {
+        "zh-Hans": "可以直接在屏幕上创建米家设备联动吗？"
+      },
+      "answer": {
+        "zh-Hans": "不支持。添加青萍空气检测仪到米家 app 之后，您可以在米家 app 中创建自动化，让青萍空气检测仪和您的其他设备联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-office-wifi",
+      "question": {
+        "zh-Hans": "为什么连不上有些办公室或公共区域的 Wi-Fi？"
+      },
+      "answer": {
+        "zh-Hans": "青萍空气检测仪不支持需要在网页上完成验证或在特殊的登录客户端里输入信息的 Wi-Fi。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-offline-use",
+      "question": {
+        "zh-Hans": "必须联网使用吗？"
+      },
+      "answer": {
+        "zh-Hans": "不是必须的，不联网也可以正常使用空气监测功能。不联网时，无法正常获取时间、城市天气情况。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-time-sync",
+      "question": {
+        "zh-Hans": "屏幕上面时间是自动校准吗？"
+      },
+      "answer": {
+        "zh-Hans": "如果青萍空气检测仪已联网，那么时间是自动校准的；如果未联网，则不是。另，可以在设备的设置中将时间设为手动调整，这样就关闭了自动校准。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-xiaoai-broadcast",
+      "question": {
+        "zh-Hans": "支持小爱播报温湿度数据或空气质量吗？"
+      },
+      "answer": {
+        "zh-Hans": "支持。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-history-data",
+      "question": {
+        "zh-Hans": "支持查看多久的历史数据？支持历史记录导出吗？"
+      },
+      "answer": {
+        "zh-Hans": "支持查看过去 24 小时里每 30 分钟的历史数据、过去 30 天里每天的最高读数和最低读数。添加到青萍+ app 后，支持最近 90 天的历史记录导出。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "snow-2-backlight",
+      "question": {
+        "zh-Hans": "有背光功能吗？"
+      },
+      "answer": {
+        "zh-Hans": "屏幕自带背光，和手机屏幕一样。可以手动关闭屏幕，或在设置中启用无操作一段时间后自动关闭屏幕。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "snow-2-alarm-benefit",
+      "question": {
+        "zh-Hans": "相比用手机当闹钟，独立闹钟的好处是什么？"
+      },
+      "answer": {
+        "zh-Hans": "用手机当闹钟，势必要将手机带到床边，手机里精彩的内容可能会导致您太晚入睡。无论是学生还是职场人士，使用独立闹钟对早睡都很有帮助。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "snow-2-alarm-set",
+      "question": {
+        "zh-Hans": "如何设置闹钟？"
+      },
+      "answer": {
+        "zh-Hans": "您可以直接操作设备设置闹钟，或者在 app 中添加设备后，您也可使用 app 添加或修改、删除闹钟。设置闹钟时，您可以选择是否重复、从周一到周日哪天重复，还可以选择是否打开「稍后提醒」（闹铃暂停后过 10 分钟再响）。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "snow-2-alarm-dismiss",
+      "question": {
+        "zh-Hans": "如何关闭闹钟？"
+      },
+      "answer": {
+        "zh-Hans": "当闹钟响铃时，对于未启用「稍后提醒」（暂停后过 10 分钟再响）的闹铃，您可以点击屏幕上的「停止」或者按一下检测仪顶部的按键，即可关闭闹钟；对于启用了「稍后提醒」（暂停后过 10 分钟再响）的闹铃，点击屏幕上的「稍后提醒」或者按一下检测仪顶部的按键可暂停响铃（10 分钟后仍会再响），点击屏幕上的「停止」可完全停止。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "snow-2-battery-life",
+      "question": {
+        "zh-Hans": "待机时间多久？"
+      },
+      "answer": {
+        "zh-Hans": "在未连接电源时，青萍空气检测仪会在剩余电量为 1% 时自动关机。从充满电到自动关机，青萍空气检测仪能待机约 4 小时。建议一直连接电源使用，青萍空气检测仪内置了类似笔记本电脑的电源管理功能，这样并不会损伤电池。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "snow-2-no-adapter",
+      "question": {
+        "zh-Hans": "为什么没有电源适配器？"
+      },
+      "answer": {
+        "zh-Hans": "青萍空气检测仪采用的传感器、屏幕、CPU、结构材料，在空气检测仪领域均属高品质，售价已相对较高，为减少用户支出，我们没有随包装附赠电源适配器，用户可使用随处可见的输出电压为 5V 的 USB-C 电源为它供电。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "snow-2-adapter-spec",
+      "question": {
+        "zh-Hans": "可以使用 5V⎓1A 以外的电源适配器吗？对检测仪有影响吗？"
+      },
+      "answer": {
+        "zh-Hans": "建议使用输出电压为 5V、输出电流 ≥1A 的电源适配器。输出电压不匹配时，设备无法工作，甚至会损伤设备。输出电流不足时，设备可能无法工作。输出电流超出 1A 则没有关系（没有任何影响）。"
+      },
+      "category": "power",
+      "category_name": {
+        "en": "Power & Battery",
+        "zh-Hans": "电源与续航"
+      }
+    },
+    {
+      "slug": "snow-2-coverage-area",
+      "question": {
+        "zh-Hans": "一台检测仪的有效检测面积是多少？"
+      },
+      "answer": {
+        "zh-Hans": "检测面积取决于房间内空气情况是否均匀。一般情况下，客厅和卧室的环境是比较均匀的，只要没放在空调或暖气旁边（这样温度和房间内其他区域差异较大）、没放在加湿器旁边（这样湿度和房间内其他区域差异较大）。如果房间空气情况不均匀，例如一侧有加湿器（湿度变高），另一侧则开了电暖气（湿度降低），则青萍空气检测仪无法准确反映房间的温湿度情况。eTVOC、PM2.5、二氧化碳也是类似的，例如一侧有人在抽烟，另一侧开了强力的净化器，那么 PM2.5 就不均匀。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "snow-2-lifespan",
+      "question": {
+        "zh-Hans": "机器的使用寿命是多久？"
+      },
+      "answer": {
+        "zh-Hans": "我们承诺 1 年保修。在常见居室环境下，本产品可以使用 3 年以上，但这个寿命并不是保修承诺，只是一种估算。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "snow-2-long-term-accuracy",
+      "question": {
+        "zh-Hans": "使用时间久了，可以一直保证检测的精确度吗？"
+      },
+      "answer": {
+        "zh-Hans": "我们承诺 1 年保修。在常见居室环境下，本产品可以使用 3 年以上，通常 3 年内不会出现精确度降低的问题，但这并不是保修承诺，只是一种估算。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "snow-2-dust",
+      "question": {
+        "zh-Hans": "使用时间久了，里面堆积灰尘会影响测量精度吗？"
+      },
+      "answer": {
+        "zh-Hans": "请不要在灰尘较为严重的环境下使用。我们承诺 1 年保修。在常见居室环境下，本产品可以使用 3 年以上，通常 3 年内不会出现精确度降低的问题，但这并不是保修承诺，只是一种估算。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    }
+  ]
+}

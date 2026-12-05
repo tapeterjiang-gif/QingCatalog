@@ -1,0 +1,835 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "pheasant-co2-1",
+  "model": "CGP22C",
+  "models": [
+    "CGP22C",
+    "CGP22CN",
+    "CGP22CC",
+    "CGP22CL",
+    "CGP22CLH"
+  ],
+  "model_parts": {
+    "code": "PHE",
+    "version": 1,
+    "function": "C"
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping CO₂ & Temp & RH Monitor",
+    "zh-Hans": "青萍二氧化碳温湿度计"
+  },
+  "summary": {
+    "en": "A desktop monitor for CO₂, temperature and humidity, with Wi-Fi, NB-IoT, 4G and LoRa connectivity.",
+    "zh-Hans": "监测二氧化碳、温度与相对湿度的桌面监测仪，支持 Wi-Fi、NB-IoT、4G 与 LoRa 联网。"
+  },
+  "description": {
+    "en": "An NDIR CO₂ sensor with an on-screen color indicator, alongside temperature and humidity readings. A 2600 mAh battery, USB-C charging, and Wi-Fi, NB-IoT, 4G or LoRa connectivity via the Qingping IoT app.",
+    "zh-Hans": "采用 NDIR 二氧化碳传感器，屏幕以颜色提示 CO₂ 水平，同时显示温度与相对湿度。内置 2600 mAh 锂电池，配备 USB-C 接口，支持 Wi-Fi、NB-IoT、4G 与 LoRa 联网，可通过青萍 IoT App 查看数据。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "78 × 78 × 30",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "129",
+      "unit": "g",
+      "data_type": "number"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "61 × 49 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "power_input",
+      "group": "power",
+      "name": {
+        "en": "Power input",
+        "zh-Hans": "电源输入"
+      },
+      "value": "5 V ⎓ 1 A",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "charging_port",
+      "group": "power",
+      "name": {
+        "en": "Charging port",
+        "zh-Hans": "充电接口"
+      },
+      "value": "USB-C",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_capacity",
+      "group": "power",
+      "name": {
+        "en": "Battery capacity",
+        "zh-Hans": "电池容量"
+      },
+      "value": "2600",
+      "unit": "mAh",
+      "data_type": "number"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "锂离子电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Wi-Fi",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGP22C",
+          "value": "Wi-Fi"
+        },
+        {
+          "model": "CGP22CN",
+          "value": "NB-IoT"
+        },
+        {
+          "model": "CGP22CC",
+          "value": "4G"
+        },
+        {
+          "model": "CGP22CL",
+          "value": "LoRa 低频段"
+        },
+        {
+          "model": "CGP22CLH",
+          "value": "LoRa 高频段"
+        }
+      ]
+    },
+    {
+      "key": "bluetooth",
+      "group": "general",
+      "name": {
+        "en": "Bluetooth",
+        "zh-Hans": "蓝牙"
+      },
+      "value": "5.0",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "125 × 118.5 × 37",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "60",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "392 × 390 × 266",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "14.5",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": -20.0,
+        "max": 50.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "unit": "%RH",
+      "accuracy": null
+    },
+    {
+      "type": "co2",
+      "name": {
+        "en": "CO₂",
+        "zh-Hans": "二氧化碳"
+      },
+      "range": {
+        "min": 400.0,
+        "max": 9999.0
+      },
+      "unit": "ppm",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/pheasant-co2-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 191,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP22090097C",
+      "issued_on": "2022-11-11",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; Wi-Fi and Bluetooth",
+        "zh-Hans": "指令 2014/53/EU；Wi-Fi 与蓝牙"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-certificate-ssp22090097c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 192,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP22090097-3E",
+          "issued_on": "2022-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "CE EMC Test Report",
+            "zh-Hans": "CE EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 / -3",
+            "zh-Hans": "EN 301 489-1 / -3"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-emc-report-ssp22090097-3e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 193,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP22090097-2W",
+          "issued_on": "2022-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report (Wi-Fi)",
+            "zh-Hans": "EN 300 328 射频测试报告（Wi-Fi）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-rf-wifi-report-ssp22090097-2w.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 194,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP22090097-1W",
+          "issued_on": "2022-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report (Bluetooth)",
+            "zh-Hans": "EN 300 328 射频测试报告（蓝牙）"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-rf-ble-report-ssp22090097-1w.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 195,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP22090097-4R",
+          "issued_on": "2022-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "EN 50663 EMF Test Report",
+            "zh-Hans": "EN 50663 EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50663:2017",
+            "zh-Hans": "EN 50663:2017"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-emf-en50663-report-ssp22090097-4r.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 196,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP22090097-5R",
+          "issued_on": "2022-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "EN 50385 EMF Test Report",
+            "zh-Hans": "EN 50385 EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50385:2017",
+            "zh-Hans": "EN 50385:2017"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-emf-en50385-report-ssp22090097-5r.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 197,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "DSP22090591-1",
+          "issued_on": "2022-11-11",
+          "valid_until": null,
+          "title": {
+            "en": "EN 62368-1 Safety Test Report",
+            "zh-Hans": "EN 62368-1 安全测试报告"
+          },
+          "note": {
+            "en": "EN 62368-1:2020+A11:2020",
+            "zh-Hans": "EN 62368-1:2020+A11:2020"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/ce-red-safety-report-dsp22090591-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS22006392",
+      "issued_on": "2022-10-10",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 认证证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and 2015/863/EU",
+        "zh-Hans": "指令 2011/65/EU 与 2015/863/EU"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/eu/rohs-certificate-zks22006392.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 199,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "DSP22090590-1",
+          "issued_on": "2022-10-10",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 测试报告"
+          },
+          "note": {
+            "en": "IEC 62321 series methods",
+            "zh-Hans": "IEC 62321 系列方法"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/eu/rohs-test-report-dsp22090590-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP26050052-1",
+      "issued_on": "2026-05-22",
+      "valid_until": null,
+      "title": {
+        "en": "IEC 62133-2 Battery Safety Report",
+        "zh-Hans": "IEC 62133-2 电池安全报告"
+      },
+      "note": {
+        "en": "Cell INR18650-2600mAh; 3.6 V 9.36 Wh",
+        "zh-Hans": "电芯 INR18650-2600mAh；3.6 V 9.36 Wh"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/eu/battery-iec62133-report-ssp26050052-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 201,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP22090098C",
+      "issued_on": "2022-11-11",
+      "valid_until": null,
+      "title": {
+        "en": "FCC SDoC Certificate of Conformity",
+        "zh-Hans": "FCC SDoC 符合性证书"
+      },
+      "note": {
+        "en": "FCC Part 15 Subpart B",
+        "zh-Hans": "FCC Part 15 Subpart B"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/na/fcc-sdoc-certificate-ssp22090098c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 202,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP22090098-1E",
+          "issued_on": "2022-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "FCC SDoC Test Report",
+            "zh-Hans": "FCC SDoC 测试报告"
+          },
+          "note": {
+            "en": "FCC Part 15 Subpart B",
+            "zh-Hans": "FCC Part 15 Subpart B"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/na/fcc-sdoc-test-report-ssp22090098-1e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 203,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Nemko North America, Inc.",
+          "reference_no": "2AC7Z-ESPWROOM02D",
+          "issued_on": "2017-11-13",
+          "valid_until": null,
+          "title": {
+            "en": "ESP-WROOM-02D FCC Module Certification",
+            "zh-Hans": "ESP-WROOM-02D FCC 模块认证"
+          },
+          "note": {
+            "en": "FCC ID: 2AC7Z-ESPWROOM02D; Wi-Fi module",
+            "zh-Hans": "FCC ID：2AC7Z-ESPWROOM02D；Wi-Fi 模块"
+          },
+          "path": "media/documents/pheasant-co2-1/compliance/na/fcc-module-grant-esp-wroom-02d.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "category": "certification",
+      "market": "JP",
+      "issuer": "Telefication B.V.",
+      "reference_no": "201-171000/00",
+      "issued_on": "2017-11-10",
+      "valid_until": null,
+      "title": {
+        "en": "TELEC Module Certification",
+        "zh-Hans": "TELEC 模块认证"
+      },
+      "note": {
+        "en": "Wi-Fi module ESP-WROOM-02D; certificate No. 201-171000/00",
+        "zh-Hans": "Wi-Fi 模块 ESP-WROOM-02D；证书编号 201-171000/00"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/jp/telec-module-certificate-201-171000.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 205,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "PEKSZ202601223892LYY360001",
+      "issued_on": "2026-01-28",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "航空运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Built-in Li-ion battery 18650 2600mAh; valid until 2026-12-31",
+        "zh-Hans": "内置锂离子电池 18650 2600mAh；有效期至 2026-12-31"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/transport/air-transport-report-peksz202601223892lyy360001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 206,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP2601235",
+      "issued_on": "2026-01-19",
+      "valid_until": null,
+      "title": {
+        "en": "Sea Transport Identification and Classification Report",
+        "zh-Hans": "海运运输条件鉴定报告"
+      },
+      "note": {
+        "en": "Built-in Li-ion battery 18650 2600mAh",
+        "zh-Hans": "内置锂离子电池 18650 2600mAh"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/transport/sea-transport-report-dsp2601235.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 207,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP25120471-2",
+      "issued_on": "2025-12-29",
+      "valid_until": null,
+      "title": {
+        "en": "UN38.3 Test Report",
+        "zh-Hans": "UN38.3 测试报告"
+      },
+      "note": {
+        "en": "18650 3.7 V 2600mAh 9.62Wh",
+        "zh-Hans": "18650 3.7 V 2600mAh 9.62Wh"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/transport/un38-3-report-ssp25120471-2.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 208,
+          "category": "transport",
+          "market": "GLOBAL",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "SSP25120471-3",
+          "issued_on": "2025-12-29",
+          "valid_until": null,
+          "title": {
+            "en": "UN38.3 Test Summary",
+            "zh-Hans": "UN38.3 试验概要"
+          },
+          "note": {},
+          "path": "media/documents/pheasant-co2-1/compliance/transport/un38-3-summary-ssp25120471-3.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP25120471-1",
+      "issued_on": "2026-01-19",
+      "valid_until": null,
+      "title": {
+        "en": "MSDS Report",
+        "zh-Hans": "MSDS 报告"
+      },
+      "note": {
+        "en": "Battery model 18650 2600mAh",
+        "zh-Hans": "电池型号 18650 2600mAh"
+      },
+      "path": "media/documents/pheasant-co2-1/compliance/transport/msds-ssp25120471-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "pheasant-co2-1-accuracy",
+      "question": {
+        "en": "What is the reading accuracy?",
+        "zh-Hans": "读数的精确度是多少？"
+      },
+      "answer": {
+        "en": "Temperature resolution is 0.1°C with a typical error of ±0.5°C (at -20–50°C). Humidity resolution is 0.1% with a typical error of ±5% (at 10%–90% RH). CO₂ resolution is 1 ppm with a typical error of ±15%. While charging and for 30 minutes after charging, the rising body temperature can reduce temperature and humidity accuracy.",
+        "zh-Hans": "温度的分度值是 0.1℃，典型误差是 ±0.5℃（在实际温度为 -20–50℃ 时）；湿度的分度值是 0.1%，典型误差是 ±5%（在实际湿度为 10%–90% 时）；二氧化碳的分度值是 1 ppm，典型误差是 ±15%。另外，在充电过程中及充电完成后 30 分钟内，由于充电导致机身温度上升，会造成温湿度准确度有所降低。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-measurement-interval",
+      "question": {
+        "en": "How often is data measured?",
+        "zh-Hans": "多久检测一次数据？"
+      },
+      "answer": {
+        "en": "Temperature and humidity are measured continuously. Because the CO₂ sensor uses more power, to extend battery life the device checks CO₂ every 30 minutes by default on battery power; this interval can be changed in the Qingping IoT app. When powered over USB, CO₂ monitoring switches to continuous automatically. On battery power, you can also short-press the button on top to take a CO₂ reading manually.",
+        "zh-Hans": "温湿度实时检测。由于 CO₂ 传感器功耗较高，为延长待机时间，在电池供电时，本产品默认每 30 分钟检测一次 CO₂，此间隔可在青萍物联 app 中修改；使用 USB 电源供电时，CO₂ 检测会自动切换为持续进行。使用电池供电时，您也可以短按产品顶部的按钮，手动检测一次 CO₂。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-first-inaccurate",
+      "question": {
+        "en": "The readings seem inaccurate right after I receive the product. What should I do?",
+        "zh-Hans": "刚拿到手，觉得读数不准怎么办？"
+      },
+      "answer": {
+        "en": "When the ambient temperature changes sharply (for example, when the parcel is brought indoors from outdoors), the monitor needs time to warm up or cool down to room temperature; let it stand for 20 minutes or more before checking the readings. Holding the product can affect temperature and humidity readings because of hand heat and sweat; avoid covering the sensor vents. In addition, while charging and for 30 minutes after charging, the rising body temperature can reduce temperature and humidity accuracy.",
+        "zh-Hans": "在所处环境的温度发生急剧变化时（例如刚由快递员从户外送到您家），青萍二氧化碳温湿度计需要一段时间来升高或降低到室内温度，请静置 20 分钟或更久之后再观察读数。将产品拿在手中时，手的温度及汗液会影响温湿度测量结果，请避免传感器通风口被手遮挡。另外，在充电过程中及充电完成后 30 分钟内，由于充电导致机身温度上升，会造成温湿度准确度有所降低。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-outdoor-install",
+      "question": {
+        "en": "Can it be installed outdoors?",
+        "zh-Hans": "可以安装在户外吗？"
+      },
+      "answer": {
+        "en": "The Qingping CO₂ & Temp & RH Monitor is not waterproof or dustproof, so outdoor installation is not recommended to avoid damage.",
+        "zh-Hans": "青萍二氧化碳温湿度计没有防水防尘功能，所以不建议安装在户外，以免损坏。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-always-online",
+      "question": {
+        "en": "Is it always connected to the internet?",
+        "zh-Hans": "是一直联网的吗？"
+      },
+      "answer": {
+        "en": "No. To save battery, the monitor connects periodically and reports once per hour by default. You can configure the reporting frequency, logging interval, threshold notifications and alarm sound conditions, and view history, in the Qingping IoT app or website. When powered over USB, Wi-Fi switches to an always-on connection automatically.",
+        "zh-Hans": "不是。为了节省电池电力，青萍二氧化碳温湿度计是定时联网的，默认联网上报频次为 1 小时一次。您可以通过青萍物联 app 或网站配置上报频次、数据记录间隔、超限通知和报警音条件，并查看历史数据。使用 USB 电源供电时，Wi-Fi 会自动切换为持续连接。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-signal-status",
+      "question": {
+        "en": "How can I check the signal strength or whether it is connected?",
+        "zh-Hans": "如何查看信号强度或是否已联网？"
+      },
+      "answer": {
+        "en": "When the network signal strength is not shown, press the button on top of the device to trigger a connection manually. The signal icon flashes while connecting; after a successful connection it stays solid for 10 seconds. If the connection fails, the icon flashes for a while and then turns off.",
+        "zh-Hans": "在青萍二氧化碳温湿度计未显示网络信号强度时，按下机身顶部按钮，可手动触发联网。联网过程中网络信号图标闪烁；联网成功后，网络信号图标会持续稳定显示 10 秒；如未成功联网，图标闪烁一段时间后会熄灭，不会持续稳定显示。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-mijia-support",
+      "question": {
+        "en": "Does it support Mi Home?",
+        "zh-Hans": "是否支持米家？"
+      },
+      "answer": {
+        "en": "No.",
+        "zh-Hans": "不支持。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-local-storage",
+      "question": {
+        "en": "How many records can the device store locally?",
+        "zh-Hans": "产品本地最多可存储多少条数据？"
+      },
+      "answer": {
+        "en": "Up to 2,880 sets of temperature, humidity and CO₂ data. At a logging interval of 15 minutes, that is up to 30 days of data. When storage is full, the oldest data is automatically overwritten by the newest data.",
+        "zh-Hans": "最多可存储 2880 组温湿度和二氧化碳数据。当数据记录粒度为每 15 分钟一次时，最多可存储 30 天的数据。存储已满时，最旧的数据会被最新的数据自动覆盖。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-mounting",
+      "question": {
+        "en": "Does it have a magnet or magnetic wall mount like the Qingping Bluetooth Thermometer/Hygrometer?",
+        "zh-Hans": "是否像青萍蓝牙温湿度计、米家蓝牙温湿度计那样带有磁铁或磁吸式墙贴？"
+      },
+      "answer": {
+        "en": "The Qingping CO₂ & Temp & RH Monitor does not have a magnet. To mount it on a wall, use the included wall sticker: attach the sticker to the wall and hang the monitor on it.",
+        "zh-Hans": "青萍二氧化碳温湿度计不带磁铁。如要固定在墙上，您可以使用随包装附赠的墙贴：将墙贴粘在墙上之后，将青萍二氧化碳温湿度计悬挂在墙贴上。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日第 8 日–15 日内，可免费享受换货或维修服务；自签收次日起 12 个月内，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "pheasant-co2-1-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00–22:00；电话客服：400-697-2778（周一至周日 9:00–18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "swift-1",
+  "model": "CGSW1SC",
+  "models": [
+    "CGSW1SC",
+    "CGSW1DC",
+    "CGSW1D"
+  ],
+  "model_parts": {
+    "code": "SWIFT",
+    "version": 1
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Wall-Switch Thermometer",
+    "zh-Hans": "青萍墙壁开关式温度计"
+  },
+  "summary": {
+    "en": "A thermometer that replaces a wall switch, with 4G connectivity and single- or double-key versions.",
+    "zh-Hans": "安装于墙壁开关位置的温度计，支持 4G 联网，提供单键与双键版本。"
+  },
+  "description": {
+    "en": "Replaces a wall switch and draws power directly from the wall box. Available with single or double keys, reporting data over 4G to the Qingping IoT platform.",
+    "zh-Hans": "可直接替换墙面开关安装，由墙内取电，提供单键与双键两种面板，通过 4G 联网上报数据至青萍 IoT 平台。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "86 × 86.8 × 38.5",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "4G",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "key_count",
+      "group": "general",
+      "name": {
+        "en": "Number of keys",
+        "zh-Hans": "按键数"
+      },
+      "value": "单键",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGSW1SC",
+          "value": "单键"
+        },
+        {
+          "model": "CGSW1DC",
+          "value": "双键"
+        },
+        {
+          "model": "CGSW1D",
+          "value": "单键"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "100 × 100 × 55",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "40",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "415 × 215 × 300",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "7.5",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/swift-1/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [],
+  "faqs": []
+}

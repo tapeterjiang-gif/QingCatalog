@@ -1,0 +1,954 @@
+{
+  "schema_version": 11,
+  "default_locale": "zh-Hans",
+  "slug": "goose-3",
+  "model": "CGG3T",
+  "models": [
+    "CGG3T",
+    "CGG3"
+  ],
+  "model_parts": {
+    "code": "GOOSE",
+    "version": 3
+  },
+  "status": "active",
+  "name": {
+    "en": "Qingping Temp & RH Monitor",
+    "zh-Hans": "青萍温湿度计"
+  },
+  "summary": {
+    "en": "Monitors temperature and relative humidity over Thread, powered by an AAA battery.",
+    "zh-Hans": "监测温度与相对湿度，采用 Thread 连接，使用 AAA 电池。"
+  },
+  "description": {
+    "en": "Basic product information has been registered. Detailed specifications and sensor data will be added later.",
+    "zh-Hans": "产品基础资料已建档，详细规格与传感器参数将在后续补充。"
+  },
+  "released_on": null,
+  "discontinued_on": null,
+  "specs": [
+    {
+      "key": "dimensions",
+      "group": "general",
+      "name": {
+        "en": "Dimensions",
+        "zh-Hans": "尺寸"
+      },
+      "value": "70 × 70 × 19",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "weight",
+      "group": "general",
+      "name": {
+        "en": "Weight",
+        "zh-Hans": "重量"
+      },
+      "value": "48",
+      "unit": "g",
+      "data_type": "number",
+      "note": "不含支架与电池"
+    },
+    {
+      "key": "screen_size",
+      "group": "general",
+      "name": {
+        "en": "Screen size",
+        "zh-Hans": "屏幕尺寸"
+      },
+      "value": "50 × 50 mm",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "battery_type",
+      "group": "power",
+      "name": {
+        "en": "Battery type",
+        "zh-Hans": "电池类型"
+      },
+      "value": "AAA 电池",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "connection",
+      "group": "general",
+      "name": {
+        "en": "Connection",
+        "zh-Hans": "连接方式"
+      },
+      "value": "Thread",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGG3T",
+          "value": "Thread"
+        },
+        {
+          "model": "CGG3",
+          "value": "蓝牙"
+        }
+      ]
+    },
+    {
+      "key": "platforms",
+      "group": "general",
+      "name": {
+        "en": "Supported platforms",
+        "zh-Hans": "支持平台"
+      },
+      "value": "Matter",
+      "unit": null,
+      "data_type": "text",
+      "model_values": [
+        {
+          "model": "CGG3T",
+          "value": "Matter"
+        },
+        {
+          "model": "CGG3",
+          "value": "米家"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "group": "general",
+      "name": {
+        "en": "Color",
+        "zh-Hans": "颜色"
+      },
+      "value": "白色",
+      "unit": null,
+      "data_type": "text"
+    },
+    {
+      "key": "package_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Package dimensions",
+        "zh-Hans": "包装尺寸"
+      },
+      "value": "153 × 90 × 23",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "units_per_carton",
+      "group": "logistics",
+      "name": {
+        "en": "Units per carton",
+        "zh-Hans": "每箱件数"
+      },
+      "value": "100",
+      "unit": "pcs",
+      "data_type": "number"
+    },
+    {
+      "key": "carton_dimensions",
+      "group": "logistics",
+      "name": {
+        "en": "Carton dimensions",
+        "zh-Hans": "物流箱尺寸"
+      },
+      "value": "605 × 338 × 210",
+      "unit": "mm",
+      "data_type": "text"
+    },
+    {
+      "key": "carton_weight",
+      "group": "logistics",
+      "name": {
+        "en": "Carton weight",
+        "zh-Hans": "每箱重量"
+      },
+      "value": "12.2",
+      "unit": "kg",
+      "data_type": "number"
+    }
+  ],
+  "sensors": [
+    {
+      "type": "temperature",
+      "name": {
+        "en": "Temperature",
+        "zh-Hans": "温度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 50.0
+      },
+      "unit": "°C",
+      "accuracy": null
+    },
+    {
+      "type": "humidity",
+      "name": {
+        "en": "Humidity",
+        "zh-Hans": "湿度"
+      },
+      "range": {
+        "min": 0.0,
+        "max": 99.9
+      },
+      "unit": "%RH",
+      "accuracy": null
+    }
+  ],
+  "assets": [
+    {
+      "type": "image",
+      "path": "media/images/goose-3/cover-normalized.png",
+      "mime": "image/png",
+      "title": {
+        "en": "Product image",
+        "zh-Hans": "产品图"
+      },
+      "available": true
+    }
+  ],
+  "documents": [],
+  "compliance": [
+    {
+      "id": 57,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "中华人民共和国工业和信息化部",
+      "reference_no": "2025-1163",
+      "issued_on": "2025-10-17",
+      "valid_until": "2030-10-16",
+      "title": {
+        "en": "Radio Transmission Equipment Type Approval Certificate",
+        "zh-Hans": "无线电发射设备型号核准证"
+      },
+      "note": {
+        "en": "CMIIT ID: 24J119Y6W205; valid for five years",
+        "zh-Hans": "CMIIT ID：24J119Y6W205；有效期五年"
+      },
+      "path": "media/documents/goose-3/compliance/cn/srrc-certificate-2025-1163.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 58,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "DSP24100517-1",
+      "issued_on": "2024-10-26",
+      "valid_until": null,
+      "title": {
+        "en": "China RoHS Test Report",
+        "zh-Hans": "中国 RoHS 检测报告"
+      },
+      "note": {
+        "en": "GB/T 26572-2011",
+        "zh-Hans": "GB/T 26572-2011"
+      },
+      "path": "media/documents/goose-3/compliance/cn/rohs-test-report-dsp24100517-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 59,
+      "category": "certification",
+      "market": "CN",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP24100202-1S",
+      "issued_on": "2024-11-12",
+      "valid_until": null,
+      "title": {
+        "en": "GB 4943.1 Quality Inspection Report",
+        "zh-Hans": "GB 4943.1 质检报告"
+      },
+      "note": {
+        "en": "GB 4943.1-2022; passed inspection",
+        "zh-Hans": "GB 4943.1-2022；检验结论合格"
+      },
+      "path": "media/documents/goose-3/compliance/cn/gb4943-test-report-ssp24100202-1s.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 50,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+      "reference_no": "SSP24100205C",
+      "issued_on": "2024-11-09",
+      "valid_until": null,
+      "title": {
+        "en": "CE-RED Certificate of Conformity",
+        "zh-Hans": "CE-RED 认证证书"
+      },
+      "note": {
+        "en": "Directive 2014/53/EU; Bluetooth 2.4 GHz",
+        "zh-Hans": "指令 2014/53/EU；覆盖蓝牙 2.4 GHz"
+      },
+      "path": "media/documents/goose-3/compliance/eu/ce-red-certificate-ssp24100205c.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 51,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100205-1E",
+          "issued_on": "2024-11-09",
+          "valid_until": null,
+          "title": {
+            "en": "EMC Test Report",
+            "zh-Hans": "EMC 测试报告"
+          },
+          "note": {
+            "en": "EN 301 489-1 / -17, EN 55032 / 55035",
+            "zh-Hans": "EN 301 489-1 / -17、EN 55032 / 55035"
+          },
+          "path": "media/documents/goose-3/compliance/eu/ce-red-emc-report-ssp24100205-1e.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 52,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100205-2R",
+          "issued_on": "2024-11-09",
+          "valid_until": null,
+          "title": {
+            "en": "EN 300 328 RF Test Report",
+            "zh-Hans": "EN 300 328 射频测试报告"
+          },
+          "note": {
+            "en": "EN 300 328 V2.2.2",
+            "zh-Hans": "EN 300 328 V2.2.2"
+          },
+          "path": "media/documents/goose-3/compliance/eu/ce-red-radio-report-ssp24100205-2r.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 53,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100205-3H",
+          "issued_on": "2024-11-09",
+          "valid_until": null,
+          "title": {
+            "en": "EN 50663 EMF Test Report",
+            "zh-Hans": "EN 50663 EMF 测试报告"
+          },
+          "note": {
+            "en": "EN 50663:2017",
+            "zh-Hans": "EN 50663:2017"
+          },
+          "path": "media/documents/goose-3/compliance/eu/ce-red-emf-report-ssp24100205-3h.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 54,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100204-1S",
+          "issued_on": "2024-10-25",
+          "valid_until": null,
+          "title": {
+            "en": "EN IEC 62368-1 Safety Test Report",
+            "zh-Hans": "EN IEC 62368-1 安全测试报告"
+          },
+          "note": {
+            "en": "EN IEC 62368-1:2020+A11:2020",
+            "zh-Hans": "EN IEC 62368-1:2020+A11:2020"
+          },
+          "path": "media/documents/goose-3/compliance/eu/ce-red-safety-report-ssp24100204-1s.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "category": "certification",
+      "market": "EU",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "ZKS24004437",
+      "issued_on": "2024-10-26",
+      "valid_until": null,
+      "title": {
+        "en": "EU RoHS Certificate of Conformity",
+        "zh-Hans": "EU RoHS 认证证书"
+      },
+      "note": {
+        "en": "Directives 2011/65/EU and 2015/863/EU",
+        "zh-Hans": "指令 2011/65/EU 与 2015/863/EU"
+      },
+      "path": "media/documents/goose-3/compliance/eu/rohs-certificate-zks24004437.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 56,
+          "category": "certification",
+          "market": "EU",
+          "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+          "reference_no": "DSP24100518-1",
+          "issued_on": "2024-10-26",
+          "valid_until": null,
+          "title": {
+            "en": "EU RoHS Test Report",
+            "zh-Hans": "EU RoHS 检测报告"
+          },
+          "note": {
+            "en": "IEC 62321 series methods",
+            "zh-Hans": "IEC 62321 系列方法"
+          },
+          "path": "media/documents/goose-3/compliance/eu/rohs-test-report-dsp24100518-1.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "category": "certification",
+      "market": "NA",
+      "issuer": "Timco Engineering, Inc.",
+      "reference_no": "2AQ3F-CGG3",
+      "issued_on": "2024-11-11",
+      "valid_until": null,
+      "title": {
+        "en": "FCC Part 15C Certification",
+        "zh-Hans": "FCC Part 15C 认证"
+      },
+      "note": {
+        "en": "FCC ID: 2AQ3F-CGG3; 2402–2480 MHz",
+        "zh-Hans": "FCC ID：2AQ3F-CGG3；频段 2402–2480 MHz"
+      },
+      "path": "media/documents/goose-3/compliance/na/fcc-part15c-grant.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": [
+        {
+          "id": 61,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100203-1E",
+          "issued_on": "2024-11-05",
+          "valid_until": null,
+          "title": {
+            "en": "FCC Part 15C BLE Test Report",
+            "zh-Hans": "FCC Part 15C BLE 测试报告"
+          },
+          "note": {
+            "en": "47 CFR Part 15.247",
+            "zh-Hans": "47 CFR Part 15.247"
+          },
+          "path": "media/documents/goose-3/compliance/na/fcc-part15c-ble-report.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 62,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100203-1E",
+          "issued_on": "2024-11-05",
+          "valid_until": null,
+          "title": {
+            "en": "External Photographs",
+            "zh-Hans": "外观照片"
+          },
+          "note": {},
+          "path": "media/documents/goose-3/compliance/na/fcc-photo-external.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 63,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100203-1E",
+          "issued_on": "2024-11-05",
+          "valid_until": null,
+          "title": {
+            "en": "Internal Photographs",
+            "zh-Hans": "内部照片"
+          },
+          "note": {},
+          "path": "media/documents/goose-3/compliance/na/fcc-photo-internal.pdf",
+          "mime": "application/pdf",
+          "available": true
+        },
+        {
+          "id": 64,
+          "category": "certification",
+          "market": "NA",
+          "issuer": "Shenzhen CCUT Quality Technology Co., Ltd.",
+          "reference_no": "SSP24100203-1E",
+          "issued_on": "2024-11-05",
+          "valid_until": null,
+          "title": {
+            "en": "Test Setup Photographs",
+            "zh-Hans": "测试布置照片"
+          },
+          "note": {},
+          "path": "media/documents/goose-3/compliance/na/fcc-test-setup-photo.pdf",
+          "mime": "application/pdf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "category": "calibration",
+      "market": "CN",
+      "issuer": "上海释格检测技术有限公司",
+      "reference_no": "SGC260119006002",
+      "issued_on": "2026-01-23",
+      "valid_until": null,
+      "title": {
+        "en": "Temperature & Humidity Calibration Certificate",
+        "zh-Hans": "温湿度校准证书"
+      },
+      "note": {
+        "en": "Instrument model CGG3",
+        "zh-Hans": "仪器型号 CGG3"
+      },
+      "path": "media/documents/goose-3/compliance/calibration/temp-humidity-calibration-sgc260119006002.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 66,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "PEKSZ202601161638LYY400001",
+      "issued_on": "2026-01-23",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Air Transport Identification and Classification Report",
+        "zh-Hans": "航空运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "AAA LR03 alkaline battery packed with CGG3; valid until 2026-12-31",
+        "zh-Hans": "AAA LR03 碱性电池随 CGG3 包装；有效期至 2026-12-31"
+      },
+      "path": "media/documents/goose-3/compliance/transport/air-transport-report-peksz202601161638lyy400001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 67,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "北京迪捷姆空运技术开发有限公司",
+      "reference_no": "SEKSZ202601169566LYY320001",
+      "issued_on": "2026-01-23",
+      "valid_until": "2026-12-31",
+      "title": {
+        "en": "Sea Transport Identification and Classification Report",
+        "zh-Hans": "海运运输危险性鉴别报告"
+      },
+      "note": {
+        "en": "Not subject to these Regulations; valid until 2026-12-31",
+        "zh-Hans": "非限制性货物；有效期至 2026-12-31"
+      },
+      "path": "media/documents/goose-3/compliance/transport/sea-transport-report-seksz202601169566lyy320001.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    },
+    {
+      "id": 68,
+      "category": "transport",
+      "market": "GLOBAL",
+      "issuer": "Dongguan ZRLK Testing Technology Co., Ltd.",
+      "reference_no": "SSP25120474-1",
+      "issued_on": "2026-01-15",
+      "valid_until": null,
+      "title": {
+        "en": "MSDS Report",
+        "zh-Hans": "MSDS 报告"
+      },
+      "note": {
+        "en": "Battery model AAA LR03 1.5 V",
+        "zh-Hans": "电池型号 AAA LR03 1.5 V"
+      },
+      "path": "media/documents/goose-3/compliance/transport/msds-ssp25120474-1.pdf",
+      "mime": "application/pdf",
+      "available": true,
+      "attachments": []
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "duck-goose-3-first-inaccurate",
+      "question": {
+        "en": "The readings seem inaccurate right after I receive the product. What should I do?",
+        "zh-Hans": "刚拿到手，觉得读数不准怎么办？"
+      },
+      "answer": {
+        "en": "When the ambient temperature changes sharply (for example, when the parcel is brought indoors from outdoors), the Qingping Temp & RH Monitor / Lite needs time to warm up or cool down to room temperature; let it stand for 30 minutes or more before checking the readings. Holding the monitor can affect temperature and humidity readings because of hand heat and sweat; avoid covering the sensor vents with your hand.",
+        "zh-Hans": "在所处环境的温度发生急剧变化时（例如刚由快递员从户外送到您家），青萍温湿度计 / Lite 需要一段时间来升高或降低到室内温度，请静置 30 分钟或更久之后再观察读数。手拿温湿度计的时候，手的温度及汗液会影响温湿度测量结果，请避免传感器通风口被手遮挡。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "duck-goose-3-accuracy",
+      "question": {
+        "en": "What is the temperature and humidity accuracy?",
+        "zh-Hans": "温湿度数据的精确度是多少？"
+      },
+      "answer": {
+        "en": "Temperature resolution is 0.1°C with a typical error of ±0.5°C (at 5–50°C). Humidity resolution is 0.1% with a typical error of ±5% (at 20%–80% RH).",
+        "zh-Hans": "温度的分度值是 0.1℃，典型误差是 ±0.5℃（在实际温度为 5–50℃ 时）；湿度的分度值是 0.1%，典型误差是 ±5%（在实际湿度为 20%–80% 时）。"
+      },
+      "category": "measurement",
+      "category_name": {
+        "en": "Measurement & Sensors",
+        "zh-Hans": "测量与传感器"
+      }
+    },
+    {
+      "slug": "duck-goose-3-bluetooth-purpose",
+      "question": {
+        "en": "What is the Bluetooth connection for?",
+        "zh-Hans": "蓝牙的意义是什么？"
+      },
+      "answer": {
+        "en": "You can connect over Bluetooth to the Qingping+ app to read the temperature and humidity history stored on the Qingping Temp & RH Monitor / Lite and export it. If you have a device that works as a Mi Home Bluetooth gateway (https://home.mi.com/baike/index.html#/label/ability/688967186000000001), you can also add the monitor to the Mi Home app and then view current temperature and humidity and history remotely, and create automations with other Mi Home devices.",
+        "zh-Hans": "您可通过蓝牙连接青萍+ 手机 app，读取青萍温湿度计 / Lite 本地保存的温湿度历史数据，并支持导出。如果您有支持米家蓝牙网关的设备（https://home.mi.com/baike/index.html#/label/ability/688967186000000001），还可以将青萍温湿度计 / Lite 添加到米家 app，之后通过米家 app 远程查看当前温湿度、历史数据，并创建与其他米家智能设备的联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-local-history",
+      "question": {
+        "en": "How do I read the 30 days of history stored on the device?",
+        "zh-Hans": "本地存储的 30 天历史数据如何读取？"
+      },
+      "answer": {
+        "en": "Connect to the Qingping+ app and open the monitor's detail page to view history. Tap the settings icon in the top-right corner to open the management page and export the history. The 30-day history has a 15-minute interval.",
+        "zh-Hans": "请连接青萍+ app，在 app 内的青萍温湿度计 / Lite 详情界面查看历史数据；点击该界面右上角的设置图标进入管理界面，可导出历史数据。30 天历史数据的颗粒度为每 15 分钟一次。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-mijia-history",
+      "question": {
+        "en": "Can the Mi Home app show history after I add the monitor?",
+        "zh-Hans": "添加到米家 app 后可以显示历史记录吗？"
+      },
+      "answer": {
+        "en": "If a Mi Home Bluetooth gateway is configured, the Mi Home app can show the monitor's history; the Mi Home app cannot read the history stored on the device itself. If you do not have a Bluetooth gateway but still need the stored history, use the Qingping+ app.",
+        "zh-Hans": "如已配置米家蓝牙网关设备，米家 app 中可以显示青萍温湿度计 / Lite 的历史记录；米家 app 无法读取设备机身存储的温湿度历史数据。如没有蓝牙网关但仍需读取机身存储的历史数据，请使用青萍+ app。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-global-use",
+      "question": {
+        "en": "Can it be used outside China?",
+        "zh-Hans": "在国外可以使用吗？"
+      },
+      "answer": {
+        "en": "The monitor can be used outside China. Short-press the button on the back to switch between Celsius and Fahrenheit. In the Mi Home app, only the mainland China server supports it; if you keep the region set to Mainland China it works normally, otherwise it does not. The Qingping+ app can be used abroad.",
+        "zh-Hans": "青萍温湿度计 / Lite 可以在国外使用。短按机身背面的按钮，可切换单位为摄氏度 ℃ 或华氏度 ℉。目前米家 app 只有大陆服务器支持，如果在国外依然将地区设置为「中国大陆」，就能正常使用，否则不能；青萍+ app 可在国外使用。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-gateway-data-lag",
+      "question": {
+        "en": "Why does the temperature and humidity on the app card differ from the detail page when a Bluetooth gateway is connected?",
+        "zh-Hans": "已连接蓝牙网关时，为何在 app 主界面的卡片上看到的温湿度和详情界面看到的不一样？"
+      },
+      "answer": {
+        "en": "When a gateway is connected, it uploads temperature and humidity data to the server every 10–15 minutes, and the app card shows data from the server. If the monitor is near your phone, the detail page shows data received directly from the monitor over Bluetooth, which is newer than the server data. This time difference can make the readings on the card and the detail page differ.",
+        "zh-Hans": "已连接网关时，网关会每隔 10～15 分钟自动向服务器上报一次温湿度数据，app 主界面显示的是从服务器获取的数据；如果温湿度计就在您手机旁边，查看产品详情界面时，该界面显示的是直接从温湿度计接收的温湿度数据，会比服务器数据更新。由于这个时间差，app 主界面卡片和详情界面上显示的读数有时会有差异。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-mijia-automation",
+      "question": {
+        "en": "How do I create automations with other Mi Home devices?",
+        "zh-Hans": "如何实现和其他米家智能设备的联动？"
+      },
+      "answer": {
+        "en": "Add the monitor to the Mi Home app. Make sure a Mi Home Bluetooth gateway (such as a Qingping Bluetooth Gateway, Xiaoai Smart Alarm Clock or a Mi Home smart camera: https://home.mi.com/baike/index.html#/label/ability/688967186000000001) is within Bluetooth range and added to the same Mi Home account, then create an automation in Mi Home.",
+        "zh-Hans": "请将青萍温湿度计 / Lite 添加到米家 app，并确保蓝牙传输范围内已有米家蓝牙网关设备（例如青萍蓝牙网关、小爱智能闹钟、米家小白智能摄像头等：https://home.mi.com/baike/index.html#/label/ability/688967186000000001），且已添加到同一米家 app 账号下，然后在米家 app 中创建智能联动。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-gateway-required",
+      "question": {
+        "en": "Is a Bluetooth gateway required?",
+        "zh-Hans": "必须使用蓝牙网关连接吗？"
+      },
+      "answer": {
+        "en": "No. Without a phone or gateway connection, you can read temperature and humidity directly from the screen. With a Bluetooth connection to your phone, you can view readings in the app within Bluetooth range (for example, 10 meters). With a Mi Home Bluetooth gateway, you can view readings remotely and, if you have Mi Home-compatible humidifiers or air conditioners, create automations to turn them on or off for better comfort.",
+        "zh-Hans": "不是必须的。在未连接手机或蓝牙网关时，您可通过青萍温湿度计 / Lite 的屏幕读取环境温湿度；如已连接手机蓝牙，在蓝牙传输范围内（例如 10 米）可通过手机 app 查看温湿度；如已配置米家蓝牙网关，则可以远程查看温湿度，如有支持米家的加湿器和空调，还可以设置联动开启或关闭，提高舒适度。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-gateway-products",
+      "question": {
+        "en": "Which products can act as a Mi Home Bluetooth gateway?",
+        "zh-Hans": "哪些产品具有米家蓝牙网关功能？"
+      },
+      "answer": {
+        "en": "We recommend the Qingping Bluetooth Gateway. Full list of Mi Home Bluetooth gateways: https://home.mi.com/baike/index.html#/label/ability/688967186000000001. The gateway must be in the same room as the monitor, with no significant obstructions, within 10 meters, and added to the same Mi Home account.",
+        "zh-Hans": "推荐青萍蓝牙网关。完整的米家蓝牙网关设备列表：https://home.mi.com/baike/index.html#/label/ability/688967186000000001。使用蓝牙网关时，网关需要与青萍温湿度计 / Lite 处于同一房间、之间没有明显的屏蔽障碍、相距不超过 10 米，并被添加到同一米家账号下。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-mijia-realtime",
+      "question": {
+        "en": "Are the readings in the Mi Home app real-time?",
+        "zh-Hans": "米家 app 内显示的读数是实时的吗？"
+      },
+      "answer": {
+        "en": "With a direct Bluetooth connection to your phone, the Mi Home plugin shows real-time readings. With a Xiaoai speaker or a multi-mode/hub gateway, the device updates immediately when temperature changes by more than 0.5°C or humidity by more than 1%, and otherwise every 10 minutes. With other Bluetooth gateways, data updates at most every 10 minutes.",
+        "zh-Hans": "通过手机蓝牙直连时，米家 app 插件显示的读数实时更新；使用小爱音箱和多模/中枢网关时，温度变化超过 0.5 度、湿度变化超过 1% 时，产品会立即更新数据，平时每 10 分钟更新 1 次数据；使用其他蓝牙网关时，最长 10 分钟更新 1 次数据。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-automation-timing",
+      "question": {
+        "en": "When an automation controls Mi Home devices, does it run immediately when the temperature or humidity reaches the set value?",
+        "zh-Hans": "联动控制米家智能设备时，温湿度到达设定数值会立即执行操作吗？"
+      },
+      "answer": {
+        "en": "When temperature or humidity reaches the specified trigger range, the automation may not run immediately. With a Qingping Bluetooth Gateway, Xiaoai speaker or multi-mode/hub gateway, the device updates immediately when temperature changes by more than 0.5°C or humidity by more than 1%, and otherwise every 10 minutes. With other Bluetooth gateways, data updates at most every 10 minutes. Mi Home also requires that the previous report did not meet the condition and the current report does.",
+        "zh-Hans": "当温度或湿度达到用户指定的触发范围时，联动可能不会立即执行。使用青萍蓝牙网关、小爱音箱或多模/中枢网关时，温度变化超过 0.5 度、湿度变化超过 1% 时，产品会立即更新数据，平时每 10 分钟更新 1 次；使用其他蓝牙网关时，最长 10 分钟更新 1 次。另外，米家的触发判定条件是：上一次上报未满足设置条件，本次上报满足触发条件。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-xiaoai",
+      "question": {
+        "en": "Does Xiaoai announce the temperature and humidity?",
+        "zh-Hans": "支持使用小爱播报温湿度数据吗？"
+      },
+      "answer": {
+        "en": "Yes.",
+        "zh-Hans": "支持。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-both-apps",
+      "question": {
+        "en": "Can it be added to both Mi Home and Qingping+?",
+        "zh-Hans": "既支持添加到米家 app，又可以添加到青萍+ app 吗？"
+      },
+      "answer": {
+        "en": "No, not at the same time. You can use either Mi Home or Qingping+.",
+        "zh-Hans": "不同时支持，只能使用米家或青萍+。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-account-lost",
+      "question": {
+        "en": "What should I do if the phone or account bound to the product is lost?",
+        "zh-Hans": "绑定的手机或账号丢失后，如何继续使用？"
+      },
+      "answer": {
+        "en": "If only the phone is lost, sign in to the same Mi Home/Qingping+ account on another phone to control the product directly. If the account cannot be recovered, add the device again with a new account; note that re-adding will erase previously set data.",
+        "zh-Hans": "如果只是手机丢失，其他手机登录同一个米家/青萍+ 账号，即可直接控制产品。如果账号无法找回，可使用新账号重新添加设备；重新添加会导致以前设置的数据丢失。"
+      },
+      "category": "connectivity",
+      "category_name": {
+        "en": "Connectivity & Smart Integration",
+        "zh-Hans": "联网与智能联动"
+      }
+    },
+    {
+      "slug": "duck-goose-3-difference",
+      "question": {
+        "en": "What is the difference between the Qingping Temp & RH Monitor and Lite?",
+        "zh-Hans": "青萍温湿度计 / Lite 有什么区别？"
+      },
+      "answer": {
+        "en": "The Lite has a segment LCD screen, while the standard monitor has a segment e-ink screen.",
+        "zh-Hans": "青萍温湿度计 Lite 的屏幕是段码 LCD 屏，青萍温湿度计是段码电子墨水屏。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "duck-goose-3-screen-refresh",
+      "question": {
+        "en": "How often does the screen refresh?",
+        "zh-Hans": "屏幕多久刷新一次数据？"
+      },
+      "answer": {
+        "en": "Every 2 seconds.",
+        "zh-Hans": "2 秒刷新一次。"
+      },
+      "category": "screen_alarm",
+      "category_name": {
+        "en": "Screen & Alarm",
+        "zh-Hans": "屏幕与闹钟"
+      }
+    },
+    {
+      "slug": "duck-goose-3-magnet",
+      "question": {
+        "en": "Can it attach to a refrigerator?",
+        "zh-Hans": "是否可以吸附在冰箱上？"
+      },
+      "answer": {
+        "en": "The monitor has a built-in magnet and can attach to steel surfaces such as refrigerator doors. Some refrigerator doors are not steel, so it cannot attach directly. For non-magnetic surfaces such as a normal wall, attach the included wall sticker first and then attach the monitor to it.",
+        "zh-Hans": "青萍温湿度计 / Lite 内置磁铁，可吸附在铁质物体表面，例如冰箱门上。部分冰箱门并非铁质，所以无法直接吸附；对于无法吸附的表面（例如普通墙面），可以先将墙贴粘贴在表面，再将青萍温湿度计 / Lite 吸附在墙贴上。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "duck-goose-3-bathroom",
+      "question": {
+        "en": "Can it be installed in a bathroom?",
+        "zh-Hans": "可以安装在卫生间吗？"
+      },
+      "answer": {
+        "en": "It can be installed in humid environments such as a bathroom, but avoid immersing it in water and keep water droplets or cleaning agents from entering the vents.",
+        "zh-Hans": "可以安装在卫生间等空气潮湿的环境，但应避免浸入水中，并避免水珠或清洁剂滴入青萍温湿度计 / Lite 的通风孔。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "duck-goose-3-portable",
+      "question": {
+        "en": "Can I carry it around?",
+        "zh-Hans": "可否随身携带？"
+      },
+      "answer": {
+        "en": "It is not recommended. If you must carry it, put the monitor in a clean, soft cloth bag or an odorless plastic bag to keep small debris out of the sensor vents, which could affect accuracy or cause damage.",
+        "zh-Hans": "不建议随身携带。如必须携带，请将青萍温湿度计 / Lite 装入干净柔软的布袋或无异味的塑料袋，以避免细碎杂物落入传感器通风孔，进而影响精度或造成损坏。"
+      },
+      "category": "maintenance",
+      "category_name": {
+        "en": "Usage & Care",
+        "zh-Hans": "使用与维护"
+      }
+    },
+    {
+      "slug": "duck-goose-3-warranty",
+      "question": {
+        "en": "What is the warranty policy?",
+        "zh-Hans": "保修政策是什么？"
+      },
+      "answer": {
+        "en": "Within 7 days from the day after delivery, if a performance fault listed in the Product Performance Fault Table is confirmed by Qingping after-sales service, the product can be returned or exchanged free of charge. From day 8 to 15 after delivery, it can be exchanged or repaired free of charge. Within 12 months from the day after delivery, it can be repaired free of charge.",
+        "zh-Hans": "自您签收次日起 7 日内，本产品出现《产品性能故障表》所列性能故障，经由青萍售后服务部检测确认，可免费享受退货或换货服务；自签收次日第 8 日–15 日内，可免费享受换货或维修服务；自签收次日起 12 个月内，可免费享受维修服务。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    },
+    {
+      "slug": "duck-goose-3-contact",
+      "question": {
+        "en": "How can I contact after-sales support?",
+        "zh-Hans": "如何联系售后客服？"
+      },
+      "answer": {
+        "en": "Online support: Monday to Sunday, 9:00–22:00. Phone support: 400-697-2778 (Monday to Sunday, 9:00–18:00). After-sales email: kefu@qingping.co.",
+        "zh-Hans": "在线客服：周一至周日 9:00–22:00；电话客服：400-697-2778（周一至周日 9:00–18:00）；售后邮箱：kefu@qingping.co。"
+      },
+      "category": "service",
+      "category_name": {
+        "en": "Warranty & Support",
+        "zh-Hans": "保修与支持"
+      }
+    }
+  ]
+}
