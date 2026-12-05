@@ -989,5 +989,8 @@
         "zh-Hans": "保修与支持"
       }
     }
-  ]
+  ],
+  "model_customizations": {
+    "QP-FROG-1-WAW": "A"
+  }
 }

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """青萍产品型号规则：编码映射统一维护在代码中，不写入数据库。
 
-型号格式：QP-<代号>-<版本>-<功能><通信><定制>[<颜色>]，颜色可省略。
-例如 QP-DANY-1-AWAB：Dany 第 1 版、Wi-Fi、标准版、黑色；省略颜色为 QP-DANY-1-AWA。
+型号格式：Q-<代号>-<版本>-<功能><通信><定制>[<颜色>]，颜色可省略。
+例如 Q-DANY-1-AWAB：Dany 第 1 版、Wi-Fi、标准版、黑色；省略颜色为 Q-DANY-1-AWA。
 """
 
 import re
@@ -12,15 +12,17 @@ PRODUCT_CODES = {
     "SNOW": "Snow",
     "DANY": "Dany",
     "ROBB": "Robb",
-    "DUCK": "Duck",
-    "GOOSE": "Goose",
-    "PHE": "Pheasant",
+    "GOOS": "Goose",
+    "PHEA": "Pheasant",
     "TEAL": "Teal",
     "DOVE": "Dove",
     "FROG": "Frog",
-    "HODOR": "Hodor",
-    "CASTLE": "Castle",
+    "HODO": "Hodor",
+    "CAST": "Castle",
 }
+
+LONG_PRODUCT_CODES = {name.upper(): code for code, name in PRODUCT_CODES.items()
+                      if len(name) > 4 and code == name[:4].upper()}
 
 FUNCTION_CODES = {
     "A": "默认",
@@ -57,47 +59,48 @@ CUSTOM_CODES = {
     "A": "标准版",
     "M": "米家版",
     "H": "供热版",
+    "L": "Lite",
 }
 
 MODEL_RE = re.compile(
-    r"^QP-(?P<code>[A-Z][A-Z0-9]*)-(?P<version>[1-9])-"
+    r"^Q-(?P<code>[A-Z][A-Z0-9]{0,3})-(?P<version>[1-9])-"
     rf"(?P<function>[{''.join(FUNCTION_CODES)}])"
     r"(?P<comm>[WTCRSBX])(?P<custom>[A-Z])(?P<color>[WSBUEGY])?$"
 )
 
 # 历史型号：保留原编号，不按新规则校验；代号与版本用于目录归类
 LEGACY_MODEL_PARTS = {
-    "CGG3T": ("GOOSE", 3),
+    "CGG3T": ("GOOS", 3),
     "CGS2": ("SNOW", 2),
     "CGDN1": ("DANY", 1),
-    "CGG3": ("DUCK", 3),
+    "CGG3": ("GOOS", 3),
     "CGD1": ("DOVE", 1),
-    "CGDK3": ("DUCK", 3),
+    "CGDK3": ("GOOS", 3),
     "CGF2W": ("FROG", 1),
     "CGF2C": ("FROG", 1),
-    "CGC1": ("CHICKEN", 1),
-    "CGP23W": ("PHE", 1),
-    "CGP23N": ("PHE", 1),
-    "CGP23L": ("PHE", 1),
-    "CGP23LH": ("PHE", 1),
-    "CGP22W": ("PHE", 1),
-    "CGP22N": ("PHE", 1),
-    "CGP22N-LY": ("PHE", 1),
-    "CGP22CT1": ("PHE", 1),
-    "CGP22L": ("PHE", 1),
-    "CGP22LH": ("PHE", 1),
-    "CGGK1N": ("GECKO", 1),
-    "CGGK1SLN": ("GECKO", 1),
-    "CGGK1C": ("GECKO", 1),
-    "CGGK1SLC": ("GECKO", 1),
-    "CGH1": ("HODOR", 1),
-    "CGPR1T": ("PARROT", 1),
-    "CGPR1": ("PARROT", 1),
-    "CGM1": ("MAGPIE", 1),
-    "CGSW1SC": ("SWIFT", 1),
-    "CGSW1DC": ("SWIFT", 1),
-    "CGSW1D": ("SWIFT", 1),
-    "CGSPR1-1": ("SPARROW", 1),
+    "CGC1": ("CHIC", 1),
+    "CGP23W": ("PHEA", 1),
+    "CGP23N": ("PHEA", 1),
+    "CGP23L": ("PHEA", 1),
+    "CGP23LH": ("PHEA", 1),
+    "CGP22W": ("PHEA", 1),
+    "CGP22N": ("PHEA", 1),
+    "CGP22N-LY": ("PHEA", 1),
+    "CGP22CT1": ("PHEA", 1),
+    "CGP22L": ("PHEA", 1),
+    "CGP22LH": ("PHEA", 1),
+    "CGGK1N": ("GECK", 1),
+    "CGGK1SLN": ("GECK", 1),
+    "CGGK1C": ("GECK", 1),
+    "CGGK1SLC": ("GECK", 1),
+    "CGH1": ("HODO", 1),
+    "CGPR1T": ("PARR", 1),
+    "CGPR1": ("PARR", 1),
+    "CGM1": ("MAGP", 1),
+    "CGSW1SC": ("SWIF", 1),
+    "CGSW1DC": ("SWIF", 1),
+    "CGSW1D": ("SWIF", 1),
+    "CGSPR1-1": ("SPAR", 1),
     "CGR1W": ("ROBB", 1),
     "CGR1C": ("ROBB", 1),
     "CGR1L": ("ROBB", 1),
@@ -110,22 +113,22 @@ LEGACY_MODEL_PARTS = {
     "CGR1AD86": ("ROBB", 1),
     "CGR1B": ("ROBB", 1),
     "CGR1AD": ("ROBB", 1),
-    "CGP22C": ("PHE", 1, "C"),
-    "CGP22CN": ("PHE", 1, "C"),
-    "CGP22CC": ("PHE", 1, "C"),
-    "CGP22CL": ("PHE", 1, "C"),
-    "CGP22CLH": ("PHE", 1, "C"),
+    "CGP22C": ("PHEA", 1, "C"),
+    "CGP22CN": ("PHEA", 1, "C"),
+    "CGP22CC": ("PHEA", 1, "C"),
+    "CGP22CL": ("PHEA", 1, "C"),
+    "CGP22CLH": ("PHEA", 1, "C"),
 }
 
 # 历史代号的中文/英文展示名
 LEGACY_CODE_NAMES = {
-    "CHICKEN": "Chicken",
-    "GECKO": "Gecko",
-    "HODOR": "Hodor",
-    "PARROT": "Parrot",
-    "MAGPIE": "Magpie",
-    "SWIFT": "Swift",
-    "SPARROW": "Sparrow",
+    "CHIC": "Chicken",
+    "GECK": "Gecko",
+    "HODO": "Hodor",
+    "PARR": "Parrot",
+    "MAGP": "Magpie",
+    "SWIF": "Swift",
+    "SPAR": "Sparrow",
     "ROBB": "Robb",
 }
 
@@ -142,6 +145,12 @@ def parse_model(model):
     if model in PRE_FUNCTION_MODELS:
         prefix, suffix = model.rsplit("-", 1)
         model = f"{prefix}-A{suffix}"
+    if model.startswith("QP-"):
+        fields = model.split("-")
+        if len(fields) != 4:
+            return None
+        _, code, version, suffix = fields
+        model = f"Q-{LONG_PRODUCT_CODES.get(code, code)}-{version}-{suffix}"
     match = MODEL_RE.fullmatch(model)
     if not match:
         return None
@@ -170,12 +179,14 @@ def model_parts(model):
         parts = {"code": legacy[0], "version": legacy[1]}
         if len(legacy) == 3:
             parts["function"] = legacy[2]
+        if model in ("CGG3", "CGDK3"):
+            parts["custom"] = "L"
         return parts
     return None
 
 
 def code_name(code, function="A"):
-    if code == "PHE" and function in ("B", "C"):
+    if code == "PHEA" and function in ("B", "C"):
         return "Pheasant Baro" if function == "B" else "Pheasant CO2"
     return PRODUCT_CODES.get(code) or LEGACY_CODE_NAMES.get(code)
 
@@ -187,6 +198,7 @@ def is_legacy(model):
 def build_model(code, version, comm, color, custom, function="A"):
     """按规则拼装型号并校验各字段。返回 (model, error)。"""
     code = (code or "").strip().upper()
+    code = LONG_PRODUCT_CODES.get(code, code)
     comm = (comm or "").strip().upper()
     color = (color or "").strip().upper()
     custom = (custom or "").strip().upper()
@@ -203,4 +215,4 @@ def build_model(code, version, comm, color, custom, function="A"):
         return None, f"颜色代码须为 {' / '.join(COLOR_CODES)}，或省略"
     if custom not in CUSTOM_CODES:
         return None, f"定制代码须为 {' / '.join(CUSTOM_CODES)}（新增定制须先登记）"
-    return f"QP-{code}-{int(version)}-{function}{comm}{custom}{color}", None
+    return f"Q-{code}-{int(version)}-{function}{comm}{custom}{color}", None

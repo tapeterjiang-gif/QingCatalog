@@ -384,7 +384,7 @@
     const hasCover = Boolean(product.cover);
     const catalogLabel =
       product.code_name && product.version
-        ? `${product.code_name} ${product.version}`
+        ? `${product.code_name} ${product.version}${product.model_parts?.custom === "L" ? " Lite" : ""}`
         : product.model;
     return `
       <a class="product-card reveal" style="--delay:${index * 50}ms" href="product.html?slug=${encodeURIComponent(product.slug)}">
@@ -1111,7 +1111,7 @@
     const colors = state.lang === "en"
       ? { W: "White", S: "Silver", B: "Black", U: "Blue", E: "Beige", G: "Green", Y: "Gray" }
       : { W: "白色", S: "银色", B: "黑色", U: "蓝色", E: "米色", G: "绿色", Y: "灰色" };
-    const customs = state.lang === "en" ? { A: "Standard", M: "Mi Home", H: "Heating" } : { A: "标准版", M: "米家版", H: "供热版" };
+    const customs = state.lang === "en" ? { A: "Standard", M: "Mi Home", H: "Heating", L: "Lite" } : { A: "标准版", M: "米家版", H: "供热版", L: "Lite" };
     const specValue = (product, model, key) => {
       const spec = (product.specs || []).find((item) => item.key === key);
       return spec?.model_values?.find((item) => item.model === model)?.value ?? spec?.value ?? "";
@@ -1120,16 +1120,17 @@
       let firstInFamily = true;
       return group.products.map(({ summary, product, models }) => {
         const version = summary.version ?? product.model_parts?.version ?? "—";
-        const versionLabel = group.family ? `${group.family} ${version}` : `V${version}`;
+        const versionLabel = group.family ? `${group.family} ${version}${summary.model_parts?.custom === "L" ? " Lite" : ""}` : `V${version}`;
         const imagesCell = `<th class="overview-family" scope="rowgroup" rowspan="${models.length}"><div class="overview-family-inner">${summary.cover ? `<img src="${esc(summary.cover)}" alt="${esc(versionLabel)}" loading="lazy">` : ""}<span>${esc(versionLabel)}</span></div></th>`;
         const nameContent = `<span>${esc(product.name?.["zh-Hans"] || "")}</span><span class="name-en">${esc(product.name?.en || "")}</span>`;
         const isFamilyStart = firstInFamily;
         firstInFamily = false;
         return models.map((model, i) => {
-          const parts = /^QP-[A-Z0-9]+-([1-9])-[ABCPFLM]?([WTCRSBX])([AMH])([WSBUEGY])?$/.exec(model);
+          const parts = /^QP?-[A-Z0-9]+-([1-9])-[ABCPFLM]?([WTCRSBX])([AMHL])([WSBUEGY])?$/.exec(model);
           const connection = parts ? comms[parts[2]] : specValue(product, model, "connection");
           const color = parts ? (parts[4] ? colors[parts[4]] : "") : specValue(product, model, "color");
-          const custom = parts ? customs[parts[3]] || parts[3] : specValue(product, model, "customization");
+          const customCode = product.model_customizations?.[model] || parts?.[3];
+          const custom = customs[customCode] || specValue(product, model, "customization");
           const platform = specValue(product, model, "platforms");
           const rowClass = [
             i === 0 && isFamilyStart ? "overview-family-start" : "",

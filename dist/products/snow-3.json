@@ -249,5 +249,9 @@
   ],
   "documents": [],
   "compliance": [],
-  "faqs": []
+  "faqs": [],
+  "model_customizations": {
+    "QP-SNOW-3-WAW": "A",
+    "QP-SNOW-3-WAB": "A"
+  }
 }
