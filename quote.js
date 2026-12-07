@@ -223,7 +223,7 @@ const LOGISTICS = {
 };
 
 const QINGPING_BADGE =
-  '<img class="badge-qingping" src="assets/brand/platforms/qingping.svg" alt="Qingping">';
+  '<img class="badge-qingping" src="assets/brand/platforms/works-with-qingping.svg" alt="Works with Qingping">';
 const APPLE_HOME_BADGE =
   '<img class="badge-partner" src="assets/brand/platforms/apple-home.svg" alt="Apple Home">';
 const GOOGLE_HOME_BADGE =
@@ -838,7 +838,7 @@ async function exportPdf() {
 
   try {
     await Promise.all([
-      loadScriptOnce("assets/quote-export-assets.js"),
+      loadScriptOnce("assets/quote-export-assets.js?v=20261207workswith2"),
       loadScriptOnce("assets/vendor/html-to-image.js"),
       loadScriptOnce("assets/vendor/jspdf.umd.min.js"),
     ]);
