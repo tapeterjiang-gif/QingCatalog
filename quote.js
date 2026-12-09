@@ -24,24 +24,24 @@ const MODELS = [
 const SEED_VERSION = 1;
 const USD_SEED_VERSION = 2;
 const PRICE_SEED = {
-  CGG3: { tiers: ["1–199", "200–3,000", "3,000–10,000", "10,000+"], prices: ["79", "72", "68", "65"], retail: "99" },
-  CGG3T: { tiers: ["1–199", "200–2,000", "2,000–10,000", "10,000+"], prices: ["139", "125", "120", "115"], retail: "199" },
-  CGDK3: { tiers: ["1–299", "300–2,000", "2,000–10,000", "10,000+"], prices: ["55", "43", "40", "37"], retail: "69" },
-  CGM1: { tiers: ["1–119", "120–500", "500–3,000", "3,000+"], prices: ["149", "120", "110", "100"], retail: "199" },
-  CGP22W: { tiers: ["1–179", "180–3,000", "3,000–20,000", "20,000+"], prices: ["165", "150", "135", "125"], retail: "239" },
-  CGP23W: { tiers: ["1–179", "180–3,000", "3,000–20,000", "20,000+"], prices: ["205", "190", "175", "165"], retail: "269" },
-  CGP22N: { tiers: ["1–179", "180–3,000", "3,000–20,000", "20,000+"], prices: ["195", "175", "160", "150"], retail: "269" },
-  CGP22C: { tiers: ["1–179", "180–500", "500–10,000", "10,000+"], prices: ["280", "259", "245", "230"], retail: "399" },
-  CGS2: { tiers: ["1–59", "60–1,000", "1,000–3,000", "3,000+"], prices: ["720", "670", "660", "640"], retail: "999" },
-  "CGSPR1-1": { tiers: ["1–199", "200–3,000", "3,000–10,000", "10,000+"], prices: ["52", "47", "45", "42"], retail: "69" },
-  CGD1: { tiers: ["1–299", "300–1,000", "1,000–5,000", "5,000+"], prices: ["72", "59", "58", "57"], retail: "99" },
-  CGDN1: { tiers: ["1–99", "100–1,000", "1,000–2,000", "2,000+"], prices: ["420", "395", "385", "370"], retail: "499" },
-  CGF2W: { tiers: ["1–119", "120–3,000", "3,000–10,000", "10,000+"], prices: ["249", "220", "200", "190"], retail: "299" },
-  CGF2C: { tiers: ["1–119", "120–3,000", "3,000–10,000", "10,000+"], prices: ["299", "270", "250", "240"], retail: "399" },
-  CGGK1: { tiers: ["1–199", "200–2,000", "2,000–10,000", "10,000+"], prices: ["195", "155", "145", "135"], retail: "299" },
-  CGR1W: { tiers: ["1–99", "100–1,000", "1,000–3,000", "3,000+"], prices: ["1400", "1350", "1250", "1150"], retail: "1899" },
-  CGR1PW: { tiers: ["1–99", "100–1,000", "1,000–3,000", "3,000+"], prices: ["1500", "1400", "1300", "1200"], retail: "1999" },
-  CGSW1D: { tiers: ["1–199", "200–2,000", "2,000–10,000", "10,000+"], prices: ["245", "195", "155", "125"], retail: "269" },
+  CGG3: { tiers: ["1–199", "200–2,999", "3,000–9,999", "10,000+"], prices: ["79", "72", "68", "65"], retail: "99" },
+  CGG3T: { tiers: ["1–199", "200–1,999", "2,000–9,999", "10,000+"], prices: ["139", "125", "120", "115"], retail: "199" },
+  CGDK3: { tiers: ["1–299", "300–1,999", "2,000–9,999", "10,000+"], prices: ["55", "43", "40", "37"], retail: "69" },
+  CGM1: { tiers: ["1–119", "120–499", "500–2,999", "3,000+"], prices: ["149", "120", "110", "100"], retail: "199" },
+  CGP22W: { tiers: ["1–179", "180–2,999", "3,000–19,999", "20,000+"], prices: ["165", "150", "135", "125"], retail: "239" },
+  CGP23W: { tiers: ["1–179", "180–2,999", "3,000–19,999", "20,000+"], prices: ["205", "190", "175", "165"], retail: "269" },
+  CGP22N: { tiers: ["1–179", "180–2,999", "3,000–19,999", "20,000+"], prices: ["195", "175", "160", "150"], retail: "269" },
+  CGP22C: { tiers: ["1–179", "180–499", "500–9,999", "10,000+"], prices: ["280", "259", "245", "230"], retail: "399" },
+  CGS2: { tiers: ["1–59", "60–999", "1,000–2,999", "3,000+"], prices: ["720", "670", "660", "640"], retail: "999" },
+  "CGSPR1-1": { tiers: ["1–199", "200–2,999", "3,000–9,999", "10,000+"], prices: ["52", "47", "45", "42"], retail: "69" },
+  CGD1: { tiers: ["1–299", "300–999", "1,000–4,999", "5,000+"], prices: ["72", "59", "58", "57"], retail: "99" },
+  CGDN1: { tiers: ["1–99", "100–999", "1,000–1,999", "2,000+"], prices: ["420", "395", "385", "370"], retail: "499" },
+  CGF2W: { tiers: ["1–119", "120–2,999", "3,000–9,999", "10,000+"], prices: ["249", "220", "200", "190"], retail: "299" },
+  CGF2C: { tiers: ["1–119", "120–2,999", "3,000–9,999", "10,000+"], prices: ["299", "270", "250", "240"], retail: "399" },
+  CGGK1: { tiers: ["1–199", "200–1,999", "2,000–9,999", "10,000+"], prices: ["195", "155", "145", "135"], retail: "299" },
+  CGR1W: { tiers: ["1–99", "100–999", "1,000–2,999", "3,000+"], prices: ["1400", "1350", "1250", "1150"], retail: "1899" },
+  CGR1PW: { tiers: ["1–99", "100–999", "1,000–2,999", "3,000+"], prices: ["1500", "1400", "1300", "1200"], retail: "1999" },
+  CGSW1D: { tiers: ["1–199", "200–1,999", "2,000–9,999", "10,000+"], prices: ["245", "195", "155", "125"], retail: "269" },
 };
 
 // 美元报价来自 Price List.xlsx 的「单价(美元)」列，无美元报价的型号不列入英文报价单
@@ -49,15 +49,12 @@ const USD_PRICE_SEED = {
   CGG3: ["13", "11", "10.5", "10"],
   CGG3T: ["21", "19", "18", "17.5"],
   CGDK3: ["7.5", "6.7", "6.3", "6"],
-  CGM1: ["20", "18.5", "17", "15.5"],
   CGP22W: ["28", "23.5", "21", "19.5"],
   CGP23W: ["35", "30", "27", "26"],
   CGP22C: ["46", "40", "35", "32"],
   CGS2: ["119", "105", "100", "96"],
-  "CGSPR1-1": ["7.5", "6.7", "6.3", "6"],
   CGD1: ["10", "9.5", "9.2", "8.8"],
   CGDN1: ["62", "58", "57", "55"],
-  CGF2W: ["38", "34", "31", "29.5"],
   CGR1W: ["180", "170", "145", "100"],
   CGR1PW: ["200", "180", "160", "130"],
 };
@@ -100,8 +97,6 @@ const STRINGS = {
       "定制费用另行约定。",
       "采购合同签订前，报价及条款可协商。",
     ],
-    sellerSign: "供方签章",
-    signHint: "签字 / 盖章",
     footLeft: "青萍 Qingping · qingping.co",
     footRight: "本报价单由青萍产品目录生成",
     currencyCode: "CNY",
@@ -114,17 +109,17 @@ const STRINGS = {
     defaultTiers: ["1–49", "50–199", "200–499", "500+"],
   },
   en: {
-    docTitle: "Product Quotation · Qingping",
+    docTitle: "International Quotation · Qingping",
     back: "← Product catalog",
     hint: "Chinese quotes use CNY; English quotes use USD. Prices are saved in this browser. Click “Export PDF” to download directly.",
     reset: "Clear prices",
     print: "Export PDF",
     exporting: "Generating PDF…",
-    pdfFileName: "Qingping-Quotation",
+    pdfFileName: "Qingping-International-Quotation",
     exportError: "PDF generation failed. Please try again.",
     resetConfirm: "Clear the price data for both Chinese and English? Only prices will be cleared.",
-    title: "Product Quotation",
-    subtitle: "产品报价单",
+    title: "International Quotation",
+    subtitle: "国际产品报价单",
     sloganPrimary: "See your environment.",
     sloganSecondary: "看见环境。",
     date: "Date",
@@ -139,19 +134,17 @@ const STRINGS = {
     logistics: "Logistics",
     tier: "Tier",
     shippingLabel: "Shipping",
-    shippingText: "Supplier covers shipping within mainland China; shipping is included in the quoted prices.",
-    invoiceLabel: "Invoice",
-    invoiceText: "VAT special invoice provided; the quoted prices include 13% VAT.",
+    shippingText: "International freight is quoted separately based on the destination and shipping method.",
+    invoiceLabel: "Invoice & taxes",
+    invoiceText: "The sales contract will specify the invoice type and applicable taxes based on the agreed export arrangements.",
     paymentLabel: "Payment",
     paymentText: "Payment before delivery.",
     statementTitle: "Statement",
     statement: [
-      "Quantities refer to a single pickup; prices are quoted in USD.",
+      "Quantity tiers apply per shipment. All prices are in USD.",
       "Customization is quoted separately.",
       "Prices and terms are negotiable before the contract is signed.",
     ],
-    sellerSign: "Seller signature",
-    signHint: "Signature / company stamp",
     footLeft: "Qingping · qingping.co",
     footRight: "Generated from the Qingping product catalog",
     currencyCode: "USD",
@@ -237,7 +230,7 @@ const CERT_REGIONS = [
   { zh: "其他", en: "Other", certs: ["KC", "IEC 62133", "BQB", "EMC", "OFCA", "NCC"] },
 ];
 
-function platformBadges(value) {
+function platformBadges(value, lang) {
   const badges = [];
   if (/Matter/i.test(value)) {
     badges.push('<img class="badge-matter" src="assets/brand/platforms/matter.svg" alt="Matter">');
@@ -245,7 +238,8 @@ function platformBadges(value) {
     badges.push(GOOGLE_HOME_BADGE);
   }
   if (/米家/.test(value)) {
-    badges.push('<img class="badge-mijia" src="assets/brand/platforms/mijia-works-with.png" alt="已接入米家">');
+    const label = lang === "en" ? "works with Xiaomi Home" : "已接入米家APP";
+    badges.push(`<img class="badge-mijia" src="assets/brand/platforms/xiaomi-home-${lang}.png" alt="${label}">`);
   }
   if (/HomeKit/i.test(value)) {
     badges.push(APPLE_HOME_BADGE);
@@ -396,9 +390,14 @@ function loadState() {
 
   MODELS.forEach((model) => {
     const values = saved.modelTiers?.[model.code] || legacyTiers || base.modelTiers[model.code];
-    state.modelTiers[model.code] = [0, 1, 2, 3].map((i) =>
-      typeof values?.[i] === "string" ? values[i] : STRINGS.zh.defaultTiers[i]
-    );
+    state.modelTiers[model.code] = base.modelTiers[model.code].map((tier, i) => {
+      const savedTier = values?.[i];
+      if (typeof savedTier !== "string") return tier;
+      // Migrate the former default when its upper bound repeats the next starting quantity.
+      const nextStart = base.modelTiers[model.code][i + 1]?.match(/^[\d,]+/)?.[0];
+      if (nextStart && savedTier === tier.replace(/–[\d,]+$/, "–" + nextStart)) return tier;
+      return savedTier;
+    });
   });
 
   if (saved.seedVersion !== SEED_VERSION) {
@@ -473,6 +472,7 @@ function render() {
   const lang = state.lang;
   const prices = state.prices[lang];
   const retailPrices = state.retailPrices[lang];
+  const visibleSlots = lang === "en" ? [1, 2, 3] : [0, 1, 2, 3];
   const models = lang === "en" ? MODELS.filter((model) => USD_PRICE_SEED[model.code]) : MODELS;
   renderToolbar();
 
@@ -517,21 +517,21 @@ function render() {
             const info = CATALOG[model.code] || {};
             return `
             <tbody class="product-group">
-              ${[0, 1, 2, 3]
+              ${visibleSlots
                 .map(
                   (slot) => `
                 <tr>
                   ${
-                    slot === 0
+                    slot === visibleSlots[0]
                       ? `
-                    <td rowspan="4" class="cell-image">
+                    <td rowspan="${visibleSlots.length}" class="cell-image">
                       ${
                         info.image
                           ? `<img class="product-thumb" src="${esc(info.image)}" alt="${esc(model[lang])}">`
                           : `<span class="thumb-empty">—</span>`
                       }
                     </td>
-                    <td rowspan="4" class="cell-model-name">
+                    <td rowspan="${visibleSlots.length}" class="cell-model-name">
                       <span class="model-code">${esc(model.code)}</span>
                       <span class="model-name">${esc(model[lang])}</span>
                     </td>`
@@ -551,9 +551,9 @@ function render() {
                     </div>
                   </td>
                   ${
-                    slot === 0 && lang === "zh"
+                    slot === visibleSlots[0] && lang === "zh"
                       ? `
-                    <td rowspan="4" class="cell-retail">
+                    <td rowspan="${visibleSlots.length}" class="cell-retail">
                       <div class="money-field">
                         <span class="money-symbol">${esc(t.currencySymbol)}</span>
                         <input class="retail-input" inputmode="decimal" data-retail="${esc(model.code)}"
@@ -564,14 +564,18 @@ function render() {
                       : ""
                   }
                   ${
-                    slot === 0
+                    slot === visibleSlots[0]
                       ? `
-                    <td rowspan="4" class="cell-platform">${platformBadges(info.platforms)}</td>
-                    <td rowspan="4" class="cell-cert">${certRegions(info.certifications, lang)}</td>
+                    <td rowspan="${visibleSlots.length}" class="cell-platform">${platformBadges(info.platforms, lang)}</td>
+                    <td rowspan="${visibleSlots.length}" class="cell-cert">${certRegions(info.certifications, lang)}</td>
                   `
                       : ""
                   }
-                  <td class="cell-logistics">${logisticsLine(model.code, slot, lang)}</td>
+                  ${lang === "zh"
+                    ? `<td class="cell-logistics">${logisticsLine(model.code, slot, lang)}</td>`
+                    : slot === visibleSlots[0]
+                      ? `<td class="cell-logistics" rowspan="${visibleSlots.length}">${LOGISTICS_FIELDS.map((_, i) => logisticsLine(model.code, i, lang)).join("")}</td>`
+                      : ""}
                 </tr>`
                 )
                 .join("")}
@@ -600,13 +604,6 @@ function render() {
           <ol>
             ${t.statement.map((item) => `<li>${esc(item)}</li>`).join("")}
           </ol>
-        </div>
-      </section>
-
-      <section class="signatures single">
-        <div class="signature">
-          <span>${esc(t.sellerSign)}</span>
-          <small>${esc(t.signHint)}</small>
         </div>
       </section>
 
@@ -736,9 +733,7 @@ function buildPdfPages(stage) {
   const head = clone.querySelector(".quote-head");
   const meta = clone.querySelector(".meta-row");
   const tableWrap = clone.querySelector(".table-wrap");
-  const terms = clone.querySelector(".terms");
-  const signatures = clone.querySelector(".signatures");
-  const foot = clone.querySelector(".quote-foot");
+  const tail = clone.querySelectorAll(".terms, .quote-foot");
 
   const probe = document.createElement("div");
   probe.className = "pdf-page";
@@ -778,7 +773,7 @@ function buildPdfPages(stage) {
     sheet.className = "quote-sheet";
     if (index === 0) sheet.append(head, meta);
     sheet.append(buildTableWrap(chunk));
-    if (withTail) sheet.append(terms, signatures, foot);
+    if (withTail) sheet.append(...tail);
     page.append(sheet);
     stage.append(page);
     return page;
@@ -838,7 +833,7 @@ async function exportPdf() {
 
   try {
     await Promise.all([
-      loadScriptOnce("assets/quote-export-assets.js?v=20261207workswith2"),
+      loadScriptOnce("assets/quote-export-assets.js?v=xiaomihome2"),
       loadScriptOnce("assets/vendor/html-to-image.js"),
       loadScriptOnce("assets/vendor/jspdf.umd.min.js"),
     ]);

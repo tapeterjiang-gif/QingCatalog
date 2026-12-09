@@ -2,10 +2,10 @@
   "schema_version": 11,
   "default_locale": "zh-Hans",
   "slug": "snow-3",
-  "model": "QP-SNOW-3-WAW",
+  "model": "Q-SNOW-3-AWAW",
   "models": [
-    "QP-SNOW-3-WAW",
-    "QP-SNOW-3-WAB"
+    "Q-SNOW-3-AWAW",
+    "Q-SNOW-3-AWAB"
   ],
   "model_parts": {
     "code": "SNOW",
@@ -251,7 +251,7 @@
   "compliance": [],
   "faqs": [],
   "model_customizations": {
-    "QP-SNOW-3-WAW": "A",
-    "QP-SNOW-3-WAB": "A"
+    "Q-SNOW-3-AWAW": "A",
+    "Q-SNOW-3-AWAB": "A"
   }
 }

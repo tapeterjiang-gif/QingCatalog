@@ -2,10 +2,10 @@
   "schema_version": 11,
   "default_locale": "zh-Hans",
   "slug": "dany-2",
-  "model": "QP-DANY-2-WAW",
+  "model": "Q-DANY-2-AWAW",
   "models": [
-    "QP-DANY-2-WAW",
-    "QP-DANY-2-WMW"
+    "Q-DANY-2-AWAW",
+    "Q-DANY-2-AWMW"
   ],
   "model_parts": {
     "code": "DANY",
@@ -131,11 +131,11 @@
       "data_type": "text",
       "model_values": [
         {
-          "model": "QP-DANY-2-WAW",
+          "model": "Q-DANY-2-AWAW",
           "value": "IEEE 802.11a/b/g/n/ac/ax"
         },
         {
-          "model": "QP-DANY-2-WMW",
+          "model": "Q-DANY-2-AWMW",
           "value": "IEEE 802.11b/g/n/ax"
         }
       ]
@@ -163,11 +163,11 @@
       "data_type": "text",
       "model_values": [
         {
-          "model": "QP-DANY-2-WAW",
+          "model": "Q-DANY-2-AWAW",
           "value": "Matter"
         },
         {
-          "model": "QP-DANY-2-WMW",
+          "model": "Q-DANY-2-AWMW",
           "value": "米家"
         }
       ]
@@ -358,7 +358,7 @@
     }
   ],
   "model_customizations": {
-    "QP-DANY-2-WAW": "A",
-    "QP-DANY-2-WMW": "M"
+    "Q-DANY-2-AWAW": "A",
+    "Q-DANY-2-AWMW": "M"
   }
 }
