@@ -13,7 +13,7 @@
       "fallback": "zh-Hans"
     }
   ],
-  "generated_at": "2026-12-05T15:40:34Z",
+  "generated_at": "2026-12-09T12:41:14Z",
   "counts": {
     "products": 20,
     "faqs": 226
@@ -24,7 +24,7 @@
       "code": "SNOW",
       "code_name": "Snow",
       "version": 3,
-      "model": "QP-SNOW-3-WAW",
+      "model": "Q-SNOW-3-AWAW",
       "model_parts": {
         "code": "SNOW",
         "version": 3,
@@ -100,7 +100,7 @@
       "variants": [
         {
           "slug": "snow-3",
-          "model": "QP-SNOW-3-WAW",
+          "model": "Q-SNOW-3-AWAW",
           "status": "active"
         }
       ]
@@ -192,7 +192,7 @@
       "code": "DANY",
       "code_name": "Dany",
       "version": 2,
-      "model": "QP-DANY-2-WAW",
+      "model": "Q-DANY-2-AWAW",
       "model_parts": {
         "code": "DANY",
         "version": 2,
@@ -254,7 +254,7 @@
       "variants": [
         {
           "slug": "dany-2",
-          "model": "QP-DANY-2-WAW",
+          "model": "Q-DANY-2-AWAW",
           "status": "active"
         }
       ]
@@ -658,7 +658,7 @@
       "code": "FROG",
       "code_name": "Frog",
       "version": 1,
-      "model": "QP-FROG-1-WAW",
+      "model": "Q-FROG-1-AWAW",
       "model_parts": {
         "code": "FROG",
         "version": 1,
@@ -699,7 +699,7 @@
       "variants": [
         {
           "slug": "frog-1",
-          "model": "QP-FROG-1-WAW",
+          "model": "Q-FROG-1-AWAW",
           "status": "active"
         }
       ]
@@ -709,7 +709,7 @@
       "code": "DOVE",
       "code_name": "Dove",
       "version": 2,
-      "model": "QP-DOVE-2-BAE",
+      "model": "Q-DOVE-2-ABAE",
       "model_parts": {
         "code": "DOVE",
         "version": 2,
@@ -750,7 +750,7 @@
       "variants": [
         {
           "slug": "dove-2",
-          "model": "QP-DOVE-2-BAE",
+          "model": "Q-DOVE-2-ABAE",
           "status": "active"
         }
       ]
@@ -911,7 +911,7 @@
       "code": "HODO",
       "code_name": "Hodor",
       "version": 2,
-      "model": "QP-HODOR-2-TAW",
+      "model": "Q-HODO-2-ATAW",
       "model_parts": {
         "code": "HODO",
         "version": 2,
@@ -937,7 +937,7 @@
       "variants": [
         {
           "slug": "hodor-2",
-          "model": "QP-HODOR-2-TAW",
+          "model": "Q-HODO-2-ATAW",
           "status": "active"
         }
       ]

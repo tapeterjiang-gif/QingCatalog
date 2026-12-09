@@ -2,9 +2,9 @@
   "schema_version": 11,
   "default_locale": "zh-Hans",
   "slug": "frog-1",
-  "model": "QP-FROG-1-WAW",
+  "model": "Q-FROG-1-AWAW",
   "models": [
-    "QP-FROG-1-WAW",
+    "Q-FROG-1-AWAW",
     "CGF2W",
     "CGF2C"
   ],
@@ -991,6 +991,6 @@
     }
   ],
   "model_customizations": {
-    "QP-FROG-1-WAW": "A"
+    "Q-FROG-1-AWAW": "A"
   }
 }

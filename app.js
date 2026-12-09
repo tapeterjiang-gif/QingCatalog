@@ -440,10 +440,9 @@
     observeReveals(grid);
   }
 
-  function renderStatusTabs() {
+  function renderStatusTabs(products) {
     const container = $("#status-tabs");
     if (!container || !state.index) return;
-    const products = state.index.products || [];
     const labels = t("statusTabs");
     const tabs = [
       { status: "active", label: labels.active },
@@ -460,9 +459,10 @@
   function renderHome() {
     if (!state.index) return;
     setMeta(t("titleHome"), t("descHome"));
-    const products = state.index.products || [];
+    // Temporarily hide Dany 2 from the product catalog.
+    const products = (state.index.products || []).filter((product) => product.slug !== "dany-2");
     const visible = products.filter((product) => product.status === state.status);
-    renderStatusTabs();
+    renderStatusTabs(products);
     renderProductGrid(visible);
   }
 
