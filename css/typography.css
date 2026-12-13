@@ -1,0 +1,63 @@
+.catalog-intro h1,
+.overview-heading h1,
+.rules-hero h1,
+.faq-intro h1,
+.product-title {
+  font-size: var(--type-page);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+.detail-head h2,
+.model-selector-title,
+.rules-section h2 {
+  font-size: var(--type-section);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+.catalog-lede,
+.overview-lede,
+.rules-lede,
+.product-summary {
+  font-size: var(--type-lead);
+  line-height: 1.85;
+}
+.site-nav a { font-size: 0.94rem; }
+.card-title { font-size: 1.25rem; line-height: 1.4; }
+.card-summary { font-size: 0.88rem; line-height: 1.8; }
+.spec-group h3,
+body[data-page="product"] .compliance-subtitle,
+.compliance-market h4 { font-size: var(--type-subsection); line-height: 1.4; }
+.spec-row,
+.sensor-table td { font-size: 0.9rem; line-height: 1.65; }
+.sensor-table th { font-size: 0.82rem; }
+.model-tab { font-size: 0.86rem; }
+.product-tab { font-size: 0.94rem; }
+.overview-table { font-size: var(--type-table); }
+.overview-table thead th { font-size: 0.82rem; }
+.overview-model code { font-size: 0.8rem; line-height: 1.6; }
+.overview-name .name-en { font-size: 0.78rem; }
+.rules-section p,
+.rules-section li { font-size: 0.94rem; line-height: 1.85; }
+.rules-table { font-size: 0.9rem; }
+.rules-table th { font-size: 0.82rem; }
+.faq-item summary { font-size: 1.08rem; line-height: 1.5; }
+.faq-answer { font-size: 0.94rem; line-height: 1.85; }
+.compliance-title { font-size: 0.94rem; }
+.compliance-meta,
+.compliance-note { font-size: 0.8rem; line-height: 1.75; }
+@media (max-width: 900px) {
+  .site-nav a { font-size: 0.875rem; }
+}
+@media (max-width: 640px) {
+  :root { --type-section: 1.5rem; --type-subsection: 1rem; --type-lead: 0.94rem; }
+  .site-nav a { font-size: 0.82rem; }
+  .card-title { font-size: 1.2rem; }
+  .model-tab { font-size: 0.8rem; }
+  .product-tab { font-size: 0.86rem; }
+  .sensor-table td:first-child { font-size: 1rem; }
+  .rules-section p, .rules-section li { font-size: 0.9rem; }
+  .rules-table th, .rules-table td { font-size: 0.8rem; }
+  .faq-item summary { font-size: 1rem; }
+}

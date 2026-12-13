@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从 SQLite 生成公开 JSON：dist/index.json、dist/products/<slug>.json、dist/faqs.json。
+"""从 SQLite 生成公开 JSON：dist/index.json、dist/model-overview.json、dist/products/<slug>.json、dist/faqs.json。
 
 同时生成 dist/catalog-data.js，供直接双击打开（file://）时兜底加载数据。
 展示文本按 locale 输出为对象，如 {"zh-Hans": "...", "en": "..."}；
@@ -13,7 +13,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from model_rules import code_name, model_parts
+from model_rules import code_name, model_parts, parse_model
 
 SCHEMA_VERSION = 11
 CATALOG_CODE_ORDER = (
@@ -427,11 +427,45 @@ def write_json(path: Path, data: dict) -> str:
     return write_text(path, text)
 
 
+def overview_product(summary: dict, product: dict) -> dict:
+    """在导出时解析型号并取出总览需要的规格，避免浏览器逐个加载详情。"""
+    specs = {item["key"]: item for item in product["specs"]}
+
+    def value(key, model):
+        spec = specs.get(key, {})
+        return next((item["value"] for item in spec.get("model_values", [])
+                     if item["model"] == model), spec.get("value", ""))
+
+    rows = []
+    for model in product["models"]:
+        parts = parse_model(model) or {}
+        rows.append({
+            "model": model,
+            "comm": parts.get("comm"),
+            "colorCode": parts.get("color"),
+            "custom": product.get("model_customizations", {}).get(model) or parts.get("custom"),
+            "connection": value("connection", model),
+            "color": value("color", model),
+            "customization": value("customization", model),
+            "platforms": value("platforms", model),
+        })
+    return {
+        "family": summary["code_name"] or summary["code"] or product["model"],
+        "version": summary["version"],
+        "lite": (summary["model_parts"] or {}).get("custom") == "L",
+        "cover": summary["cover"],
+        "slug": product["slug"],
+        "name": product["name"],
+        "status": product["status"],
+        "models": rows,
+    }
+
+
 def write_data_bundle(
-    path: Path, index_doc: dict, faqs_doc: dict, products: list[dict]
+    path: Path, index_doc: dict, faqs_doc: dict, overview: dict, products: list[dict]
 ) -> str:
     """写入 file:// 兜底数据包，按 JSON 相对路径索引。"""
-    payload = {"index.json": index_doc, "faqs.json": faqs_doc}
+    payload = {"index.json": index_doc, "faqs.json": faqs_doc, "model-overview.json": overview}
     for product in products:
         payload[f"products/{product['slug']}.json"] = product
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
@@ -556,6 +590,7 @@ def main() -> int:
         return (rank, code, -parts["version"], parts.get("function", "A"), product["model"])
 
     summaries = []
+    overview = {"schema_version": SCHEMA_VERSION, "products": []}
     for variants in sorted(grouped.values(), key=group_sort_key):
         product = next((item for item in variants if item["status"] == "active"), variants[0])
         cover_assets = product["assets"]
@@ -611,6 +646,8 @@ def main() -> int:
             }
         )
 
+        overview["products"].extend(overview_product(summaries[-1], item) for item in variants)
+
     index_doc = {
         "schema_version": SCHEMA_VERSION,
         "default_locale": DEFAULT_LOCALE,
@@ -625,8 +662,9 @@ def main() -> int:
 
     index_state = write_json(out_dir / "index.json", index_doc)
     faqs_state = write_json(out_dir / "faqs.json", faqs_doc)
+    overview_state = write_json(out_dir / "model-overview.json", overview)
     bundle_state = write_data_bundle(
-        out_dir / "catalog-data.js", index_doc, faqs_doc, products
+        out_dir / "catalog-data.js", index_doc, faqs_doc, overview, products
     )
 
     expected = {f"{product['slug']}.json" for product in products}
@@ -652,7 +690,7 @@ def main() -> int:
     print(f"输出目录：{out_dir}")
     print(f"产品文件：新建 {stats['created']} / 更新 {stats['updated']} / 未变 {stats['unchanged']}")
     print(f"index.json：{index_state}，faqs.json：{faqs_state}（FAQ {faq_count} 条）")
-    print(f"catalog-data.js：{bundle_state}")
+    print(f"model-overview.json：{overview_state}，catalog-data.js：{bundle_state}")
     if pruned:
         print(f"已清理 {pruned} 个数据库中不存在的产品文件")
     for path in missing:

@@ -1,0 +1,835 @@
+{
+  "schema_version": 11,
+  "products": [
+    {
+      "family": "Snow",
+      "version": 3,
+      "lite": false,
+      "cover": "media/images/snow-3/white/cover-normalized.png",
+      "slug": "snow-3",
+      "name": {
+        "en": "Qingping Air Monitor 3",
+        "zh-Hans": "青萍空气检测仪 3"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "Q-SNOW-3-AWAW",
+          "comm": "W",
+          "colorCode": "W",
+          "custom": "A",
+          "connection": "",
+          "color": "",
+          "customization": "",
+          "platforms": "Matter / 米家"
+        },
+        {
+          "model": "Q-SNOW-3-AWAB",
+          "comm": "W",
+          "colorCode": "B",
+          "custom": "A",
+          "connection": "",
+          "color": "",
+          "customization": "",
+          "platforms": "Matter / 米家"
+        }
+      ]
+    },
+    {
+      "family": "Snow",
+      "version": 2,
+      "lite": false,
+      "cover": "media/images/snow-2/white/cover-normalized.png",
+      "slug": "snow-2",
+      "name": {
+        "en": "Qingping Air Monitor 2",
+        "zh-Hans": "青萍空气检测仪 2"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGS2",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色 / 黑色",
+          "customization": "标准版",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Dany",
+      "version": 2,
+      "lite": false,
+      "cover": "media/images/dany-2/cover-normalized.png",
+      "slug": "dany-2",
+      "name": {
+        "en": "Air Monitor Lite (2nd Gen)",
+        "zh-Hans": "空气检测仪Lite 2"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "Q-DANY-2-AWAW",
+          "comm": "W",
+          "colorCode": "W",
+          "custom": "A",
+          "connection": "",
+          "color": "",
+          "customization": "",
+          "platforms": "Matter"
+        },
+        {
+          "model": "Q-DANY-2-AWMW",
+          "comm": "W",
+          "colorCode": "W",
+          "custom": "M",
+          "connection": "",
+          "color": "",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Dany",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/dany-1/cover-normalized.png",
+      "slug": "dany-1",
+      "name": {
+        "en": "Air Monitor Lite",
+        "zh-Hans": "空气检测仪Lite"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGDN1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "标准版",
+          "platforms": "米家 / HomeKit"
+        }
+      ]
+    },
+    {
+      "family": "Robb",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/robb-1/cover-normalized.png",
+      "slug": "robb-1",
+      "name": {
+        "en": "Qingping Indoor Environment Monitor",
+        "zh-Hans": "青萍室内环境监测仪"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGR1W",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1C",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1L",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 低频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1LH",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 高频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1PW",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1PC",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1PL",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 低频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1PLH",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 高频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1A86",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "—",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1AD86",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "—",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1B",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "—",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGR1AD",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "—",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        }
+      ]
+    },
+    {
+      "family": "Goose",
+      "version": 3,
+      "lite": true,
+      "cover": "media/images/duck-3/cover-normalized.png",
+      "slug": "duck-3",
+      "name": {
+        "en": "Qingping Temp & RH Monitor",
+        "zh-Hans": "青萍温湿度计"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGDK3",
+          "comm": null,
+          "colorCode": null,
+          "custom": "L",
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Goose",
+      "version": 3,
+      "lite": false,
+      "cover": "media/images/goose-3/cover-normalized.png",
+      "slug": "goose-3",
+      "name": {
+        "en": "Qingping Temp & RH Monitor",
+        "zh-Hans": "青萍温湿度计"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGG3T",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Thread",
+          "color": "白色",
+          "customization": "",
+          "platforms": "Matter"
+        },
+        {
+          "model": "CGG3",
+          "comm": null,
+          "colorCode": null,
+          "custom": "L",
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Pheasant",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/pheasant-1/cover-normalized.png",
+      "slug": "pheasant-1",
+      "name": {
+        "en": "Qingping Temp & RH Monitor Pro S",
+        "zh-Hans": "青萍温湿度计 Pro S"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGP23W",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP23N",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "NB-IoT",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP23L",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 中国频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP23LH",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 高频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22W",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22N",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "NB-IoT",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22N-LY",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "NB-IoT（洛阳热力定制）",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22CT1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22L",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 中国频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22LH",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 高频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        }
+      ]
+    },
+    {
+      "family": "Pheasant CO2",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/pheasant-co2-1/cover-normalized.png",
+      "slug": "pheasant-co2-1",
+      "name": {
+        "en": "Qingping CO₂ & Temp & RH Monitor",
+        "zh-Hans": "青萍二氧化碳温湿度计"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGP22C",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22CN",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "NB-IoT",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22CC",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22CL",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 低频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGP22CLH",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "LoRa 高频段",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        }
+      ]
+    },
+    {
+      "family": "Magpie",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/magpie-1/cover.png",
+      "slug": "magpie-1",
+      "name": {
+        "en": "LEE GUITARS Thermo-Hygrometer",
+        "zh-Hans": "LEE GUITARS 温湿度计"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGM1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Frog",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/frog-1/cover-normalized.png",
+      "slug": "frog-1",
+      "name": {
+        "en": "Qingping Multi-Role Monitor Pro",
+        "zh-Hans": "青萍商用多功能检测仪"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "Q-FROG-1-AWAW",
+          "comm": "W",
+          "colorCode": "W",
+          "custom": "A",
+          "connection": "Wi-Fi / NB-IoT / LoRa",
+          "color": "",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGF2W",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi / NB-IoT / LoRa",
+          "color": "",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGF2C",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi / NB-IoT / LoRa",
+          "color": "",
+          "customization": "",
+          "platforms": ""
+        }
+      ]
+    },
+    {
+      "family": "Dove",
+      "version": 2,
+      "lite": false,
+      "cover": "media/images/dove-2/cover.png",
+      "slug": "dove-2",
+      "name": {
+        "en": "Qingping Bluetooth Alarm Clock 2",
+        "zh-Hans": "青萍蓝牙闹钟 2"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "Q-DOVE-2-ABAE",
+          "comm": "B",
+          "colorCode": "E",
+          "custom": "A",
+          "connection": "蓝牙",
+          "color": "米色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Dove",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/dove-1/cover-normalized.png",
+      "slug": "dove-1",
+      "name": {
+        "en": "Qingping Bluetooth Alarm Clock",
+        "zh-Hans": "青萍蓝牙闹钟"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGD1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Gecko",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/gecko-1/cover-normalized.png",
+      "slug": "gecko-1",
+      "name": {
+        "en": "Qingping Wall Socket Thermometer",
+        "zh-Hans": "青萍插座温度计"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGGK1N",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "NB-IoT",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGGK1SLN",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "NB-IoT",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGGK1C",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGGK1SLC",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        }
+      ]
+    },
+    {
+      "family": "Swift",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/swift-1/cover-normalized.png",
+      "slug": "swift-1",
+      "name": {
+        "en": "Qingping Wall-Switch Thermometer",
+        "zh-Hans": "青萍墙壁开关式温度计"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGSW1SC",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGSW1DC",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        },
+        {
+          "model": "CGSW1D",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "4G",
+          "color": "白色",
+          "customization": "",
+          "platforms": ""
+        }
+      ]
+    },
+    {
+      "family": "Sparrow",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/sparrow-1/Sparrow.png",
+      "slug": "sparrow-1",
+      "name": {
+        "en": "Qingping Bluetooth Gateway",
+        "zh-Hans": "青萍蓝牙网关"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "CGSPR1-1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Wi-Fi",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Hodor",
+      "version": 2,
+      "lite": false,
+      "cover": "media/images/hodor-2/cover-normalized.png",
+      "slug": "hodor-2",
+      "name": {
+        "en": "Qingping Door/Window Contact Sensor",
+        "zh-Hans": "青萍门窗传感器"
+      },
+      "status": "active",
+      "models": [
+        {
+          "model": "Q-HODO-2-ATAW",
+          "comm": "T",
+          "colorCode": "W",
+          "custom": "A",
+          "connection": "Thread",
+          "color": "",
+          "customization": "",
+          "platforms": "Matter"
+        }
+      ]
+    },
+    {
+      "family": "Hodor",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/hodor-1/cover.png",
+      "slug": "hodor-1",
+      "name": {
+        "en": "Qingping Door/Window Contact Sensor",
+        "zh-Hans": "青萍门窗传感器"
+      },
+      "status": "discontinued",
+      "models": [
+        {
+          "model": "CGH1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Parrot",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/parrot-1/cover.png",
+      "slug": "parrot-1",
+      "name": {
+        "en": "Qingping Motion & Light Sensor",
+        "zh-Hans": "青萍人体感应光照传感器"
+      },
+      "status": "discontinued",
+      "models": [
+        {
+          "model": "CGPR1T",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "Thread",
+          "color": "白色",
+          "customization": "",
+          "platforms": "HomeKit"
+        },
+        {
+          "model": "CGPR1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    },
+    {
+      "family": "Chicken",
+      "version": 1,
+      "lite": false,
+      "cover": "media/images/chicken-1/cover-normalized.png",
+      "slug": "chicken-1",
+      "name": {
+        "en": "Qingping Bluetooth Clock",
+        "zh-Hans": "青萍蓝牙时钟"
+      },
+      "status": "discontinued",
+      "models": [
+        {
+          "model": "CGC1",
+          "comm": null,
+          "colorCode": null,
+          "custom": null,
+          "connection": "蓝牙",
+          "color": "白色",
+          "customization": "",
+          "platforms": "米家"
+        }
+      ]
+    }
+  ]
+}
