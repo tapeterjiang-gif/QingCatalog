@@ -24,7 +24,7 @@ async function catalog(browser, url, width) {
   assert.equal(await rows.count(), count(overview.products.filter(p => p.status !== 'discontinued')));
   for (const [file, selector] of [
     ['index.html', '.product-card'], ['product.html?slug=gecko-1', '.model-tab'],
-    ['faqs.html', '.faq-item'], ['model-rules.html', '.rules-table'], ['quote.html', '.price-input'],
+    ['faqs.html', '.faq-item'], ['model-rules.html', '.rules-table'],
   ]) {
     await page.goto(url + file);
     await page.locator(selector).first().waitFor();
@@ -48,61 +48,11 @@ async function catalog(browser, url, width) {
   await page.close();
 }
 
-async function quote(browser) {
-  const page = await browser.newPage();
-  page.setDefaultTimeout(15000);
-  await page.goto(base + 'quote.html');
-  const price = page.locator('[data-price]').first();
-  const tier = page.locator('[data-model-tier]').first();
-  await price.fill('123.45');
-  await tier.fill('10–99');
-  await page.evaluate(() => {
-    const key = 'qingcatalog.quote.v1';
-    const saved = JSON.parse(localStorage.getItem(key));
-    saved.seedVersion = 0;
-    saved.usdSeedVersion = 0;
-    const code = document.querySelector('[data-price]').dataset.price;
-    saved.prices.zh[code][1] = saved.defaults.prices.zh[code][1] = 'outdated';
-    localStorage.setItem(key, JSON.stringify(saved));
-  });
-  await page.reload();
-  assert.equal(await price.inputValue(), '123.45');
-  assert.equal(await tier.inputValue(), '10–99');
-  assert.notEqual(await page.locator('[data-price]').nth(1).inputValue(), 'outdated');
-  await page.evaluate(() => {
-    const key = 'qingcatalog.quote.v1';
-    const saved = JSON.parse(localStorage.getItem(key));
-    delete saved.defaults;
-    saved.prices.en.CGS2[1] = '77.45';
-    saved.retailPrices.zh.CGS2 = '';
-    localStorage.setItem(key, JSON.stringify(saved));
-  });
-  await page.reload();
-  assert.equal(await price.inputValue(), '123.45');
-  assert.equal(await tier.inputValue(), '10–99');
-  assert.equal(await page.locator('[data-retail="CGS2"]').inputValue(), '');
-  await page.click('[data-lang="en"]');
-  assert.equal(await page.locator('[data-price="CGS2"][data-slot="1"]').inputValue(), '77.45');
-  await page.route('**/assets/quote-export-assets.js*', route => route.abort(), { times: 1 });
-  const button = page.locator('#print-btn');
-  const dialog = page.waitForEvent('dialog');
-  await Promise.all([button.click(), dialog.then(d => d.dismiss())]);
-  for (const lang of ['zh', 'en']) {
-    await page.click('[data-lang="' + lang + '"]');
-    const [download] = await Promise.all([page.waitForEvent('download', { timeout: 30000 }), button.click()]);
-    assert.equal(await download.failure(), null);
-    assert.match(download.suggestedFilename(), /\.pdf$/i);
-    console.log(download.suggestedFilename());
-  }
-  await page.close();
-}
-
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
   try {
     await catalog(browser, base, 1280);
     await catalog(browser, offline, 390);
-    await quote(browser);
     console.log('Browser checks passed');
   } finally {
     await browser.close();

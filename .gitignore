@@ -5,3 +5,12 @@ __pycache__/
 .DS_Store
 .screenshots/
 .trae-html-share-packages/
+
+# 内部报价工具和源表不随公开目录发布
+/quote*.html
+/quote*.css
+/quote*.js
+/js/quote/
+/assets/quote-export-assets.js
+/media/images/quote-thumbs/
+*.[Xx][Ll][Ss][Xx]
