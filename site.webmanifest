@@ -1,7 +1,7 @@
 {
-  "name": "Qingping 产品资料",
+  "name": "Qingping 产品目录",
   "short_name": "Qingping",
-  "description": "青萍产品资料库：产品规格、传感器参数、产品文档与常见问题。",
+  "description": "青萍产品目录：产品规格、传感器参数、产品文档与常见问题。",
   "lang": "zh-Hans",
   "start_url": "./index.html",
   "display": "standalone",

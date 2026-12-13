@@ -23,15 +23,15 @@
       showDiscontinued: "显示停售型号",
 
       htmlLang: "zh-Hans",
-      titleHome: "产品资料 · 青萍 Qingping",
+      titleHome: "产品目录 · 青萍 Qingping",
       titleProduct: "产品详情 · 青萍 Qingping",
       titleFaq: "常见问题 · 青萍 Qingping",
-      descHome: "青萍产品资料库：产品规格、传感器参数、产品文档与常见问题。",
+      descHome: "青萍产品目录：产品规格、传感器参数、产品文档与常见问题。",
       descProduct: "青萍产品详情：规格、传感器参数、产品文档与常见问题。",
       descFaq: "青萍产品常见问题与解答。",
       skip: "跳到主要内容",
       navLabel: "主导航",
-      navProducts: "产品",
+      navProducts: "产品目录",
       navFaq: "常见问题",
       navRules: "型号规则",
       titleRules: "产品型号规则 · 青萍 Qingping",
@@ -40,9 +40,8 @@
       slogan: "看见环境，让舒适有据可依。",
       productsEyebrow: "产品",
       productsTitle: "全系产品",
-      catalogTitle: "产品资料库",
+      catalogTitle: "产品目录",
       catalogLede: "查阅产品规格、传感器参数与使用资料。从在售到停售，每一款产品的资料都在这里。",
-      catalogCaption: "规格 · 文档 · 常见问题",
       productsLede: "包含在售与已停售产品，历史资料长期保留。",
       loading: "正在加载…",
       loadError: "数据加载失败，请确认已生成 dist/ 下的 JSON 文件。",
@@ -87,8 +86,9 @@
       notFoundBody: "链接可能已失效，或产品尚未发布。",
       backToProducts: "返回产品列表",
       faqDevice: "选择设备",
-      closeDialog: "关闭",
       faqGeneral: "通用问题",
+      expandAll: "全部展开",
+      collapseAll: "全部收起",
       relatedProducts: "关联产品",
       noValue: "—",
       docTypes: { manual: "说明书", datasheet: "数据表", certification: "认证" },
@@ -125,7 +125,7 @@
       descFaq: "Frequently asked questions about Qingping products.",
       skip: "Skip to main content",
       navLabel: "Main navigation",
-      navProducts: "Products",
+      navProducts: "Product Catalog",
       navFaq: "FAQ",
       navRules: "Model rules",
       titleRules: "Model numbering · Qingping",
@@ -134,9 +134,8 @@
       slogan: "See your environment. Know your comfort.",
       productsEyebrow: "Products",
       productsTitle: "The full range",
-      catalogTitle: "Product library",
+      catalogTitle: "Product Catalog",
       catalogLede: "Specifications, sensor data and resources for every Qingping product. Current and discontinued, all in one place.",
-      catalogCaption: "Specifications · Resources · FAQs",
       productsLede: "Current and discontinued products, with documentation kept available.",
       loading: "Loading…",
       loadError: "Could not load data. Make sure the JSON files in dist/ have been generated.",
@@ -181,8 +180,9 @@
       notFoundBody: "The link may be out of date, or the product has not been published.",
       backToProducts: "Back to products",
       faqDevice: "Select device",
-      closeDialog: "Close",
       faqGeneral: "General questions",
+      expandAll: "Expand all",
+      collapseAll: "Collapse all",
       relatedProducts: "Related products",
       noValue: "—",
       docTypes: { manual: "Manual", datasheet: "Datasheet", certification: "Certificate" },
@@ -410,7 +410,7 @@
       </a>`;
   }
 
-  function faqItem(faq, showProducts) {
+  function faqItem(faq, showProducts, expanded = false) {
     const products = faq.products || [];
     const links =
       showProducts && products.length
@@ -424,7 +424,7 @@
           </p>`
         : "";
     return `
-      <details class="faq-item">
+      <details class="faq-item"${expanded ? " open" : ""}>
         <summary><span>${esc(localize(faq.question))}</span></summary>
         <div class="faq-answer"><p>${esc(localize(faq.answer))}</p>${links}</div>
       </details>`;
@@ -739,9 +739,7 @@
     return detailSection("assets", t("assetsTitle"), imageHtml + links);
   }
 
-  function renderProductFaqs(product) {
-    const faqs = product.faqs || [];
-    if (!faqs.length) return "";
+  function groupFaqsByCategory(faqs) {
     const groups = [];
     const byCategory = new Map();
     faqs.forEach((faq) => {
@@ -759,6 +757,12 @@
       }
       byCategory.get(key).items.push(faq);
     });
+    return groups;
+  }
+
+  function renderProductFaqs(product) {
+    const groups = groupFaqsByCategory(product.faqs || []);
+    if (!groups.length) return "";
     const list = (items) =>
       `<div class="faq-list">${items.map((faq) => faqItem(faq, false)).join("")}</div>`;
     if (groups.length === 1) return detailPanel("faqs", list(groups[0].items));
@@ -982,13 +986,23 @@
     setMeta(`${t("notFoundTitle")} · Qingping`, t("notFoundBody"));
   }
 
+  const faqFamilies = [
+    ["空气检测仪", "Air monitors", ["snow", "dany"]],
+    ["温湿度计", "Thermometers & hygrometers", ["goose", "duck", "magpie"]],
+    ["时钟与闹钟", "Clocks & alarms", ["dove", "chicken"]],
+    ["传感器与网关", "Sensors & gateways", ["hodor", "parrot", "sparrow"]],
+    ["商用设备", "Commercial devices", ["robb", "pheasant", "gecko", "frog", "swift"]],
+    ["其他设备", "Other devices", []],
+  ];
+
   function renderFaqPage() {
     if (!state.faqs) return;
     setMeta(t("titleFaq"), t("descFaq"));
     const list = $("#faq-list");
     if (!list) return;
     const faqs = state.faqs.faqs || [];
-    const select = $("#faq-device");
+    const options = $("#device-options");
+    const heading = $("#device-current");
     const groups = new Map();
     const general = { label: t("faqGeneral"), items: [] };
     for (const faq of faqs) {
@@ -1002,35 +1016,79 @@
       }
     }
     if (general.items.length) groups.set("", general);
-    const dialog = $("#device-dialog");
-    const options = $("#device-options");
-    select.hidden = !groups.size;
+    const toggle = $("#device-toggle");
+    toggle.hidden = options.hidden = heading.hidden = !groups.size;
     if (!groups.size) {
       list.innerHTML = `<p class="empty">${esc(t("noFaqs"))}</p>`;
       return;
     }
+
+    const products = new Map((state.index?.products || []).map((item) => [item.slug, item]));
+    const families = faqFamilies.map(() => []);
+    const deviceButton = (slug, group) => `
+      <button type="button" data-device="${esc(slug)}" aria-controls="faq-list">
+        <span>${esc(group.label)}</span><small>${group.items.length}</small>
+      </button>`;
+    const orderedSlugs = new Set([...products.keys(), ...groups.keys()]);
+    for (const slug of orderedSlugs) {
+      const group = groups.get(slug);
+      if (!slug || !group) continue;
+      const family = slug.split("-")[0];
+      const index = faqFamilies.findIndex(([, , codes]) => codes.includes(family));
+      const product = products.get(slug);
+      if (family === "goose" || family === "duck") {
+        group.label += " " + (product?.version || slug.split("-").pop());
+        if (product?.model_parts?.custom === "L" || family === "duck") group.label += " Lite";
+      }
+      families[index < 0 ? families.length - 1 : index].push(slug);
+    }
+
+    const collapsed = new Set($$("details:not([open])", options).map((item) => item.dataset.family));
+    options.innerHTML = families.map((slugs, index) => {
+      if (!slugs.length) return "";
+      const title = faqFamilies[index][state.lang === "en" ? 1 : 0];
+      return `<details data-family="${index}" ${collapsed.has(String(index)) ? "" : "open"}>
+        <summary>${esc(title)}</summary>
+        ${slugs.map((slug) => deviceButton(slug, groups.get(slug))).join("")}
+      </details>`;
+    }).join("") + (general.items.length ? deviceButton("", general) : "");
+
     const showDevice = (slug) => {
       const group = groups.get(slug);
-      select.dataset.device = slug;
-      $("#device-current").textContent = group.label;
-      options.innerHTML = Array.from(groups, ([key, device]) =>
-        `<button type="button" data-device="${esc(key)}" aria-pressed="${key === slug}">
-          <span>${esc(device.label)}</span><small>${device.items.length}</small>
-        </button>`
-      ).join("");
-      list.innerHTML = group.items.map((faq) => faqItem(faq, false)).join("");
+      const product = products.get(slug);
+      options.dataset.device = slug;
+      for (const button of $$("button", options)) {
+        button.setAttribute("aria-pressed", String(button.dataset.device === slug));
+      }
+      heading.innerHTML = `
+        ${product?.cover ? `<img src="${esc(product.cover)}" alt="" data-hide-on-error>` : ""}
+        <div><h2>${esc(group.label)}</h2>
+        ${product ? `<p>${esc(t("model"))} · ${esc(product.model)}</p>` : ""}</div>
+        <button type="button" id="faq-toggle-all" aria-controls="faq-list">${esc(t("collapseAll"))}</button>`;
+      bindImageFallbacks(heading);
+      list.innerHTML = groupFaqsByCategory(group.items).map((category) => `
+        <section class="faq-topic">
+          ${category.key === "other" && !product ? "" : `<h3>${esc(category.title)}</h3>`}
+          ${category.items.map((faq) => faqItem(faq, false, true)).join("")}
+        </section>`).join("");
     };
-    select.onclick = () => {
-      dialog.showModal();
-      options.querySelector('[aria-pressed="true"]').focus();
+    heading.onclick = (event) => {
+      if (!event.target.closest("#faq-toggle-all")) return;
+      const expand = Boolean(list.querySelector(".faq-item:not([open])"));
+      for (const item of $$(".faq-item", list)) item.open = expand;
+    };
+    toggle.onclick = () => {
+      toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
     };
     options.onclick = (event) => {
       const option = event.target.closest("button[data-device]");
       if (!option) return;
-      dialog.close();
-      showDevice(option.dataset.device);
+      if (options.dataset.device !== option.dataset.device) showDevice(option.dataset.device);
+      toggle.setAttribute("aria-expanded", "false");
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ block: "start" });
     };
-    showDevice(groups.has(select.dataset.device) ? select.dataset.device : groups.keys().next().value);
+    showDevice(groups.has(options.dataset.device) ? options.dataset.device : families.flat()[0] || "");
   }
 
   async function initHome() {
@@ -1070,8 +1128,17 @@
   }
 
   async function initFaqPage() {
+    const list = $("#faq-list");
+    list.addEventListener("toggle", () => {
+      const button = $("#faq-toggle-all");
+      const action = list.querySelector(".faq-item:not([open])") ? "expandAll" : "collapseAll";
+      if (button && button.textContent !== t(action)) button.textContent = t(action);
+    }, true);
     try {
-      state.faqs = await loadJSON("faqs.json");
+      [state.faqs, state.index] = await Promise.all([
+        loadJSON("faqs.json"),
+        loadJSON("index.json").catch(() => null),
+      ]);
       renderFaqPage();
     } catch (error) {
       console.error(error);
@@ -1100,7 +1167,7 @@
     const groups = overviewGroups();
     const modelCount = groups.reduce((total, group) => total + group.products.reduce((sum, item) => sum + item.models.length, 0), 0);
     const counts = $("#overview-counts");
-    if (counts) counts.textContent = `${groups.length} ${t("overviewFamilies")} · ${modelCount} ${t("overviewModels")}`;
+    if (counts) counts.innerHTML = `<strong>${groups.length}</strong> ${esc(t("overviewFamilies"))} · <strong>${modelCount}</strong> ${esc(t("overviewModels"))}`;
     if (!groups.length) {
       root.innerHTML = `<p class="empty">${esc(t("overviewEmpty"))}</p>`;
       return;

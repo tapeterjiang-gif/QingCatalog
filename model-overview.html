@@ -11,7 +11,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261119spec-nonum1">
-<link rel="stylesheet" href="theme.css?v=20261118guide-type1">
+<link rel="stylesheet" href="theme.css?v=20261213overview3">
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body data-page="overview">
@@ -26,7 +26,7 @@
         </a>
         <div class="site-actions">
           <nav class="site-nav" aria-label="主导航" data-i18n-aria="navLabel">
-            <a href="index.html" data-i18n="navProducts">产品</a>
+            <a href="index.html" data-i18n="navProducts">产品目录</a>
             <a href="model-overview.html" data-i18n="navOverview" aria-current="page">型号总览</a>
             <a href="faqs.html" data-i18n="navFaq">常见问题</a>
             <a href="model-rules.html" data-i18n="navRules">型号规则</a>
@@ -42,17 +42,17 @@
     <main id="main">
       <section class="overview-page container" aria-labelledby="overview-title">
         <div class="overview-heading">
-          <div>
-            <h1 id="overview-title" data-i18n="overviewTitle">产品型号总览</h1>
-            <p class="overview-lede" data-i18n="overviewLede">按产品代号查阅各版本与配置，产品脉络一目了然。</p>
-          </div>
+          <h1 id="overview-title" data-i18n="overviewTitle">产品型号总览</h1>
           <div class="overview-controls">
-            <span class="overview-counts" id="overview-counts"></span>
-            <label class="overview-switch">
-              <input id="show-discontinued" type="checkbox" role="switch" aria-controls="model-overview-root" checked>
-              <span class="overview-switch-track" aria-hidden="true"></span>
-              <span data-i18n="showDiscontinued">显示停售型号</span>
-            </label>
+            <p class="overview-lede" data-i18n="overviewLede">按产品代号查阅各版本与配置，产品脉络一目了然。</p>
+            <div class="overview-filter">
+              <span class="overview-counts" id="overview-counts" role="status"></span>
+              <label class="overview-switch">
+                <span data-i18n="showDiscontinued">显示停售型号</span>
+                <input id="show-discontinued" type="checkbox" role="switch" aria-controls="model-overview-root" checked>
+                <span class="overview-switch-track" aria-hidden="true"></span>
+              </label>
+            </div>
           </div>
         </div>
         <div id="model-overview-root" aria-live="polite"><p class="empty" data-i18n="loading">正在加载…</p></div>
@@ -75,6 +75,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261124optcolor1"></script>
+<script src="app.js?v=20261213catalogtitle"></script>
 </body>
 </html>
